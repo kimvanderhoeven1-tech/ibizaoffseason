@@ -1,0 +1,80 @@
+[
+ {
+  "name": "2026-12-w49-02-vinoco",
+  "theme": "kerst",
+  "kind": "cover",
+  "kick": "Saturday 5 December · 18:00–21:00",
+  "h1": "3 wines.\n3 sakes.\n3 pizzas.",
+  "sub": "El Reto del Maridaje #2 at Vino&Co, Sant Jordi — sommeliers Rosa and Bette, pizzas made on the spot. No rules, no right answers. €49, book ahead.",
+  "bot": "Full agenda · ibizaoffseason.com/agenda"
+ },
+ {
+  "name": "2026-12-w49-03-cover",
+  "photo": "img/bank/night-pine-people.jpg",
+  "pos": "center 30%",
+  "kind": "cover",
+  "kick": "This weekend on the island",
+  "h1": "The lights\ngo on",
+  "sub": "4 – 6 December"
+ },
+ {
+  "name": "2026-12-w49-04-fri",
+  "photo": "img/bank/mist-track.jpg",
+  "kind": "list",
+  "items": [
+   {
+    "day": "Friday 4",
+    "h2": "Christmas lights\nSanta Eulària",
+    "meta": "18:00 · switch-on & market opening · free"
+   },
+   {
+    "day": "Friday 4",
+    "h2": "Pressed flowers\ninto a 2027 calendar",
+    "meta": "17:00 · Sa Terra at Pacha Café, Ibiza Town · €55"
+   }
+  ]
+ },
+ {
+  "name": "2026-12-w49-05-sat",
+  "photo": "img/bank/village-market-winter.jpg",
+  "kind": "list",
+  "items": [
+   {
+    "day": "Saturday 5",
+    "h2": "Las Dalias\nChristmas Market",
+    "meta": "from 10:00 · first weekend · free"
+   },
+   {
+    "day": "Saturday 5",
+    "h2": "Little Farmers Fair\nat Juntos Farm",
+    "meta": "from 09:30 · Sat & Sun · €25"
+   }
+  ]
+ },
+ {
+  "name": "2026-12-w49-06-sun",
+  "photo": "img/bank/coast-pines-tower.jpg",
+  "kind": "list",
+  "items": [
+   {
+    "day": "Sunday 6",
+    "h2": "Walk to\nPunta Galera",
+    "meta": "10:00 · Sant Antoni · donation €15–25"
+   },
+   {
+    "day": "Sunday 6",
+    "h2": "La Movida\nstreet party",
+    "meta": "16:00 · Sant Antoni Christmas market · free"
+   }
+  ]
+ },
+ {
+  "name": "2026-12-w49-07-close",
+  "theme": "roomgoud",
+  "kind": "cover",
+  "kick": "And a lot more",
+  "h1": "Lights, markets,\nwalks — all week",
+  "sub": "Every switch-on, every market and every trail, day by day. Free weekly mail every Friday.",
+  "bot": "ibizaoffseason.com"
+ }
+]
