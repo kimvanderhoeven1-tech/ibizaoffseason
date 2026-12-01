@@ -934,7 +934,9 @@
   "desc": "The friendly bar-restaurant on the Cala Llonga road (number 55) under new owners this winter: a terrace that holds the sun all day, and when the wind turns, a fireplace inside with room for everyone. The kind of place you settle into — a long lunch, a board game, a drink that becomes dinner. Around €25 a head. WhatsApp +34 619 82 34 08.",
   "url": "https://www.amigosibiza.com/",
   "ig": "amigos.ibiza",
-  "ig_check": true
+  "ig_check": true,
+  "img": "/img/listings/amigos-cala-llonga.jpg",
+  "credit": "Amigos Bar & Restaurante"
  },
  {
   "id": "melbourne-street-coffee",
