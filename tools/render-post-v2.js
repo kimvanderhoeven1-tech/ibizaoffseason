@@ -1,5 +1,5 @@
 // Brand v2 renderer. usage: node tools/render-post-v2.js spec.json  -> out/<name>.jpg (1080x1350)
-// spec: [{name, theme:'diepzee'|'olijf'|'terracotta'|'dennen'|'zand'|'nacht'|'kerst', photo:'img/bank/x.jpg', pos, blur, ov,
+// spec: [{name, illu:'squid'|'horse'|... (img/illu/*.svg, cover kind only), illuSize, theme:'diepzee'|'olijf'|'terracotta'|'dennen'|'zand'|'nacht'|'kerst', photo:'img/bank/x.jpg', pos, blur, ov,
 //         kind:'cover'|'list'|'close', kick, h1, sub, items:[{day,h2,meta}], bot, h1size}]
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
 const root=path.resolve(__dirname,'..');
@@ -10,10 +10,10 @@ const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\
 const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350}});
 for(const s of specs){const [bg,fg]=themes[s.theme||(s.photo?'photo':'diepzee')];
  let css=`:root{--bg:${bg};--fg:${fg};--ov:${s.ov??.62};--blur:${s.blur??4}px;--pos:${s.pos||'center'};--photo:${s.photo?`url(${path.join(root,s.photo)})`:'none'}}`;
- if(!s.photo) css+='.photo{display:none}.in::after{display:none}h1,h2{text-shadow:none}'; if(s.h1size) css+=`h1{font-size:${s.h1size}px}`; if(s.css) css+=s.css;
+ if(!s.photo) css+='.photo{display:none}.in::after{display:none}h1,h2{text-shadow:none}'; if(s.h1size) css+=`h1{font-size:${s.h1size}px}`; if(s.illu) css+=`.illu{width:${s.illuSize||480}px;height:${s.illuSize||480}px;margin:0 auto 10px;color:var(--fg)}.illu svg{width:100%;height:100%}h1{text-shadow:none}`; if(s.css) css+=s.css;
  let mid='';
  if(s.kind==='list'){mid=s.items.map((it,i)=>`${i?'<div class="rule"></div>':''}<div class="item"><div class="day">${esc(it.day)}</div><h2>${esc(it.h2)}</h2><div class="meta">${esc(it.meta)}</div></div>`).join('');}
- else{mid=`${s.kick?`<div class="kick">${esc(s.kick)}</div>`:''}<h1>${esc(s.h1)}</h1>${s.sub?`<div class="sub">${esc(s.sub)}</div>`:''}${s.tag?`<div class="tag">${esc(s.tag)}</div>`:''}`;}
+ else{const illu=s.illu?`<div class="illu">${fs.readFileSync(path.join(root,'img/illu',s.illu+'.svg'),'utf8')}</div>`:'';mid=`${illu}${s.kick?`<div class="kick">${esc(s.kick)}</div>`:''}<h1>${esc(s.h1)}</h1>${s.sub?`<div class="sub">${esc(s.sub)}</div>`:''}${s.tag?`<div class="tag">${esc(s.tag)}</div>`:''}`;}
  let h=tpl.replace('</style>',css+'</style>').replace(/<div class="mid">[\s\S]*?<\/div>\n<div class="bot">/,`<div class="mid">${mid}</div>\n<div class="bot">`).replace(/<div class="bot">.*?<\/div>/,`<div class="bot">${esc(s.bot||'Your winter agenda · ibizaoffseason.com')}</div>`);
  if(s.hideTop) h=h.replace('<div class="top">','<div class="top" style="visibility:hidden">');
  const tmp=path.join(__dirname,'_post.html');fs.writeFileSync(tmp,h);await p.goto('file://'+tmp);await p.waitForTimeout(350);
