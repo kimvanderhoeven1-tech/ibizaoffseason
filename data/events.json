@@ -1598,6 +1598,18 @@
   },
   {
    "date": "2026-12-05",
+   "time": "10:00",
+   "title": "X Fira des Calamar — the squid fair of Sant Carles",
+   "venue": "Sant Carles village",
+   "town": "Sant Carles",
+   "cat": "island",
+   "local": true,
+   "desc": "Postponed in October, back on 5 December: the tenth squid fair of Sant Carles, from 10:00 all day. Calamar every way the village cooks it, prizes for the best recipes, a kids' zone with games and workshops, and music on two stages — Pep Còsmic i es Verros de Balàfia 11:00, Mad Flow 12:30, Groove Garage 14:00, Eribertho 16:00, Arredefolk 17:30, Los del Varadero 19:30, Orqu-esta me la sé 21:00. The most village-fiesta day of the month.",
+   "price": "Free entry · pay per plate",
+   "url": "https://www.instagram.com/santaeulariadesriu/"
+  },
+  {
+   "date": "2026-12-05",
    "time": "12:00",
    "title": "Eivicadabra — magic festival over the Puente",
    "venue": "Vara de Rey tent & Can Ventosa",
@@ -2874,17 +2886,6 @@
   }
  ],
  "upcoming": [
-  {
-   "when": "Postponed · new date to be announced",
-   "title": "X Fira des Calamar, Sant Carles",
-   "venue": "Sant Carles village",
-   "town": "Sant Carles",
-   "cat": "island",
-   "local": true,
-   "desc": "The squid fair of the Sant Carles fiestas (30–31 Oct) was postponed in the national mourning for the Urda rail disaster. Santa Eulària council will announce the new date; we'll put it straight in the agenda.",
-   "price": "Free",
-   "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/la-fira-des-calamar-de-sant-carles-se-aplaza-por-el-luto-nacional/"
-  },
   {
    "when": "November · date to confirm",
    "title": "Learn to shuck oysters — with The Oyster Nomad",
