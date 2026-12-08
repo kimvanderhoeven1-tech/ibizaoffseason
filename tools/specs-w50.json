@@ -1,13 +1,13 @@
 [
  {
   "name": "2026-12-w50-01-higo",
-  "photo": "img/listings/higo-stamppot.jpg",
-  "pos": "center 40%",
   "kind": "cover",
   "kick": "Monday 14 December · from 18:00",
   "h1": "Red cabbage\nstamppot",
   "sub": "Stamppot Monday at Higo, Santa Eulària — Dutch comfort food with a MediterrAsian kitchen behind it. Eat in or take away.",
-  "bot": "Full agenda · ibizaoffseason.com/agenda"
+  "bot": "Full agenda · ibizaoffseason.com/agenda",
+  "theme": "roomgoud",
+  "illu": "bowl"
  },
  {
   "name": "2026-12-w50-02-matanca",
