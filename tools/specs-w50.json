@@ -1,0 +1,101 @@
+[
+ {
+  "name": "2026-12-w50-01-higo",
+  "photo": "img/listings/higo-stamppot.jpg",
+  "pos": "center 40%",
+  "kind": "cover",
+  "kick": "Monday 14 December · from 18:00",
+  "h1": "Red cabbage\nstamppot",
+  "sub": "Stamppot Monday at Higo, Santa Eulària — Dutch comfort food with a MediterrAsian kitchen behind it. Eat in or take away.",
+  "bot": "Full agenda · ibizaoffseason.com/agenda"
+ },
+ {
+  "name": "2026-12-w50-02-matanca",
+  "theme": "olijf",
+  "kind": "cover",
+  "illu": "church",
+  "kick": "Saturday 12 December · 12:00–20:00 · Sant Llorenç",
+  "h1": "Fira de\nsa Matança",
+  "sub": "The island's pig-slaughter fair, fourth year: sobrassada made on the square, frita de porc, an arròs contest, live music. Free.",
+  "bot": "Local ★ · ibizaoffseason.com/agenda"
+ },
+ {
+  "name": "2026-12-w50-03-soleille",
+  "theme": "diepzee",
+  "kind": "cover",
+  "illu": "wine",
+  "kick": "Saturday 12 December · 11:00–20:00",
+  "h1": "Soleille\nChristmas Edit",
+  "sub": "Designer finds, art and vintage in a design gallery on the Santa Eulària road — coffee till two, then oysters, bubbles and a DJ till eight. Bring cash.",
+  "bot": "ibizaoffseason.com/agenda"
+ },
+ {
+  "name": "2026-12-w50-04-cover",
+  "photo": "img/bank/golden-hill-love.jpg",
+  "pos": "center 40%",
+  "kind": "cover",
+  "kick": "This weekend on the island",
+  "h1": "Markets,\nmatança, turkey",
+  "sub": "11 – 13 December"
+ },
+ {
+  "name": "2026-12-w50-05-fri",
+  "photo": "img/bank/big-pine.jpg",
+  "kind": "list",
+  "items": [
+   {
+    "day": "Friday 11",
+    "h2": "Video mapping on\nSanta Eulària town hall",
+    "meta": "19:00 · free"
+   },
+   {
+    "day": "Friday 11",
+    "h2": "Spanish Brass\nin Jesús",
+    "meta": "20:30 · chamber music festival"
+   }
+  ]
+ },
+ {
+  "name": "2026-12-w50-06-sat",
+  "photo": "img/bank/dry-field-sunset.jpg",
+  "kind": "list",
+  "items": [
+   {
+    "day": "Saturday 12",
+    "h2": "Fira de sa Matança\nSant Llorenç",
+    "meta": "12:00–20:00 · free"
+   },
+   {
+    "day": "Saturday 12",
+    "h2": "Soleille\nChristmas Edit",
+    "meta": "11:00–20:00 · Ca Na Negreta · free"
+   }
+  ]
+ },
+ {
+  "name": "2026-12-w50-07-sun",
+  "photo": "img/bank/hike-path-sea-view.jpg",
+  "kind": "list",
+  "items": [
+   {
+    "day": "Sunday 13",
+    "h2": "Cursa de s'Indiot\nthe Turkey Race",
+    "meta": "09:00 · Ibiza Town · free, 42 km"
+   },
+   {
+    "day": "Sunday 13",
+    "h2": "Ses Balandres walk\nropes, ladders, cliffs",
+    "meta": "10:00 · Santa Agnès · donation"
+   }
+  ]
+ },
+ {
+  "name": "2026-12-w50-08-close",
+  "theme": "kerst",
+  "kind": "cover",
+  "kick": "And a lot more",
+  "h1": "Every market,\nevery village",
+  "sub": "Sa Peixateria opens, Canyes 'n' Roll in Sant Josep, Jesús Christmas day, Encantades sing Britten. Day by day on the site.",
+  "bot": "ibizaoffseason.com"
+ }
+]
