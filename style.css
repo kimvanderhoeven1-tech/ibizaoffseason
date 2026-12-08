@@ -289,3 +289,4 @@ footer.site a:hover{color:var(--terracotta)}
 .rest p{margin:0;color:var(--ink-soft);line-height:1.5}
 .rest a{color:var(--terracotta)}
 @media(min-width:640px){.rest:has(img){grid-template-columns:300px 1fr;align-items:center}}
+.ev .book{margin:12px 0 4px}
