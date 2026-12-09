@@ -2662,9 +2662,21 @@
    "venue": "Calvo Hats studio",
    "town": "Sant Josep / Sant Antoni area",
    "cat": "workshops",
-   "desc": "A proper hat, made by you from start to finish with hatmaker Mar Calvo. Day one is the craft: materials, traditional tools, shaping, blocking and lining, about six hours. Add a second day for finishing, branding and distressing techniques and your own signature. Small and personal, all materials and professional tools provided; group dates on request. A rare Christmas present for someone who'd rather have a thing they made than a thing they bought. Book directly with Mar.",
+   "desc": "A proper hat, made by you from start to finish with hatmaker Mar Calvo. Day one is the craft: materials, traditional tools, shaping, blocking and lining, about six hours. Add a second day for finishing, branding and distressing techniques and your own signature. Small and personal, all materials and professional tools provided; group dates on request. A rare Christmas present for someone who'd rather have a thing they made than a thing they bought. Book through Ibiza Offseason with the button below.",
    "price": "One- or two-day options · price on request",
-   "url": "https://www.instagram.com/calvo_hats/"
+   "book": "HAT"
+  },
+  {
+   "when": "By request · 2–3 hours · groups from 4",
+   "title": "The Hat Experience — design your own hat with Mar Calvo",
+   "venue": "At your villa or a location of your choice",
+   "town": "Across Ibiza",
+   "cat": "workshops",
+   "desc": "Hatmaker Mar Calvo packs up her studio and comes to you. Everyone picks a hat and makes it their own with her box of vintage fabrics, embroidery, feathers, chains and beads; she guides, you follow your instinct, and no experience is needed. Two to three hours for a group of four or more, with half-day and full-day versions for retreats, birthdays and long weekends with friends. Straw hats from €280, felt from €400, and a private signature session with more time and premium materials from €515. Everyone goes home wearing a one-off. Book through Ibiza Offseason with the button below.",
+   "price": "Straw €280–310 pp · felt €400–425 pp · signature from €515 pp",
+   "book": "HAT",
+   "img": "/img/listings/calvo-hats-felt.jpg",
+   "credit": "Calvo Hats"
   },
   {
    "when": "Wednesdays 19:00",
