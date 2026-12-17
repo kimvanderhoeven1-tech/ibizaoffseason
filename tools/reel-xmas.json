@@ -1,121 +1,156 @@
 {
  "template": "reel-xmas.html",
- "coverAt": 2.2,
+ "coverAt": 2.0,
  "scenes": [
   {
-   "dur": 2.8,
+   "dur": 2.4,
    "bgc": "#5A2226",
    "fg": "#D9B56C",
    "illu": "star",
-   "kick": "18 Dec – 6 Jan · Ibiza",
-   "h1": "100+ things\nto do this\nChristmas &\nNew Year"
+   "kick": "Ibiza · one day at a time",
+   "h1": "Your\nChristmas\ncountdown",
+   "h1size": 130
   },
   {
-   "dur": 3.0,
-   "photo": "img/bank/night-pine-people.jpg",
-   "kick": "Parties & nights out",
-   "items": [
-    {
-     "day": "Fri 18 · 22:30",
-     "h2": "Pachacha:\nLost Faces",
-     "meta": "Pacha · free for residents"
-    },
-    {
-     "day": "Sat 19",
-     "h2": "Christmas Coffee\nParty at STOOP",
-     "meta": "MONIN · DJ · free entry"
-    }
-   ]
+   "dur": 1.6,
+   "bgc": "#20283F",
+   "fg": "#E8A98A",
+   "kick": "Friday · December",
+   "h1": "18",
+   "h1size": 330,
+   "big": "Pachacha: Lost Faces\nPacha · 22:30",
+   "bigsize": 52,
+   "bigAt": 0.3
   },
   {
-   "dur": 3.2,
+   "dur": 1.6,
    "bgc": "#5E6246",
    "fg": "#EFE6CF",
-   "kick": "Sat 19 Dec · don't miss",
-   "items": [
-    {
-     "day": "12:00–16:00 · €20",
-     "h2": "Winter Solstice\nat Juntos Farm",
-     "meta": "× Triboo · wreaths · firepit · music"
-    }
-   ]
+   "kick": "Saturday · December",
+   "h1": "19",
+   "h1size": 330,
+   "big": "Winter Solstice at Juntos Farm × Triboo\n12:00–16:00 · €20",
+   "bigsize": 52,
+   "bigAt": 0.3
   },
   {
-   "dur": 3.0,
-   "photo": "img/bank/paella-pines.jpg",
-   "kick": "The Christmas table",
-   "items": [
-    {
-     "day": "Christmas Eve",
-     "h2": "On the marina\nat CBbC",
-     "meta": "Santa Eulària · €115 with drinks"
-    },
-    {
-     "day": "Sun 27 · 13:00",
-     "h2": "Paella & tardeo\nat Roto",
-     "meta": "Marina Botafoch · €35"
-    }
-   ]
+   "dur": 1.6,
+   "bgc": "#5A2226",
+   "fg": "#D9B56C",
+   "kick": "Sunday · December",
+   "h1": "20",
+   "h1size": 330,
+   "big": "A living nativity in Jesús\n19:00 · free",
+   "bigsize": 52,
+   "bigAt": 0.3
   },
   {
-   "dur": 3.0,
-   "photo": "img/bank/village-market-winter.jpg",
-   "kick": "Music & traditions",
-   "items": [
-    {
-     "day": "Sat 19 · 13:00",
-     "h2": "Flamenco zambomba\nat the market",
-     "meta": "Vara de Rey · free"
-    },
-    {
-     "day": "Sat 19 · 21:00",
-     "h2": "Ones de llum\nby candlelight",
-     "meta": "Sant Antoni · free"
-    }
-   ]
-  },
-  {
-   "dur": 3.0,
-   "photo": "img/bank/eclipse-sunset.jpg",
-   "kick": "New Year's Eve",
-   "items": [
-    {
-     "day": "Nassau Beach Club",
-     "h2": "New Year's Eve\non the beach",
-     "meta": "dinner €199 · party from €15"
-    },
-    {
-     "day": "Lío Ibiza",
-     "h2": "Vintage\nNew Year's Eve",
-     "meta": "party from €40"
-    }
-   ]
-  },
-  {
-   "dur": 3.0,
+   "dur": 1.6,
    "bgc": "#1F3A4A",
    "fg": "#EADFC6",
-   "kick": "Kids & Family",
-   "items": [
-    {
-     "day": "Fri 18 · 16:00",
-     "h2": "Nadal Fest\nin es Pratet",
-     "meta": "Ibiza Town · free"
-    },
-    {
-     "day": "Sat 19 · 11:00",
-     "h2": "Christmas sweets\nworkshop",
-     "meta": "Las Dalias · free"
-    }
-   ]
+   "kick": "Monday · December",
+   "h1": "21",
+   "h1size": 330,
+   "big": "Solstice walk to Ibiza Henge\nCala Comte · 16:00",
+   "bigsize": 52,
+   "bigAt": 0.3
   },
   {
-   "dur": 3.6,
+   "dur": 1.6,
+   "bgc": "#A85A3C",
+   "fg": "#F4EBDD",
+   "kick": "Tuesday · December",
+   "h1": "22",
+   "h1size": 330,
+   "big": "Zambomba with the Coro Rociero\nSanta Eulària · 18:00 · free",
+   "bigsize": 52,
+   "bigAt": 0.3
+  },
+  {
+   "dur": 1.6,
+   "bgc": "#2F4A3E",
+   "fg": "#D9B56C",
+   "kick": "Wednesday · December",
+   "h1": "23",
+   "h1size": 330,
+   "big": "Tabanco: flamenco & zambombada\nSant Antoni · 20:00 · free",
+   "bigsize": 52,
+   "bigAt": 0.3
+  },
+  {
+   "dur": 1.6,
+   "bgc": "#5A2226",
+   "fg": "#D9B56C",
+   "kick": "Christmas Eve",
+   "h1": "24",
+   "h1size": 330,
+   "big": "Dinner on the marina at CBbC\n€115 with drinks",
+   "bigsize": 52,
+   "bigAt": 0.3
+  },
+  {
+   "dur": 1.6,
+   "bgc": "#20283F",
+   "fg": "#E8A98A",
+   "kick": "Christmas night",
+   "h1": "25",
+   "h1size": 330,
+   "big": "Ace of Hearts live\nIbiza Town · 20:00 · free",
+   "bigsize": 52,
+   "bigAt": 0.3
+  },
+  {
+   "dur": 1.6,
+   "bgc": "#A85A3C",
+   "fg": "#F4EBDD",
+   "kick": "Sant Esteve",
+   "h1": "26",
+   "h1size": 330,
+   "big": "Ritmo Encendío, a Latin party\nSant Antoni · 16:00 · free",
+   "bigsize": 52,
+   "bigAt": 0.3
+  },
+  {
+   "dur": 1.6,
+   "bgc": "#1F3A4A",
+   "fg": "#EADFC6",
+   "kick": "Sunday · December",
+   "h1": "27",
+   "h1size": 330,
+   "big": "Paella & tardeo at Roto\n13:00 · €35",
+   "bigsize": 52,
+   "bigAt": 0.3
+  },
+  {
+   "dur": 1.6,
+   "bgc": "#5E6246",
+   "fg": "#EFE6CF",
+   "kick": "Wednesday · December",
+   "h1": "30",
+   "h1size": 330,
+   "big": "Lasers & inflatables in the street\nIbiza Town · 11:00 · free",
+   "bigsize": 52,
+   "bigAt": 0.3
+  },
+  {
+   "dur": 1.6,
+   "bgc": "#20283F",
+   "fg": "#E8A98A",
+   "kick": "New Year's Eve",
+   "h1": "31",
+   "h1size": 330,
+   "big": "Dinner on the beach at Nassau\nor the party from €15",
+   "bigsize": 52,
+   "bigAt": 0.3
+  },
+  {
+   "dur": 3.4,
    "bgc": "#5A2226",
    "fg": "#D9B56C",
    "illu": "lantern",
-   "h1": "100+ things\nto do",
-   "big": "Every party, lunch, NYE dinner\nand kids' day — day by day",
+   "h1": "+100 more",
+   "h1size": 130,
+   "big": "Parties, lunches, NYE and kids,\nday by day",
    "url": "LINK IN BIO"
   }
  ]
