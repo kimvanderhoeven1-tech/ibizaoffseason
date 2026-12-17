@@ -2046,6 +2046,20 @@
   },
   {
    "date": "2026-12-17",
+   "time": "10:00",
+   "title": "Remember Who You Are — a morning with Her Visions in Santa Agnès",
+   "venue": "Samantha's home (address on booking)",
+   "town": "Santa Agnès",
+   "cat": "workshops",
+   "desc": "A morning to stop and think about what you want to create in the new year, at Samantha's home in the countryside of Santa Agnès. A guided meditation to connect with your intuition, writing down your intentions, making your own vision board, and time to draw oracle cards. Materials, coffee and tea included. 10:00–13:00 — write to Her Visions to book your place.",
+   "price": "€33 · materials, coffee & tea included",
+   "url": "https://hervisionsibiza.com/contact-us/",
+   "ig": "hervisionsibiza",
+   "img": "/img/listings/hervisions-es-vedra.jpg",
+   "credit": "Her Visions Ibiza"
+  },
+  {
+   "date": "2026-12-17",
    "time": "19:00",
    "title": "Pop-up: Jacint Carafí + Maria Casanovas & Vinya Lluny at Vino&Co",
    "venue": "Vino&Co, Can Bellotera (Sant Josep road km 1.6)",
@@ -2067,18 +2081,43 @@
    "url": "https://www.ibiza-spotlight.com/magazine/2026/11/things-do-month-on-ibiza-december-2026"
   },
   {
-   "date": "2026-12-17",
-   "time": "10:00",
-   "title": "Remember Who You Are — a morning with Her Visions in Santa Agnès",
-   "venue": "Samantha's home (address on booking)",
-   "town": "Santa Agnès",
+   "date": "2026-12-18",
+   "time": "",
+   "title": "Pink Christmas wreath workshop at STOOP",
+   "venue": "STOOP Ibiza",
+   "town": "",
    "cat": "workshops",
-   "desc": "A morning to stop and think about what you want to create in the new year, at Samantha's home in the countryside of Santa Agnès. A guided meditation to connect with your intuition, writing down your intentions, making your own vision board, and time to draw oracle cards. Materials, coffee and tea included. 10:00–13:00 — write to Her Visions to book your place.",
-   "price": "€33 · materials, coffee & tea included",
-   "url": "https://hervisionsibiza.com/contact-us/",
-   "ig": "hervisionsibiza",
-   "img": "/img/listings/hervisions-es-vedra.jpg",
-   "credit": "Her Visions Ibiza"
+   "desc": "Make a pink Christmas wreath with Flor del Mundo Ibiza at STOOP. Also on Monday 21 December. Time and price: ask STOOP via Instagram.",
+   "price": "Ask STOOP",
+   "url": "https://www.instagram.com/p/Dg7HOMvgn9_/",
+   "xmas": "fest",
+   "ig": "stoopibiza"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "16:00",
+   "title": "Nadal Fest — family Christmas festival in es Pratet",
+   "venue": "Plaça de Bob Marley, es Pratet",
+   "town": "Ibiza Town",
+   "cat": "kids",
+   "desc": "An afternoon of shows, games, workshops and inflatables for the kids, 16:00–20:00. Same again on Saturday at bar El Campito in Platja d'en Bossa.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "kids",
+   "local": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "16:00",
+   "title": "Kids' Day at the Sant Antoni Christmas market",
+   "venue": "Passeig de ses Fonts",
+   "town": "Sant Antoni",
+   "cat": "kids",
+   "desc": "Free inflatables 16:00–18:00 (the Friday Día del Niño), Papá Noel's workshop 17:00–20:00, then flamenco at 19:00 and Marc Cuevas and his band at 21:00 for the grown-ups.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-sant-antoni-2026-programa-completo-dia-por-dia/",
+   "xmas": "kids",
+   "local": true
   },
   {
    "date": "2026-12-18",
@@ -2092,17 +2131,65 @@
    "url": "https://welcometoibiza.com/agenda-ibiza/eventos-ibiza-consciente/reparalab-talleres/"
   },
   {
-   "date": "2026-12-19",
-   "time": "10:00",
-   "title": "Make-your-own hierbas walk",
-   "venue": "Sant Joan countryside",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "title": "Eivissa Gospel Choir Christmas concert",
+   "venue": "Sant Vicent de sa Cala church",
    "town": "Sant Joan",
-   "cat": "workshops",
-   "desc": "A countryside walk with Walking Ibiza to gather the plants, then a workshop to make your own bottle of the island's liqueur. Date follows last year's pattern.",
-   "price": "Ticketed",
-   "url": "https://www.ibiza-spotlight.com/magazine/2024/11/things-do-month-on-ibiza-december-2024",
-   "local": true,
-   "tbc": true
+   "cat": "music",
+   "desc": "The island's gospel choir sings Christmas in the little church above Cala Sant Vicent.",
+   "price": "Ask at the door",
+   "url": "https://ibizalovers.es/magazine/navidad-ibiza-2026/",
+   "xmas": "fest"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "20:30",
+   "title": "Dinner for One — the New Year classic on stage",
+   "venue": "Teatro España",
+   "town": "Santa Eulària",
+   "cat": "culture",
+   "desc": "The sketch the whole of northern Europe watches on New Year's Eve, played live in Santa Eulària's theatre.",
+   "price": "€10",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "fest"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "22:30",
+   "title": "Pachacha: Lost Faces",
+   "venue": "Pachacha, Pacha Ibiza",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "The winter club inside Pacha, Fridays and Saturdays 22:30–05:00. Entry at the door, free for Ibiza residents while there's room, and included with a Pacha Restaurant dinner. Mauromusica on Saturday 19th, Pachacha Presents on Christmas night.",
+   "price": "Free for residents",
+   "url": "https://www.noudiari.es/empresas/pacha-ibiza-celebra-la-navidad-y-despide-2026-con-cena-musica-y-tradicion/",
+   "xmas": "party"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "",
+   "title": "Christmas Coffee Party by MONIN at STOOP",
+   "venue": "STOOP Ibiza",
+   "town": "",
+   "cat": "food",
+   "desc": "A live DJ set, festive drinks and breakfast specials. Bring your bestie or your coffee date.",
+   "price": "Free entry",
+   "url": "https://www.instagram.com/p/Dg7HOMvgn9_/",
+   "xmas": "party",
+   "ig": "stoopibiza"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "09:00",
+   "title": "BOHO Christmas Charity Reunion",
+   "venue": "Santa Gertrudis",
+   "town": "Santa Gertrudis",
+   "cat": "sport",
+   "desc": "A morning for a good cause, 09:00–14:30: a hike, breathwork, then sauna and ice bath.",
+   "price": "Donation from €20",
+   "url": "https://www.instagram.com/p/Dg8DnA9iF13/",
+   "xmas": "fest"
   },
   {
    "date": "2026-12-19",
@@ -2114,33 +2201,158 @@
    "desc": "The festive edition: a two-hour countryside walk foraging the herbs, then an hour making your own bottle of Hierbas Ibicencas — a handmade gift, or one for yourself. 5 km, easy.",
    "price": "€35 incl. walk, workshop and your bottle",
    "url": "https://ibizaoutdoors.com/events/hierbas-making-walk-workshop-8/",
+   "local": true,
+   "xmas": "fest"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "10:00",
+   "title": "Guided walk through Ses Salines Natural Park",
+   "venue": "Ses Salines",
+   "town": "Sant Josep",
+   "cat": "sport",
+   "desc": "A free guided walk through the salt pans and the natural park, 10:00–14:00. Registration needed — details in the post. A free talk follows on Tuesday 22 December at 19:30 in the ses Figueretes library.",
+   "price": "Free · register",
+   "url": "https://www.instagram.com/p/DhCfAkDtYW-/",
+   "local": true
+  },
+  {
+   "date": "2026-12-19",
+   "time": "11:00",
+   "title": "Traditional Christmas sweets workshop at Las Dalias",
+   "venue": "Las Dalias Christmas market",
+   "town": "Sant Carles",
+   "cat": "workshops",
+   "desc": "Learn to make the island's traditional Christmas sweets at the Christmas market, 11:00–14:00. Free, no need to sign up — good with kids.",
+   "price": "Free",
+   "url": "https://www.instagram.com/p/Dg1HFdAjEp6/",
+   "xmas": "kids",
    "local": true
   },
   {
    "date": "2026-12-19",
    "time": "12:00",
-   "title": "Fira de sa Sobrassada",
-   "venue": "Sant Josep village",
-   "town": "Sant Josep",
-   "cat": "island",
-   "desc": "Sobrassada fair with workshops, frita tasting, tapas and live music; repeats in the Sant Jordi tent the following Saturday. Date follows last year's pattern.",
+   "title": "Juntos × Triboo Winter Solstice",
+   "venue": "Juntos Farm",
+   "town": "Santa Eulària",
+   "cat": "music",
+   "desc": "The farm marks the shortest days of the year with Triboo, from midday. Tickets via the link in the Juntos bio.",
+   "price": "€20",
+   "url": "https://www.instagram.com/p/Dg7hlB-jc5W/",
+   "xmas": "party"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "13:00",
+   "title": "Paripé Saturdays at Nassau Beach Club",
+   "venue": "Nassau Beach Club",
+   "town": "Platja d'en Bossa",
+   "cat": "food",
+   "desc": "Long Saturday lunch by the sea with music, on the 19th and again on the 26th.",
+   "price": "€39 menu",
+   "url": "https://www.ibiza-spotlight.com/magazine/2026/11/things-do-month-on-ibiza-december-2026",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "13:00",
+   "title": "Flamenco zambomba at the Vara de Rey food market",
+   "venue": "Vara de Rey gastronomic market",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "Andalusian Christmas carols round the zambomba drum with Flamenco Puro Eivissa at 13:00, again at 20:00, between the food stalls. Again on the 23rd at 21:30.",
    "price": "Free",
-   "url": "https://lavozdeibiza.com/actualidad/sant-josep-abre-la-temporada-navidena-con-un-programa-destacado-y-casi-100-actividades-por-descubrir/",
-   "local": true,
-   "tbc": true
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "fest",
+   "local": true
+  },
+  {
+   "date": "2026-12-19",
+   "time": "19:00",
+   "title": "Christmas concert — Banda Sinfónica & Cor Ciutat d'Eivissa",
+   "venue": "Can Ventosa",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "The town's symphonic band and choir's Christmas concert.",
+   "price": "See Can Ventosa",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "fest"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "19:00",
+   "title": "Rubén Simeó — trumpet Christmas concert",
+   "venue": "Palacio de Congresos",
+   "town": "Santa Eulària",
+   "cat": "music",
+   "desc": "The Spanish trumpet virtuoso in concert.",
+   "price": "€10 online · €12 at the door",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "fest"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "20:00",
+   "title": "La Verbenita — party at the Sant Antoni Christmas market",
+   "venue": "Passeig de ses Fonts",
+   "town": "Sant Antoni",
+   "cat": "music",
+   "desc": "A village verbena on the market square, 20:00 to midnight.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-sant-antoni-2026-programa-completo-dia-por-dia/",
+   "xmas": "party",
+   "local": true
   },
   {
    "date": "2026-12-19",
    "time": "20:30",
+   "title": "Junts per Nadal — choirs and organ",
+   "venue": "Sant Josep church",
+   "town": "Sant Josep",
+   "cat": "music",
+   "desc": "Choirs and the church organ together for Christmas in the white church of Sant Josep.",
+   "price": "Free",
+   "url": "https://ibizalovers.es/magazine/navidad-ibiza-2026/",
+   "xmas": "fest",
+   "local": true
+  },
+  {
+   "date": "2026-12-19",
+   "time": "21:00",
    "title": "Ones de llum — candlelit concert and videomapping",
    "venue": "Can Bonet church",
    "town": "Sant Antoni",
    "cat": "music",
-   "desc": "A classical concert with theremin in a candlelit church, the lights projected on the walls. Date follows last year's pattern.",
+   "desc": "Piano and cello in a candlelit church, with images projected on the walls. Free: online booking is full, the remaining seats are handed out at the church door from 20:00 until it is full.",
    "price": "Free",
-   "url": "https://www.ibiza-spotlight.com/magazine/2024/11/things-do-month-on-ibiza-december-2024",
+   "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-sant-antoni-2026-programa-completo-dia-por-dia/",
    "local": true,
-   "tbc": true
+   "xmas": "fest"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "21:00",
+   "title": "Sobrassada Rock — 18th edition",
+   "venue": "Village tent (envelat), Sant Josep",
+   "town": "Sant Josep",
+   "cat": "music",
+   "desc": "The village rock night the evening before the sobrassada fair, with Billy Flamingos and Miss Indiespensables.",
+   "price": "Free",
+   "url": "https://ibizalovers.es/magazine/navidad-ibiza-2026/",
+   "xmas": "party",
+   "local": true
+  },
+  {
+   "date": "2026-12-19",
+   "time": "23:30",
+   "title": "Es Paradis Christmas Saturdays",
+   "venue": "Es Paradis",
+   "town": "Sant Antoni",
+   "cat": "music",
+   "desc": "The only big club open every winter Saturday: a techno room and a reggaeton room with the residents, 23:30–06:00, on the 19th and 26th.",
+   "price": "Free for residents · tickets with drink",
+   "url": "https://welcometoibiza.com/en/agenda-ibiza/fiestas/fiesta-sabados-invierno-es-paradis/",
+   "xmas": "party"
   },
   {
    "date": "2026-12-20",
@@ -2152,7 +2364,8 @@
    "desc": "Village fun run from a 50-metre baby race to 6 km for seniors; bring used sportswear to donate.",
    "price": "Free / donation",
    "url": "https://ibiza-spotlight.com/event/cursa-de-sa-salsa-san-jose",
-   "local": true
+   "local": true,
+   "xmas": "fest"
   },
   {
    "date": "2026-12-20",
@@ -2168,16 +2381,129 @@
   },
   {
    "date": "2026-12-20",
-   "time": "17:00",
-   "title": "Vincles — immersive family theatre in the lighthouse",
-   "venue": "Far de ses Coves Blanques",
-   "town": "Sant Antoni",
-   "cat": "kids",
-   "desc": "A 50-minute interactive journey through the history of human bonds, for ages 6 and up; sessions at 17:00, 18:15 and 19:15 on several dates until 4 January. Book by email. Date follows last year's pattern.",
-   "price": "Free, booking required",
-   "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2025/12/02/2523623/espectaculo-vincles-vuelve-sant-antoni.html",
+   "time": "11:00",
+   "title": "Fira de sa Sobrassada",
+   "venue": "Next to the town hall, Sant Josep",
+   "town": "Sant Josep",
+   "cat": "island",
+   "desc": "The fourth sobrassada fair: ball pagès at 12:00, kids' activities and live cooking until 14:00. A second edition follows in the Sant Jordi tent on Sunday 27 December.",
+   "price": "Free",
+   "url": "https://ibizalovers.es/magazine/navidad-ibiza-2026/",
    "local": true,
-   "tbc": true
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "11:00",
+   "title": "Piruleto — the free Christmas train",
+   "venue": "Av. Isidor Macabich, opposite Parque de la Paz",
+   "town": "Ibiza Town",
+   "cat": "kids",
+   "desc": "A free ride round town every 45 minutes: 11:00, 11:45, 12:30, 13:15, 17:00, 17:45, 18:30, 19:15. Second stop outside Delta Discos on Av. España. Again on Sunday 27th.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "kids",
+   "local": true
+  },
+  {
+   "date": "2026-12-20",
+   "time": "11:30",
+   "title": "Cachirulo Christmas show",
+   "venue": "Passeig de s'Alamera",
+   "town": "Santa Eulària",
+   "cat": "kids",
+   "desc": "Ibiza's favourite children's entertainer at the Christmas market.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "kids",
+   "local": true
+  },
+  {
+   "date": "2026-12-20",
+   "time": "12:30",
+   "title": "Papá Noel visits the Las Dalias Christmas market",
+   "venue": "Las Dalias",
+   "town": "Sant Carles",
+   "cat": "kids",
+   "desc": "Santa at the hippy market's Christmas edition, from 12:30. The market is open 11:00–17:00.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/mercadillos-de-navidad-en-ibiza-2026-donde-estan-horarios-y-actividades-hasta-reyes/",
+   "xmas": "kids"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "16:30",
+   "title": "Santa's parade in es Puig d'en Valls, then Mag Albert",
+   "venue": "Centro Cultural, es Puig d'en Valls",
+   "town": "Santa Eulària",
+   "cat": "kids",
+   "desc": "Papá Noel parades at 16:30, then La magia de la Navidad with Mag Albert at 17:30. Santa is in Santa Gertrudis at 12:30 the same day.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "kids",
+   "local": true
+  },
+  {
+   "date": "2026-12-20",
+   "time": "18:00",
+   "title": "Operación Santa — children's musical",
+   "venue": "Can Ventosa",
+   "town": "Ibiza Town",
+   "cat": "kids",
+   "desc": "A Christmas musical for families. Also Monday 21st at 18:00, and free in Sant Josep (Caló de s'Oli auditorium) on the 23rd at 11:00 and 17:00.",
+   "price": "See Can Ventosa",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "kids"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "19:00",
+   "title": "Living nativity in Jesús",
+   "venue": "Plaça de Jesús",
+   "town": "Jesús",
+   "cat": "culture",
+   "desc": "The village nativity scene acted out on the church square.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "fest",
+   "local": true
+  },
+  {
+   "date": "2026-12-20",
+   "time": "19:00",
+   "title": "Big Band — 10th anniversary Christmas concert",
+   "venue": "Christmas tent, Vara de Rey",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "Swing and big-band Christmas in the tent on the boulevard.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "fest"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "",
+   "title": "Pink Christmas wreath workshop at STOOP",
+   "venue": "STOOP Ibiza",
+   "town": "",
+   "cat": "workshops",
+   "desc": "Second date of STOOP's pink Christmas wreath workshop with Flor del Mundo Ibiza. Time and price: ask STOOP via Instagram.",
+   "price": "Ask STOOP",
+   "url": "https://www.instagram.com/p/Dg7HOMvgn9_/",
+   "xmas": "fest",
+   "ig": "stoopibiza"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:30",
+   "title": "Christmas horse walk",
+   "venue": "Details on request",
+   "town": "",
+   "cat": "sport",
+   "desc": "A festive walk with horses in a small group, at 15:30. Exact meeting point and price via the organiser on Instagram.",
+   "price": "Ask the organiser",
+   "url": "https://www.instagram.com/p/DhCkbxmlyto/",
+   "xmas": "kids"
   },
   {
    "date": "2026-12-21",
@@ -2189,7 +2515,8 @@
    "desc": "A community walk on the shortest day of the year: the coastal path from Cala Comte past the rave cave to the Time & Space circle of thirteen monoliths, and the sunset that marks the return of the light. 5 km, about 2.5 hours, easy with a narrow cliff-top stretch.",
    "price": "Donation €15 / €20 / €25",
    "url": "https://ibizaoutdoors.com/events/winter-solstice-walk-ibiza-henge/",
-   "local": true
+   "local": true,
+   "xmas": "fest"
   },
   {
    "date": "2026-12-21",
@@ -2200,7 +2527,21 @@
    "cat": "food",
    "desc": "Three days before Christmas the shop opens a selection of bottles to taste by the glass before you buy for the table. Also 22 and 23 December.",
    "price": "By the glass",
-   "url": "https://www.instagram.com/vinoycoibiza/"
+   "url": "https://www.instagram.com/vinoycoibiza/",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "17:00",
+   "title": "Hifas.33 — immersive family experience in the lighthouse",
+   "venue": "Far de ses Coves Blanques",
+   "town": "Sant Antoni",
+   "cat": "kids",
+   "desc": "A 50-minute immersive journey about regenerating the forest, for ages 6 and up, in the old lighthouse. Sessions at 17:00, 18:15 and 19:15 on most days until 3 January. Booking required by email.",
+   "price": "Booking required",
+   "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-sant-antoni-2026-programa-completo-dia-por-dia/",
+   "xmas": "kids",
+   "local": true
   },
   {
    "date": "2026-12-21",
@@ -2218,15 +2559,52 @@
   },
   {
    "date": "2026-12-21",
-   "time": "19:00",
-   "title": "Coro BRAVO charity Christmas concert",
-   "venue": "Can Ventosa",
+   "time": "18:30",
+   "title": "Papá Noel visits Sant Josep",
+   "venue": "Sant Josep village",
+   "town": "Sant Josep",
+   "cat": "kids",
+   "desc": "Santa comes to Sant Josep on the 21st and to Sant Jordi on the 22nd.",
+   "price": "Free",
+   "url": "https://ibizalovers.es/magazine/navidad-ibiza-2026/",
+   "xmas": "kids",
+   "local": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": "17:00",
+   "title": "Christmas toast with Verónica San Juan",
+   "venue": "Christmas tent, Vara de Rey",
    "town": "Ibiza Town",
    "cat": "music",
-   "desc": "Gospel and pop choir in aid of the Figueretes neighbourhood. Date follows last year's pattern.",
-   "price": "€10 donation",
-   "url": "https://welcometoibiza.com/agenda-ibiza/actividades/programa-de-fiestas-de-navidad-en-ibiza-ciudad/",
-   "tbc": true
+   "desc": "A Christmas brindis with live music in the boulevard tent.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "party"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:00",
+   "title": "Zambomba with the Coro Rociero",
+   "venue": "Plaça d'Espanya",
+   "town": "Santa Eulària",
+   "cat": "music",
+   "desc": "Andalusian Christmas songs in front of the town hall.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "fest"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "19:30",
+   "title": "Talk: Ses Salines Natural Park",
+   "venue": "Ses Figueretes library",
+   "town": "Ibiza Town",
+   "cat": "culture",
+   "desc": "A free talk at the neighbourhood library, following Saturday's guided walk through the salt pans.",
+   "price": "Free",
+   "url": "https://www.instagram.com/p/DhCfAkDtYW-/",
+   "local": true
   },
   {
    "date": "2026-12-23",
@@ -2242,15 +2620,51 @@
   },
   {
    "date": "2026-12-23",
-   "time": "10:30",
+   "time": "10:00",
    "title": "Papá Noel parades through town",
    "venue": "Port → Vara de Rey",
    "town": "Ibiza Town",
    "cat": "kids",
-   "desc": "Two morning parades on the 23rd and 24th, with Santa's Band on the Road touring Figueretes and Platja d'en Bossa. Date follows last year's pattern.",
+   "desc": "Papá Noel and his magical entourage parade from the port to Vara de Rey on the mornings of the 23rd and the 24th. Photos with the kids at his house on Vara de Rey afterwards.",
    "price": "Free",
-   "url": "https://welcometoibiza.com/agenda-ibiza/actividades/programa-de-fiestas-de-navidad-en-ibiza-ciudad/",
-   "tbc": true
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "kids"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "12:00",
+   "title": "Free kids' film: Kung Fu Panda 4",
+   "venue": "Teatro España",
+   "town": "Santa Eulària",
+   "cat": "kids",
+   "desc": "A free Christmas-holiday screening at the town theatre.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "kids"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "19:00",
+   "title": "El pintor de estrellas — family theatre",
+   "venue": "Christmas tent, Vara de Rey",
+   "town": "Ibiza Town",
+   "cat": "kids",
+   "desc": "Family theatre in the boulevard tent.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "kids"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "20:00",
+   "title": "Tabanco — flamenco and zambombada",
+   "venue": "Passeig de ses Fonts",
+   "town": "Sant Antoni",
+   "cat": "music",
+   "desc": "Flamenco concert with a taste of a Jerez-style zambombada, 20:00–23:00.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-sant-antoni-2026-programa-completo-dia-por-dia/",
+   "xmas": "party"
   },
   {
    "date": "2026-12-24",
@@ -2263,7 +2677,68 @@
    "price": "4 courses €59.50 · or à la carte",
    "url": "https://higo.resos.com/booking",
    "local": true,
-   "tbc": true
+   "tbc": true,
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "",
+   "title": "Christmas Eve dinner at Hostal La Torre",
+   "venue": "Hostal La Torre, Cap Negret",
+   "town": "Sant Antoni",
+   "cat": "food",
+   "desc": "Sunset over the sea, then king-crab croquettes, scallops, cod or Iberian pork cheek and a panettone torrija, with half a bottle of wine each and a DJ. Vegetarian and children's menus. Also on New Year's Eve. Book on 971 34 22 71.",
+   "price": "Set menu · book",
+   "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/nochebuena-y-nochevieja-en-ibiza-dos-cenas-frente-al-mar-en-hostal-la-torre/",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "",
+   "title": "Christmas Eve dinner at Grill Sant Antoni",
+   "venue": "Grill Sant Antoni, c/ Bisbe Torres 5",
+   "town": "Sant Antoni",
+   "cat": "food",
+   "desc": "A Christmas Eve menu opposite the church: gilda and boquerones to start, then a choice of three starters, mains (one vegetarian) and desserts. Kids' menu €30. Book on 971 340 451.",
+   "price": "€70 · drinks extra",
+   "url": "https://welcometoibiza.com/agenda-ibiza/lifestyle/menus-de-nochebuena-y-nochevieja-en-grill-sant-antoni/",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "",
+   "title": "Christmas Eve & Christmas Day with Ibiza Food Studio",
+   "venue": "Taller Sa Penya (dinner) · Bistro Mondo, Sant Joan (lunch)",
+   "town": "Ibiza Town",
+   "cat": "food",
+   "desc": "A Scandinavian-leaning Christmas: gravlax, vitello tonnato and foie gras, duck à l'orange or hake, risalamande for dessert. Dinner in Sa Penya, lunch in Sant Joan, or the same menu delivered home (€100).",
+   "price": "€150 all in · home catering €100",
+   "url": "https://www.ibzfoodstudio.com/christmascelebration",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "",
+   "title": "Christmas Eve dinner & Christmas Day lunch at Jara",
+   "venue": "Jara, The Standard",
+   "town": "Ibiza Town",
+   "cat": "food",
+   "desc": "The Standard's restaurant on the harbour does a Christmas Eve dinner and a Christmas Day lunch; the Green Room takes over on New Year's Eve.",
+   "price": "Book via The Standard",
+   "url": "https://www.lofficielibiza.com/ibiza/christmas-and-new-years-eve-at-the-standard-ibiza",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "00:30",
+   "title": "Hippy House Soul & Christmas at Teatro Pereyra",
+   "venue": "Teatro Pereyra",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "Roots house in a 360° Boiler Room-style set-up: Eli Rojas b2b Gigi Rojas, Ainsley May, Davalo and friends, 00:30–06:00. Listed for Thursday 24 December — check the night on the ticket page.",
+   "price": "From €14 with a drink",
+   "url": "https://welcometoibiza.com/en/agenda-ibiza/fiestas/nochebuena-en-el-teatro-pereyra/",
+   "xmas": "party"
   },
   {
    "date": "2026-12-24",
@@ -2274,7 +2749,47 @@
    "cat": "food",
    "desc": "Shop and bar open from 10:00 until close on the 24th — a glass, something to nibble, and the last bottles for tonight.",
    "price": "Bar prices",
-   "url": "https://www.instagram.com/vinoycoibiza/"
+   "url": "https://www.instagram.com/vinoycoibiza/",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "11:00",
+   "title": "Santa's parade in Santa Eulària, then a free magic show",
+   "venue": "Streets of Santa Eulària → Teatro España",
+   "town": "Santa Eulària",
+   "cat": "kids",
+   "desc": "Papá Noel parades through town at 11:00, then La magia de la Navidad at the theatre at noon and letters to Santa.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "kids",
+   "local": true
+  },
+  {
+   "date": "2026-12-24",
+   "time": "12:00",
+   "title": "Christmas Eve at the Sant Antoni market",
+   "venue": "Passeig de ses Fonts",
+   "town": "Sant Antoni",
+   "cat": "kids",
+   "desc": "A Christmas musical with Papá Noel and Mamá Noel at noon, the ugly Christmas jumper contest at 13:00, and Que me quiten lo bailao live at 13:30.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-sant-antoni-2026-programa-completo-dia-por-dia/",
+   "xmas": "kids",
+   "local": true
+  },
+  {
+   "date": "2026-12-24",
+   "time": "12:00",
+   "title": "Nadal Dance — Christmas Eve on Vara de Rey",
+   "venue": "Vara de Rey gastronomic market",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "The town's Christmas Eve day party: Kike Torres, Nano Vergel, Yor-D, Oscar Colorado and Félix Da Funk 12:00–20:00. Round the corner, a tardeo with DJs Jordi Cardona and Aaron del Valle on Plaça del Parc 13:00–20:00.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "party",
+   "local": true
   },
   {
    "date": "2026-12-24",
@@ -2286,7 +2801,8 @@
    "desc": "The island's medieval Christmas verses, sung with flute, drum and castanets: Sant Antoni at 19:00, Santa Eulària and Sant Josep at midnight. Also Sant Miquel 26 Dec 10:30, Sant Joan 26 Dec 11:30, Santa Gertrudis 31 Dec midday, el Roser in Dalt Vila 31 Dec 19:00.",
    "price": "Free",
    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/arrenca-el-programa-de-caramelles-de-nadal/",
-   "local": true
+   "local": true,
+   "xmas": "fest"
   },
   {
    "date": "2026-12-25",
@@ -2299,7 +2815,21 @@
    "price": "4 courses €59.50 · or à la carte",
    "url": "https://higo.resos.com/booking",
    "local": true,
-   "tbc": true
+   "tbc": true,
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "11:00",
+   "title": "Christmas Day mass with a living nativity",
+   "venue": "Puig de Missa church",
+   "town": "Santa Eulària",
+   "cat": "culture",
+   "desc": "The catechism children act out the nativity during the Christmas morning mass on the hill.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "fest",
+   "local": true
   },
   {
    "date": "2026-12-25",
@@ -2311,7 +2841,20 @@
    "local": true,
    "desc": "A traditional Christmas lunch in the heart of Santa Gertrudis, 14:00–18:00: a three-course Christmas menu with all the trimmings, festive music, entertainment for the kids and a Christmas present for every child. Book via WhatsApp +34 654 041 800 or info@lachickeria.es.",
    "price": "€85 · three-course menu · book",
-   "url": "https://www.instagram.com/p/DgwnjFYCL9Y/"
+   "url": "https://www.instagram.com/p/DgwnjFYCL9Y/",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "20:00",
+   "title": "Christmas night: Ace of Hearts live",
+   "venue": "Vara de Rey gastronomic market",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "Most of the island is at home; the food market on Vara de Rey isn't. Live music 20:00–23:00.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "party"
   },
   {
    "date": "2026-12-26",
@@ -2324,7 +2867,21 @@
    "price": "4 courses €59.50 · or à la carte",
    "url": "https://higo.resos.com/booking",
    "local": true,
-   "tbc": true
+   "tbc": true,
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "10:00",
+   "title": "DiverNadal — free kids' holiday programme in Sant Josep",
+   "venue": "Can Guerxo sports centre",
+   "town": "Sant Josep",
+   "cat": "kids",
+   "desc": "Games and activities for children from 26 to 30 December, 10:00–13:30 and 16:30–19:30.",
+   "price": "Free",
+   "url": "https://ibizalovers.es/magazine/navidad-ibiza-2026/",
+   "xmas": "kids",
+   "local": true
   },
   {
    "date": "2026-12-26",
@@ -2336,7 +2893,8 @@
    "desc": "The island's 'second Christmas': mass with caramelles, procession and ball pagès on the square.",
    "price": "Free",
    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2024/12/27/2297243/sant-joan-sigue-fiel-cita-anual-mitjana-festa-nadal.html",
-   "local": true
+   "local": true,
+   "xmas": "fest"
   },
   {
    "date": "2026-12-26",
@@ -2352,16 +2910,91 @@
   },
   {
    "date": "2026-12-26",
+   "time": "11:00",
+   "title": "Nadal a pedal — family pedal cars",
+   "venue": "Plaça de Sa Peixateria, La Marina",
+   "town": "Ibiza Town",
+   "cat": "kids",
+   "desc": "Family pedal carts to ride from the fish-market square, 11:00–14:00 on the 26th, 28th, 29th, 30th and 31st.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "kids",
+   "local": true
+  },
+  {
+   "date": "2026-12-26",
+   "time": "11:00",
+   "title": "Inflatables at the Santa Eulària Christmas market",
+   "venue": "Passeig de s'Alamera",
+   "town": "Santa Eulària",
+   "cat": "kids",
+   "desc": "Bouncy castles and workshops every day 26–31 December, 11:00–18:00, plus afternoons in es Puig d'en Valls (17:00–21:00) on the 26th and 27th.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "kids",
+   "local": true
+  },
+  {
+   "date": "2026-12-26",
+   "time": "12:00",
+   "title": "Vermut a 45 RPM — vinyl vermouth at the Santa Eulària market",
+   "venue": "Passeig de s'Alamera",
+   "town": "Santa Eulària",
+   "cat": "music",
+   "desc": "DJ Javi Box spins 45s with friends, 12:00–16:00: the Sant Esteve aperitivo.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "party",
+   "local": true
+  },
+  {
+   "date": "2026-12-26",
+   "time": "13:00",
+   "title": "Los del Varadero & Que te quiten lo bailao",
+   "venue": "Vara de Rey gastronomic market",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "Rumba and Spanish pop at the food market on Sant Esteve: 13:00 and 21:30.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "party"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "16:00",
+   "title": "Ritmo Encendío — Latin party",
+   "venue": "Passeig de ses Fonts",
+   "town": "Sant Antoni",
+   "cat": "music",
+   "desc": "Salsa, bachata and reggaeton on the Christmas market square, 16:00–23:00.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-sant-antoni-2026-programa-completo-dia-por-dia/",
+   "xmas": "party"
+  },
+  {
+   "date": "2026-12-26",
    "time": "17:00",
    "title": "Concurs de Salsa de Nadal — the Christmas sauce contest",
    "venue": "Vara de Rey tent",
    "town": "Ibiza Town",
    "cat": "island",
-   "desc": "Residents bring a jar of salsa de Nadal, the almond-and-broth Christmas sauce, to be judged, with ball pagès by the Colla de sa Bodega. Date follows last year's pattern.",
+   "desc": "Residents bring a jar of salsa de Nadal, the almond-and-broth Christmas sauce, to be judged, with xacota pagesa (Ibizan folk singing) in the tent, 17:00–20:00.",
    "price": "Free",
-   "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/ibiza-vive-una-navidad-llena-de-cabalgatas-musica-y-propuestas-para-residentes-y-visitantes/",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
    "local": true,
-   "tbc": true
+   "xmas": "fest"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "19:00",
+   "title": "Teen gala party (14–17)",
+   "venue": "Sa Peixateria, La Marina",
+   "town": "Ibiza Town",
+   "cat": "kids",
+   "desc": "A dressed-up party for teenagers, 19:00 to midnight. Elegant dress.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "kids"
   },
   {
    "date": "2026-12-27",
@@ -2376,6 +3009,92 @@
    "local": true
   },
   {
+   "date": "2026-12-27",
+   "time": "11:00",
+   "title": "Fira de sa Sobrassada — Sant Jordi edition",
+   "venue": "Village tent (envelat), Sant Jordi",
+   "town": "Sant Jordi",
+   "cat": "food",
+   "desc": "Second sobrassada fair, 11:00–17:00, with a sobrassada-making workshop and fried pork, squid and sobrassada served at 14:00.",
+   "price": "€5",
+   "url": "https://ibizalovers.es/magazine/navidad-ibiza-2026/",
+   "xmas": "food",
+   "local": true
+  },
+  {
+   "date": "2026-12-27",
+   "time": "11:00",
+   "title": "Music Run — 5 km",
+   "venue": "From bar Santería",
+   "town": "Ibiza Town",
+   "cat": "sport",
+   "desc": "An easy 5 km run with music, then rumba with Moi 13:00–15:00.",
+   "price": "See organisers",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "fest"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "11:30",
+   "title": "Un viaje de Navidad — puppet show",
+   "venue": "Passeig de s'Alamera",
+   "town": "Santa Eulària",
+   "cat": "kids",
+   "desc": "ImproIbiza's Christmas puppet show at the market.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "kids",
+   "local": true
+  },
+  {
+   "date": "2026-12-27",
+   "time": "13:00",
+   "title": "Sun-Rice & Tardeo — Sunday paella at Roto",
+   "venue": "Roto, Marina Botafoch",
+   "town": "Ibiza Town",
+   "cat": "food",
+   "desc": "Sunday paella menu with live music from 13:00, every Sunday through the holidays.",
+   "price": "€35 menu",
+   "url": "https://www.ibiza-spotlight.com/event/dance-dine-and-delight-roto-club",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "19:00",
+   "title": "New Year lyric gala",
+   "venue": "Can Ventosa",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "Opera and zarzuela favourites to see the year out.",
+   "price": "See Can Ventosa",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "fest"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "18:00",
+   "title": "Els follets del Pare Noel — kids' musical",
+   "venue": "Christmas tent, Vara de Rey",
+   "town": "Ibiza Town",
+   "cat": "kids",
+   "desc": "Santa's elves, a children's musical in the boulevard tent.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "kids"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "18:00",
+   "title": "Eivissa en su salsa — bachata class and social dance",
+   "venue": "Christmas tent, Vara de Rey",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "A bachata workshop 18:00–19:00, then social dancing until 23:30 with DJ Sherlock, DJ Avi, DJ Naccarato and Silviana Guerrero. Organised by ASPANADIF.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "party"
+  },
+  {
    "date": "2026-12-30",
    "time": "09:15",
    "title": "Formentera eBike day with Ibiza Outdoors",
@@ -2388,6 +3107,30 @@
    "local": true
   },
   {
+   "date": "2026-12-30",
+   "time": "11:00",
+   "title": "C19 al carrer — laser combat and inflatables",
+   "venue": "C19 youth centre & Plaça dels Jutjats",
+   "town": "Ibiza Town",
+   "cat": "kids",
+   "desc": "Laser combat, bouncy castles and games in the street, 11:00–14:00.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "kids"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "18:00",
+   "title": "Youth New Year's Eve party (14–17)",
+   "venue": "Teatro España",
+   "town": "Santa Eulària",
+   "cat": "kids",
+   "desc": "An early New Year's party for teenagers with DJ José Díaz, 18:00–22:00.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "kids"
+  },
+  {
    "date": "2026-12-31",
    "time": "",
    "title": "Cava and a free oliebol at Amigos",
@@ -2397,7 +3140,8 @@
    "desc": "New Year's Eve the Dutch way: a glass of cava in the afternoon with a free oliebol, the fried dough ball the Netherlands eats by the dozen on the last day of the year. More oliebollen to buy on the spot. Exact time to be confirmed; WhatsApp +34 619 82 34 08.",
    "price": "Free oliebol with a glass of cava",
    "url": "https://www.amigosibiza.com/",
-   "tbc": true
+   "tbc": true,
+   "xmas": "food"
   },
   {
    "date": "2026-12-31",
@@ -2409,7 +3153,44 @@
    "desc": "An all-in New Year's Eve in Cala Llonga: unlimited bites from the buffet and unlimited drinks for one price, and a party into the new year. Start time to be confirmed; book via WhatsApp +34 619 82 34 08.",
    "price": "€75 · unlimited buffet & drinks · book",
    "url": "https://www.amigosibiza.com/",
-   "tbc": true
+   "tbc": true,
+   "xmas": "party"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "",
+   "title": "New Year's Eve at Grill Sant Antoni — dinner and open bar",
+   "venue": "Grill Sant Antoni, c/ Bisbe Torres 5",
+   "town": "Sant Antoni",
+   "cat": "food",
+   "desc": "Welcome cava, starters, lamb, turrón, good Spanish wines, the grapes, and an open bar with DJ Koko until 02:00. Teens €95, kids €65. Book on 971 340 451.",
+   "price": "€140 all in",
+   "url": "https://welcometoibiza.com/agenda-ibiza/lifestyle/menus-de-nochebuena-y-nochevieja-en-grill-sant-antoni/",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "",
+   "title": "New Year's Eve dinner at Hostal La Torre",
+   "venue": "Hostal La Torre, Cap Negret",
+   "town": "Sant Antoni",
+   "cat": "food",
+   "desc": "The last sunset of the year from the clifftop, then oysters, clams with bouillabaisse, sea bass or Angus sirloin and chocolate tart, wine and cava until midnight, grapes and a DJ. Kids' menu. Book on 971 34 22 71.",
+   "price": "Set menu · book",
+   "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/nochebuena-y-nochevieja-en-ibiza-dos-cenas-frente-al-mar-en-hostal-la-torre/",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "",
+   "title": "New Year's Eve with Ibiza Food Studio",
+   "venue": "Taller Sa Penya",
+   "town": "Ibiza Town",
+   "cat": "food",
+   "desc": "Hamachi crudo, lobster ravioli and foie gras, cod or beef tenderloin, then the party. Or the menu delivered home (€130).",
+   "price": "€200 all in",
+   "url": "https://www.ibzfoodstudio.com/christmascelebration",
+   "xmas": "food"
   },
   {
    "date": "2026-12-31",
@@ -2418,22 +3199,36 @@
    "venue": "Akasha, Las Dalias",
    "town": "North Ibiza",
    "cat": "music",
-   "desc": "Oriol Calvo, DJ Ino and Seb Vedra from half past midnight; PaloSanto does a New Year's dinner with club access.",
-   "price": "Ticketed, cheaper online",
-   "url": "https://www.ibiza-spotlight.com/night/promoters/akasha-new-years-eve"
+   "desc": "Straight after the grapes: Oriol Calvo, Iban Mendoza and DJ Ino from half past midnight on New Year's night. 18+, tickets from €25 online (€5 more at the door).",
+   "price": "From €25 online",
+   "url": "https://akashaibiza.com/events/2026/12/31/akasha-nye/",
+   "xmas": "party"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "00:30",
+   "title": "Santa Eulària's free New Year's parties",
+   "venue": "Teatro España · Puig d'en Valls tent",
+   "town": "Santa Eulària",
+   "cat": "music",
+   "desc": "Straight after midnight: Groove Garage live, DJ José Díaz and an Akrobatik light show at Teatro España 00:30–04:30, and DJ Toni Torres in the es Puig d'en Valls tent.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "party",
+   "local": true
   },
   {
    "date": "2026-12-31",
    "time": "10:00",
    "title": "New Year's Eve countryside walk",
-   "venue": "Sant Mateu church",
-   "town": "Sant Antoni",
+   "venue": "Sant Mateu",
+   "town": "Sant Mateu d'Albarca",
    "cat": "sport",
-   "desc": "A 10 km walk with Walking Ibiza to close the year, donation-based; booking essential. Date follows last year's pattern.",
+   "desc": "A countryside walk with Walking Ibiza to close the year; booking essential.",
    "price": "Donation",
-   "url": "https://www.ibiza-spotlight.com/magazine/2024/11/things-do-month-on-ibiza-december-2024",
+   "url": "https://www.ibiza-spotlight.com/event/special-nye-walk-walking-ibiza",
    "local": true,
-   "tbc": true
+   "xmas": "fest"
   },
   {
    "date": "2026-12-31",
@@ -2445,7 +3240,8 @@
    "desc": "Ibiza Outdoors' famous last walk of the year with founder Toby: valleys, pine forest, olive, fig and carob trees, wild herbs, the remains of a Moorish settlement and the 'Great Wall of Ibiza', then a closing ceremony to let go of 2026 and lunch at 14:00. 10 km, about 3.5 hours, medium.",
    "price": "€15 / €20 / €25 · lunch extra",
    "url": "https://ibizaoutdoors.com/events/special-new-years-eve-walk-lunch-the-lost-city-1016/",
-   "local": true
+   "local": true,
+   "xmas": "fest"
   },
   {
    "date": "2026-12-31",
@@ -2456,7 +3252,47 @@
    "cat": "food",
    "desc": "Same on the 31st: aperitivo from 10:00 until close, and the bubbles for midnight.",
    "price": "Bar prices",
-   "url": "https://www.instagram.com/vinoycoibiza/"
+   "url": "https://www.instagram.com/vinoycoibiza/",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "11:00",
+   "title": "Kids' New Year countdown",
+   "venue": "Vara de Rey gastronomic market",
+   "town": "Ibiza Town",
+   "cat": "kids",
+   "desc": "A pre-chime party for the little ones with Kairos at 11:00, so they get their grapes before bedtime. Sant Josep and Sant Jordi do their own midday chimes for children at 11:00 too.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "kids",
+   "local": true
+  },
+  {
+   "date": "2026-12-31",
+   "time": "13:00",
+   "title": "New Year's Eve tardeo in town",
+   "venue": "Vara de Rey market & Plaça del Parc",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "The afternoon warm-up: DJ Jordi Cardona at the food market from 13:00, then DJ Aron del Valle on Plaça del Parc 18:00–22:30.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
+   "xmas": "party",
+   "local": true
+  },
+  {
+   "date": "2026-12-31",
+   "time": "13:00",
+   "title": "Conexión Tokio-Mercat — New Year on Tokyo time",
+   "venue": "Passeig de ses Fonts",
+   "town": "Sant Antoni",
+   "cat": "music",
+   "desc": "Sant Antoni's market celebrates midnight in Tokyo time: DJ Vázquez and karaoke from 13:00, the grapes in the afternoon.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-sant-antoni-2026-programa-completo-dia-por-dia/",
+   "xmas": "party",
+   "local": true
   },
   {
    "date": "2026-12-31",
@@ -2468,20 +3304,105 @@
    "desc": "Ibiza's Sant Silvestre: 2.4 km uphill through the old town, costume category, trophies and a Christmas-hamper raffle at Plaça des Martell at 18:00. Register on Elitechip by 29 December; postponed if it pours.",
    "price": "Free",
    "url": "https://lavozdeibiza.com/sin-categorizar/the-pujada-a-la-catedral-de-ibiza-returns-on-new-years-eve-registrations-open-until-december-29th/",
-   "local": true
+   "local": true,
+   "xmas": "fest"
   },
   {
    "date": "2026-12-31",
-   "time": "22:00",
-   "title": "Nochevieja on Vara de Rey with La Movida",
+   "time": "20:00",
+   "title": "New Year's Eve dinner and party at Zazú",
+   "venue": "Zazú Ibiza",
+   "town": "Platja d'en Bossa",
+   "cat": "food",
+   "desc": "Dinner with red and white wine, the lucky grapes, cotillón, a show and then the DJ and club night. Book on +34 655 36 95 35.",
+   "price": "€150 · €170 with two long drinks",
+   "url": "https://www.ibiza-spotlight.com/event/new-years-eve-zazu-ibiza",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "20:30",
+   "title": "Teatro Pereyra — New Year's Eve gala dinner & party",
+   "venue": "Teatro Pereyra",
+   "town": "Ibiza Town",
+   "cat": "food",
+   "desc": "Dinner by chef Juan Alcaide (two Repsol suns) with Cuban timba from Havana Timba, a glass of Perrier-Jouët for the toast and the grapes; then the party with DJ Camila Ramírez from 00:45. Vegetarian and kids' menus.",
+   "price": "Dinner €210 · party only from €30",
+   "url": "https://welcometoibiza.com/en/agenda-ibiza/fiestas/fiesta-de-nochevieja-en-el-teatro-preyra/",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "20:30",
+   "title": "Roto New Year's Eve gala",
+   "venue": "Roto, Marina Botafoch",
+   "town": "Ibiza Town",
+   "cat": "food",
+   "desc": "Five courses, a welcome drink, cava, the twelve grapes and a party kit, with the harbour and Dalt Vila in front of you. Children's menu available.",
+   "price": "€230",
+   "url": "https://www.ibiza-spotlight.com/event/dance-dine-and-delight-roto-club",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "21:00",
+   "title": "New Year's Eve at Pacha Restaurant or Pacha Hotel",
+   "venue": "Pacha Ibiza",
+   "town": "Ibiza Town",
+   "cat": "food",
+   "desc": "Two ways in to Music On: the Pacha Restaurant menu (oysters, wagyu tartare with caviar, sea bass, Wagyu Rossini, the grapes) for €230 without drinks, or 'The Big Celebration' at Pacha Hotel from 21:00 with wines included for €260.",
+   "price": "€230–260 incl. Music On",
+   "url": "https://www.noudiari.es/empresas/pacha-ibiza-celebra-la-navidad-y-despide-2026-con-cena-musica-y-tradicion/",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "21:30",
+   "title": "Rigatoni New Year's Eve dinner party",
+   "venue": "Rigatoni, Marina Botafoch",
+   "town": "Ibiza Town",
+   "cat": "food",
+   "desc": "Three courses (fish or meat) with a dinner show and music until 04:00.",
+   "price": "€70 with wine · €100 with Bellavista",
+   "url": "https://www.rigatonibiza.com/en/event-details/31-dicembre-2026-happy-new-year-dinner-party",
+   "xmas": "food"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "22:30",
+   "title": "Nochevieja on Vara de Rey with Sa Santa Rumba",
    "venue": "Vara de Rey tent",
    "town": "Ibiza Town",
    "cat": "music",
-   "desc": "The island's free public countdown: the twelve grapes at midnight, cotillón, an 80s–90s band and DJs until about 3:00. Date follows last year's pattern.",
+   "desc": "The island's free public New Year's Eve party: Spanish pop in rumba style with Los del Varadero live and DJs Sergio Vicedo and Toni Ferrer, the chimes live on the square at 23:50, the twelve grapes, cotillón, and the first dance of 2027. Until 03:00.",
    "price": "Free",
-   "url": "https://welcometoibiza.com/agenda-ibiza/fiestas/fiesta-de-nochevieja-con-la-movida/",
+   "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/fin-de-ano-en-ibiza-sa-santa-rumba-despedira-2026-con-una-gran-fiesta-gratuita-de-nochevieja-en-vara-de-rey/",
    "local": true,
-   "tbc": true
+   "xmas": "party"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "23:00",
+   "title": "Music On New Year's Eve at Pacha",
+   "venue": "Pacha Ibiza",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "Marco Carola, Seth Troxler, Ilario Alicante, Frank Storm and Mason Collective, 23:00–06:00.",
+   "price": "€60 before midnight · €70–80 later · VIP from €125",
+   "url": "https://pacha.com/event/marco-carola-presents-music-on--new-years-eve-31-12-2026",
+   "xmas": "party"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "23:59",
+   "title": "Vintage New Year's Eve at Lío",
+   "venue": "Lío Ibiza, Marina Botafoch",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "The cabaret club becomes a club at midnight, until 05:00. 18+.",
+   "price": "Party from €40 · tables from €1,000",
+   "url": "https://sales.premiumguest.com/lio-ibiza-club/en/l-o-ibiza-club/nochevieja-club/",
+   "xmas": "party"
   },
   {
    "date": "2027-01-01",
@@ -2492,9 +3413,46 @@
    "cat": "sport",
    "desc": "The council's New Year's Day dip, with free hot chocolate after. Date follows last year's pattern.",
    "price": "Free",
-   "url": "https://welcometoibiza.com/agenda-ibiza/actividades/programa-de-fiestas-de-navidad-en-ibiza-ciudad/",
+   "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
    "local": true,
-   "tbc": true
+   "xmas": "fest"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "12:00",
+   "title": "First swim of the year — Santa Eulària",
+   "venue": "Santa Eulària town beach",
+   "town": "Santa Eulària",
+   "cat": "sport",
+   "desc": "The New Year dip on the town beach, with hot chocolate after.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/?p=220149",
+   "xmas": "fest",
+   "local": true
+  },
+  {
+   "date": "2027-01-01",
+   "time": "16:00",
+   "title": "Circoloco New Year's Day at DC10",
+   "venue": "DC10",
+   "town": "Sant Josep",
+   "cat": "music",
+   "desc": "Fourteen hours to start 2027: A:RPIA:R, John Talabot, Young Marco, Damian Lazarus and Tania Vulcano, with Raresh, Rhadoo, Petre Inspirescu, Bradley Zero, Ivan Smagghe and more. 16:00–06:00.",
+   "price": "From €98",
+   "url": "https://ticketsibiza.com/event/circoloco-new-years-day-dc10-2027-01-01/",
+   "xmas": "party"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "16:00",
+   "title": "Hippy House New Year's Day — Las Dalias, then Akasha",
+   "venue": "Las Dalias garden → Akasha",
+   "town": "Sant Carles",
+   "cat": "music",
+   "desc": "Dennis Ferrer, Anna Tur, Manu Gonzalez and friends in the Las Dalias garden 16:00–23:00, then on into Akasha until 05:00.",
+   "price": "€25",
+   "url": "https://welcometoibiza.com/en/agenda-ibiza/fiestas/fiesta-de-ano-nuevo-con-hippy-house-en-las-dalias/",
+   "xmas": "party"
   },
   {
    "date": "2027-01-02",
@@ -2507,7 +3465,8 @@
    "price": "À la carte · book",
    "url": "https://higo.resos.com/booking",
    "local": true,
-   "tbc": true
+   "tbc": true,
+   "xmas": "food"
   },
   {
    "date": "2027-01-05",
@@ -2519,7 +3478,8 @@
    "desc": "The Kings land at the port and parade through town with floats, sweets and a quiet zone with headphones for little ears; received by the mayor on Vara de Rey, concerts at Plaça del Parc from 20:30.",
    "price": "Free",
    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/consulta-aqui-la-programacion-navidena-de-vila/",
-   "local": true
+   "local": true,
+   "xmas": "kids"
   },
   {
    "date": "2027-01-05",
@@ -2531,7 +3491,8 @@
    "desc": "Eight floats from the pier to the town hall, where the gifts are handed out around 20:00. Also Sant Carles 17:00 and Santa Gertrudis 19:30 the same evening.",
    "price": "Free",
    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/santa-eularia-preparada-para-recibir-a-sus-majestades-los-reyes-magos/",
-   "local": true
+   "local": true,
+   "xmas": "kids"
   },
   {
    "date": "2027-01-05",
@@ -2543,7 +3504,19 @@
    "desc": "Welcomed at the port, a visit to the church, then two laps of the seafront. The villages follow: Santa Agnès 18:00, Sant Mateu 19:00, Sant Rafel 20:00, Buscastell 21:00.",
    "price": "Free",
    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/los-reyes-magos-ya-tienen-la-agenda-de-visitas-a-sant-antoni",
-   "local": true
+   "local": true,
+   "xmas": "kids"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "11:00",
+   "title": "Ceramics workshop at Studio Raffo — Fridays",
+   "venue": "Studio Raffo",
+   "town": "Cala Llonga",
+   "cat": "workshops",
+   "desc": "A two-hour hands-on ceramics session, 11:00–13:00, every Friday from 8 January. Book via Studio Raffo on Instagram.",
+   "price": "€50 per session",
+   "url": "https://www.instagram.com/p/Dg2AHPbIl0W/"
   },
   {
    "date": "2027-01-16",

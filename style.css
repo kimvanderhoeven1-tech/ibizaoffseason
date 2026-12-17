@@ -290,3 +290,12 @@ footer.site a:hover{color:var(--terracotta)}
 .rest a{color:var(--terracotta)}
 @media(min-width:640px){.rest:has(img){grid-template-columns:300px 1fr;align-items:center}}
 .ev .book{margin:12px 0 4px}
+
+/* Christmas & New Year (seasonal, Dec–Jan) */
+.menu a.xmas{color:var(--terracotta)}
+.menu a.xmas:hover,.menu a.xmas[aria-current=page]{color:var(--terracotta);border-bottom-color:var(--terracotta)}
+.xmas-cta{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--terracotta);color:var(--sand-50);border-radius:20px;padding:20px 24px;margin:18px 0 6px;text-decoration:none}
+.xmas-cta b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(22px,3vw,28px);line-height:1.1}
+.xmas-cta span{font-size:14px;color:#F6E3D8}
+.xmas-cta em{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1.5px solid var(--sand-50);border-radius:12px;padding:11px 16px;white-space:nowrap}
+.xmas-cta:hover em{background:var(--sand-50);color:var(--terracotta)}
