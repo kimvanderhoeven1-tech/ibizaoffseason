@@ -17,7 +17,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://ibizaoffseason.com';
 const OG_IMAGE = SITE + '/img/og-default.jpg';
-const OG_PAGE = { 'christmas-nye.html': SITE + '/img/og-christmas.jpg' }; // per-page share image
+const OG_PAGE = { 'christmas-nye.html': SITE + '/img/og-christmas-nye.jpg' }; // per-page share image
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const readJson = f => JSON.parse(read(f));
 const write = (f, s) => { fs.mkdirSync(path.dirname(path.join(ROOT, f)), { recursive: true }); fs.writeFileSync(path.join(ROOT, f), s); };
