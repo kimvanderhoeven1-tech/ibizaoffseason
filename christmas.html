@@ -35,6 +35,16 @@
   .tag.food{background:#F3E3C6;border-color:#E3C894;color:#7A5212}
   .tag.fest{background:#E7E1D3;border-color:#D6CDB8;color:#5E5649}
   .tag.tbc{background:transparent;border-style:dashed}
+  .eat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+  .eat .col{border-radius:20px;padding:20px 20px 8px;border:1px solid var(--line,#e3dccf)}
+  .eat .col.sea{background:#E9F0F1}.eat .col.town{background:#F6EEE4}.eat .col.country{background:#EEF0E2}
+  .eat .col>h3{font-family:var(--serif);font-weight:500;font-size:26px;line-height:1.1;margin:0}
+  .eat .col>p{font-size:13px;color:var(--ink-soft);margin:4px 0 12px}
+  .eat .v{padding:12px 0;border-top:1px solid rgba(0,0,0,.08)}
+  .eat .v b{display:block;font-size:15px}.eat .v small{color:var(--ink-soft);font-size:12.5px}
+  .eat .v ul{list-style:none;padding:0;margin:6px 0 0}.eat .v li{font-size:14px;margin:3px 0}
+  .eat .v li span{display:inline-block;min-width:54px;font-weight:600;color:#8A3B2E}.eat .v li em{font-style:normal;color:var(--ink-soft)}
+  @media (max-width:900px){.eat{grid-template-columns:1fr}}
   .kidsbox{background:#E6EFF0;border:1px solid #BFD6D9;border-radius:24px;padding:28px 28px 10px;margin-top:46px}
   .kidsbox>h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4vw,42px);line-height:1.1;color:#24474B}
   .kidsbox .day{border-bottom-color:#BFD6D9}
@@ -95,6 +105,7 @@
     <a href="#agenda" data-go="food">Christmas lunch &amp; dinner</a>
     <a href="#agenda" data-go="nye">New Year's Eve &amp; Day</a>
     <a href="#agenda" data-go="fest">Markets, concerts &amp; traditions</a>
+    <a href="#eat">Where to eat: sea, town or country</a>
     <a class="kids" href="#kids">Kids &amp; Family</a>
   </nav>
 
@@ -111,6 +122,12 @@
     <p class="count" id="count"></p>
     <div class="month-events" id="month-list"></div>
     <p class="fine">Prices and times are the venues' own and can change; book direct. Items marked "to confirm" follow what the venue told us but aren't final yet. Running something over the holidays? <a href="/submit">List it free</a>.</p>
+  </section>
+
+  <section class="xm-sec" id="eat">
+    <h2>Where to eat: by the sea, in town or in the countryside</h2>
+    <p class="sub">Every Christmas and New Year's lunch and dinner above, grouped by where you'll be sitting. Book direct; most set menus sell out.</p>
+    <div class="eat" id="eat-grid"><p class="empty">Loading…</p></div>
   </section>
 
   <div class="inline-signup"><div><h3 style="margin:0;font-family:var(--serif);font-weight:500;font-size:24px">One email a week, all winter</h3><p>What's on this weekend, one trail, one table worth knowing about.</p></div><a class="btn" href="/#join">Get the weekly</a></div>
@@ -180,6 +197,13 @@
   fetch('/data/events.json').then(r=>r.json()).then(d=>{
     all=d.events.filter(e=>e.xmas&&(e.end||e.date)>=today).sort((a,b)=>a.date.localeCompare(b.date)||String(a.time||'').localeCompare(String(b.time||'')));
     show();
+    const SET={sea:['By the sea & the marinas','Beach clubs, clifftops and marina terraces'],town:['In town','Ibiza Town, Santa Eulària and Sant Antoni'],country:['Villages & countryside','Farm tables, grill houses and wine bars inland']};
+    const sd=d=>{const x=new Date(d+'T12:00');return x.getDate()+' '+MON[x.getMonth()].slice(0,3);};
+    document.getElementById('eat-grid').innerHTML=Object.entries(SET).map(([k,[h,sub]])=>{
+      const vs=new Map();for(const e of all.filter(e=>e.setting===k)){const v=e.spot||e.venue.split(',')[0];if(!vs.has(v))vs.set(v,{town:e.town,evs:[]});vs.get(v).evs.push(e);}
+      if(!vs.size)return'';
+      return `<div class="col ${k}"><h3>${h}</h3><p>${sub}</p>${[...vs].map(([v,o])=>`<div class="v"><b>${esc(v)}</b><small>${esc(o.town)}</small><ul>${o.evs.map(e=>`<li><span>${sd(e.date)}</span><a href="/event/${e.date}-${slug(e.title)}">${esc(e.title.replace(/ (at|with) .*$/,''))}</a>${e.price?` <em>· ${esc(e.price)}</em>`:''}</li>`).join('')}</ul></div>`).join('')}</div>`;
+    }).join('')||'<p class="empty">The holiday tables are done for this year.</p>';
     render(all.filter(e=>e.xmas==='kids'),document.getElementById('kids-list'),'The holidays are over — see you at the Three Kings next year.');
   }).catch(()=>{});
   fetch('/data/christmas-markets.json').then(r=>r.json()).then(ms=>{
