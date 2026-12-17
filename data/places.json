@@ -1053,5 +1053,18 @@
   "desc": "A ceramicist's countryside studio near Es Broll: weekly hand-building classes and private pottery workshops for groups of four to eight. Beginners welcome.",
   "url": "https://www.carolboneto.com/en/pottery-classes/",
   "ig": "carolbonetoceramics"
+ },
+ {
+  "id": "veryboat",
+  "name": "VeryBoat",
+  "village": "Av. 8 d'Agost 29, Ibiza Town",
+  "area": "Town",
+  "tags": [
+   "Explore",
+   "Sunset"
+  ],
+  "open": "Boat trips in winter, weather permitting · office Nov–Mar 10:00–14:00",
+  "desc": "Yes, you can still go out on the water in winter: VeryBoat charters private boats and yachts with a skipper from Ibiza, including day trips across to Formentera, on calm days and subject to availability. The sea is empty, the light is low and golden, and you'll often have a cove to yourselves. Book through the website or drop by the Eivissa office (Av. 8 d'Agost 29, Bajo III), open 10:00–14:00 from November to March. +34 692 336 398.",
+  "url": "https://veryboat.com/boat-rental-ibiza/"
  }
 ]
