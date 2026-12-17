@@ -2069,7 +2069,8 @@
    "price": "Book ahead",
    "url": "https://www.vinoyco.com/events",
    "xmas": "food",
-   "ig": "vinoycoibiza"
+   "ig": "vinoycoibiza",
+   "setting": "country"
   },
   {
    "date": "2026-12-17",
@@ -2253,7 +2254,8 @@
    "desc": "Long Saturday lunch by the sea with music, on the 19th and again on the 26th.",
    "price": "€39 menu",
    "url": "https://www.ibiza-spotlight.com/magazine/2026/11/things-do-month-on-ibiza-december-2026",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "sea"
   },
   {
    "date": "2026-12-19",
@@ -2530,7 +2532,8 @@
    "desc": "Three days before Christmas the shop opens a selection of bottles to taste by the glass before you buy for the table. Also 22 and 23 December.",
    "price": "By the glass",
    "url": "https://www.instagram.com/vinoycoibiza/",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "country"
   },
   {
    "date": "2026-12-21",
@@ -2680,7 +2683,8 @@
    "url": "https://higo.resos.com/booking",
    "local": true,
    "tbc": true,
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "town"
   },
   {
    "date": "2026-12-24",
@@ -2692,7 +2696,8 @@
    "desc": "Sunset over the sea, then king-crab croquettes, scallops, cod or Iberian pork cheek and a panettone torrija, with half a bottle of wine each and a DJ. Vegetarian and children's menus. Also on New Year's Eve. Book on 971 34 22 71.",
    "price": "Set menu · book",
    "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/nochebuena-y-nochevieja-en-ibiza-dos-cenas-frente-al-mar-en-hostal-la-torre/",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "sea"
   },
   {
    "date": "2026-12-24",
@@ -2704,7 +2709,8 @@
    "desc": "A Christmas Eve menu opposite the church: gilda and boquerones to start, then a choice of three starters, mains (one vegetarian) and desserts. Kids' menu €30. Book on 971 340 451.",
    "price": "€70 · drinks extra",
    "url": "https://welcometoibiza.com/agenda-ibiza/lifestyle/menus-de-nochebuena-y-nochevieja-en-grill-sant-antoni/",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "town"
   },
   {
    "date": "2026-12-24",
@@ -2716,7 +2722,9 @@
    "desc": "A Scandinavian-leaning Christmas: gravlax, vitello tonnato and foie gras, duck à l'orange or hake, risalamande for dessert. Dinner in Sa Penya, lunch in Sant Joan, or the same menu delivered home (€100).",
    "price": "€150 all in · home catering €100",
    "url": "https://www.ibzfoodstudio.com/christmascelebration",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "town",
+   "spot": "Ibiza Food Studio"
   },
   {
    "date": "2026-12-24",
@@ -2728,7 +2736,22 @@
    "desc": "The Standard's restaurant on the harbour does a Christmas Eve dinner and a Christmas Day lunch; the Green Room takes over on New Year's Eve.",
    "price": "Book via The Standard",
    "url": "https://www.lofficielibiza.com/ibiza/christmas-and-new-years-eve-at-the-standard-ibiza",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "town"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "",
+   "title": "Christmas Eve dinner at CBbC Marina Santa Eulalia",
+   "venue": "CBbC, Marina Santa Eulària",
+   "town": "Santa Eulària",
+   "cat": "food",
+   "desc": "Christmas Eve on the marina: a set dinner ending in sirloin on parsnip purée and mango sorbet, with the drinks included. Vegetarian and children's menus. Book via CoverManager.",
+   "price": "€115 with drinks",
+   "url": "https://welcometoibiza.com/agenda-ibiza/lifestyle/menus-nochebuena-nochevieja-cbbc-marina-santa-eulalia/",
+   "xmas": "food",
+   "setting": "sea",
+   "spot": "CBbC Marina Santa Eulalia"
   },
   {
    "date": "2026-12-24",
@@ -2752,7 +2775,8 @@
    "desc": "Shop and bar open from 10:00 until close on the 24th — a glass, something to nibble, and the last bottles for tonight.",
    "price": "Bar prices",
    "url": "https://www.instagram.com/vinoycoibiza/",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "country"
   },
   {
    "date": "2026-12-24",
@@ -2818,7 +2842,8 @@
    "url": "https://higo.resos.com/booking",
    "local": true,
    "tbc": true,
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "town"
   },
   {
    "date": "2026-12-25",
@@ -2844,7 +2869,8 @@
    "desc": "A traditional Christmas lunch in the heart of Santa Gertrudis, 14:00–18:00: a three-course Christmas menu with all the trimmings, festive music, entertainment for the kids and a Christmas present for every child. Book via WhatsApp +34 654 041 800 or info@lachickeria.es.",
    "price": "€85 · three-course menu · book",
    "url": "https://www.instagram.com/p/DgwnjFYCL9Y/",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "country"
   },
   {
    "date": "2026-12-25",
@@ -2870,7 +2896,8 @@
    "url": "https://higo.resos.com/booking",
    "local": true,
    "tbc": true,
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "town"
   },
   {
    "date": "2026-12-26",
@@ -3058,7 +3085,8 @@
    "desc": "Sunday paella menu with live music from 13:00, every Sunday through the holidays.",
    "price": "€35 menu",
    "url": "https://www.ibiza-spotlight.com/event/dance-dine-and-delight-roto-club",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "sea"
   },
   {
    "date": "2026-12-27",
@@ -3143,7 +3171,8 @@
    "price": "Free oliebol with a glass of cava",
    "url": "https://www.amigosibiza.com/",
    "tbc": true,
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "sea"
   },
   {
    "date": "2026-12-31",
@@ -3168,7 +3197,8 @@
    "desc": "Welcome cava, starters, lamb, turrón, good Spanish wines, the grapes, and an open bar with DJ Koko until 02:00. Teens €95, kids €65. Book on 971 340 451.",
    "price": "€140 all in",
    "url": "https://welcometoibiza.com/agenda-ibiza/lifestyle/menus-de-nochebuena-y-nochevieja-en-grill-sant-antoni/",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "town"
   },
   {
    "date": "2026-12-31",
@@ -3180,7 +3210,8 @@
    "desc": "The last sunset of the year from the clifftop, then oysters, clams with bouillabaisse, sea bass or Angus sirloin and chocolate tart, wine and cava until midnight, grapes and a DJ. Kids' menu. Book on 971 34 22 71.",
    "price": "Set menu · book",
    "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/nochebuena-y-nochevieja-en-ibiza-dos-cenas-frente-al-mar-en-hostal-la-torre/",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "sea"
   },
   {
    "date": "2026-12-31",
@@ -3192,7 +3223,36 @@
    "desc": "Hamachi crudo, lobster ravioli and foie gras, cod or beef tenderloin, then the party. Or the menu delivered home (€130).",
    "price": "€200 all in",
    "url": "https://www.ibzfoodstudio.com/christmascelebration",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "town",
+   "spot": "Ibiza Food Studio"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "",
+   "title": "New Year's Eve dinner at CBbC Marina Santa Eulalia",
+   "venue": "CBbC, Marina Santa Eulària",
+   "town": "Santa Eulària",
+   "cat": "food",
+   "desc": "Set dinner on the marina with wines poured (Valduero, Fefiñanes Albariño, Miraval rosé), then the twelve grapes and cotillón at midnight. Vegetarian and children's menus. Book via CoverManager.",
+   "price": "€150 with drinks",
+   "url": "https://welcometoibiza.com/agenda-ibiza/lifestyle/menus-nochebuena-nochevieja-cbbc-marina-santa-eulalia/",
+   "xmas": "food",
+   "setting": "sea",
+   "spot": "CBbC Marina Santa Eulalia"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "",
+   "title": "New Year's Eve dinner at Cas Costas",
+   "venue": "Cas Costas, Ibiza–Sant Josep road km 3",
+   "town": "Sant Jordi",
+   "cat": "food",
+   "desc": "A long grill-house dinner: foie bonbon with Pedro Ximénez, spider-crab stew, Ibiza dentex in beurre blanc, aged sirloin with truffle, white chocolate and raspberry pudding. Vegetarian menu €95, kids' menu €50. Book early.",
+   "price": "€135 · veg €95 · kids €50",
+   "url": "https://welcometoibiza.com/agenda-ibiza/lifestyle/nochevieja-en-cas-costas/",
+   "xmas": "food",
+   "setting": "country"
   },
   {
    "date": "2026-12-31",
@@ -3255,7 +3315,8 @@
    "desc": "Same on the 31st: aperitivo from 10:00 until close, and the bubbles for midnight.",
    "price": "Bar prices",
    "url": "https://www.instagram.com/vinoycoibiza/",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "country"
   },
   {
    "date": "2026-12-31",
@@ -3319,7 +3380,8 @@
    "desc": "Dinner with red and white wine, the lucky grapes, cotillón, a show and then the DJ and club night. Book on +34 655 36 95 35.",
    "price": "€150 · €170 with two long drinks",
    "url": "https://www.ibiza-spotlight.com/event/new-years-eve-zazu-ibiza",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "sea"
   },
   {
    "date": "2026-12-31",
@@ -3331,7 +3393,8 @@
    "desc": "Dinner by chef Juan Alcaide (two Repsol suns) with Cuban timba from Havana Timba, a glass of Perrier-Jouët for the toast and the grapes; then the party with DJ Camila Ramírez from 00:45. Vegetarian and kids' menus.",
    "price": "Dinner €210 · party only from €30",
    "url": "https://welcometoibiza.com/en/agenda-ibiza/fiestas/fiesta-de-nochevieja-en-el-teatro-preyra/",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "town"
   },
   {
    "date": "2026-12-31",
@@ -3343,7 +3406,21 @@
    "desc": "Five courses, a welcome drink, cava, the twelve grapes and a party kit, with the harbour and Dalt Vila in front of you. Children's menu available.",
    "price": "€230",
    "url": "https://www.ibiza-spotlight.com/event/dance-dine-and-delight-roto-club",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "sea"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "20:30",
+   "title": "New Year's Eve on the beach at Nassau Beach Club",
+   "venue": "Nassau Beach Club",
+   "town": "Platja d'en Bossa",
+   "cat": "food",
+   "desc": "Welcome drink at 20:30, a dinner of tuna tartare with osetra caviar, lobster thermidor or sirloin with foie and truffle, then grapes, cotillón and an El Paripé party till late. Vegetarian €165, kids €90. Party only from 23:45: €15 with a drink and grapes, €30 with two.",
+   "price": "€199 · party only from €15",
+   "url": "https://welcometoibiza.com/agenda-ibiza/lifestyle/nochevieja-en-nassau-beach-club-ibiza/",
+   "xmas": "food",
+   "setting": "sea"
   },
   {
    "date": "2026-12-31",
@@ -3355,7 +3432,8 @@
    "desc": "Two ways in to Music On: the Pacha Restaurant menu (oysters, wagyu tartare with caviar, sea bass, Wagyu Rossini, the grapes) for €230 without drinks, or 'The Big Celebration' at Pacha Hotel from 21:00 with wines included for €260.",
    "price": "€230–260 incl. Music On",
    "url": "https://www.noudiari.es/empresas/pacha-ibiza-celebra-la-navidad-y-despide-2026-con-cena-musica-y-tradicion/",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "town"
   },
   {
    "date": "2026-12-31",
@@ -3367,7 +3445,8 @@
    "desc": "Three courses (fish or meat) with a dinner show and music until 04:00.",
    "price": "€70 with wine · €100 with Bellavista",
    "url": "https://www.rigatonibiza.com/en/event-details/31-dicembre-2026-happy-new-year-dinner-party",
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "sea"
   },
   {
    "date": "2026-12-31",
@@ -3468,7 +3547,8 @@
    "url": "https://higo.resos.com/booking",
    "local": true,
    "tbc": true,
-   "xmas": "food"
+   "xmas": "food",
+   "setting": "town"
   },
   {
    "date": "2027-01-05",
