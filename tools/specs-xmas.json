@@ -4,16 +4,29 @@
   "theme": "kerst",
   "kind": "cover",
   "illu": "star",
-  "illuSize": 300,
+  "illuSize": 200,
   "kick": "18 Dec – 6 Jan · the holiday agenda",
-  "h1": "Christmas &\nNew Year\nin Ibiza",
-  "sub": "Parties, Christmas lunches, New Year's Eve, and a page just for the kids. Checked, dated, with links to book.",
+  "h1": "100+ things\nto do this\nChristmas &\nNew Year",
+  "sub": "in Ibiza. Parties, long lunches, NYE and a page for the kids, day by day. Save it, send it to the group.",
   "bot": "Link in bio · ibizaoffseason.com/christmas-nye",
-  "h1size": 112,
+  "h1size": 104,
   "css": ".sub{font-size:38px}"
  },
  {
-  "name": "2026-12-xmas-02-parties",
+  "name": "2026-12-xmas-02-juntos",
+  "theme": "olijf",
+  "kind": "cover",
+  "illu": "sun",
+  "illuSize": 200,
+  "kick": "Saturday 19 December · don't miss",
+  "h1": "Winter Solstice\nat Juntos Farm",
+  "sub": "With Triboo. Wreaths, xeixa cookies, toy-making, beeswax jewellery, Woven Voices and a firepit circle, with farm-to-table food. 12:00–16:00 · €20, everything included.",
+  "bot": "Book via @juntos.farm · ibizaoffseason.com/christmas-nye",
+  "h1size": 100,
+  "css": ".sub{font-size:34px}"
+ },
+ {
+  "name": "2026-12-xmas-03-parties",
   "photo": "img/bank/night-pine-people.jpg",
   "kind": "list",
   "kick": "Parties & nights out",
@@ -38,7 +51,7 @@
   ]
  },
  {
-  "name": "2026-12-xmas-03-table",
+  "name": "2026-12-xmas-04-table",
   "photo": "img/bank/paella-pines.jpg",
   "kind": "list",
   "kick": "The Christmas table",
@@ -63,7 +76,7 @@
   ]
  },
  {
-  "name": "2026-12-xmas-04-nye",
+  "name": "2026-12-xmas-05-nye",
   "photo": "img/bank/eclipse-sunset.jpg",
   "kind": "list",
   "kick": "New Year's Eve · Thu 31",
@@ -88,7 +101,7 @@
   ]
  },
  {
-  "name": "2026-12-xmas-05-nyd",
+  "name": "2026-12-xmas-06-nyd",
   "photo": "img/bank/benirras-sup-sunset.jpg",
   "kind": "list",
   "kick": "New Year's Day · Fri 1",
@@ -113,7 +126,7 @@
   ]
  },
  {
-  "name": "2026-12-xmas-06-kids",
+  "name": "2026-12-xmas-07-kids",
   "theme": "diepzee",
   "kind": "list",
   "kick": "Kids & Family",
@@ -136,18 +149,5 @@
     "meta": "Ibiza Town · Santa Eulària · Sant Antoni"
    }
   ]
- },
- {
-  "name": "2026-12-xmas-07-close",
-  "theme": "kerst",
-  "kind": "cover",
-  "illu": "lantern",
-  "illuSize": 260,
-  "kick": "Save it · send it to the group",
-  "h1": "100+ things\nto do this\nChristmas",
-  "sub": "Every party, lunch, NYE dinner and kids' day, day by day, with times and booking links.",
-  "bot": "Link in bio · ibizaoffseason.com/christmas-nye",
-  "h1size": 108,
-  "css": ".sub{font-size:38px}"
  }
 ]

@@ -7,8 +7,8 @@
    "bgc": "#5A2226",
    "fg": "#D9B56C",
    "illu": "star",
-   "kick": "18 Dec – 6 Jan",
-   "h1": "Christmas &\nNew Year\nin Ibiza"
+   "kick": "18 Dec – 6 Jan · Ibiza",
+   "h1": "100+ things\nto do this\nChristmas &\nNew Year"
   },
   {
    "dur": 3.0,
@@ -16,14 +16,27 @@
    "kick": "Parties & nights out",
    "items": [
     {
-     "day": "Christmas Eve",
-     "h2": "Nadal Dance\non Vara de Rey",
-     "meta": "12:00–20:00 · free"
+     "day": "Fri 18 · 22:30",
+     "h2": "Pachacha:\nLost Faces",
+     "meta": "Pacha · free for residents"
     },
     {
-     "day": "Sat 19 & 26",
-     "h2": "Es Paradis\nChristmas Saturdays",
-     "meta": "23:30 · free for residents"
+     "day": "Sat 19",
+     "h2": "Christmas Coffee\nParty at STOOP",
+     "meta": "MONIN · DJ · free entry"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bgc": "#5E6246",
+   "fg": "#EFE6CF",
+   "kick": "Sat 19 Dec · don't miss",
+   "items": [
+    {
+     "day": "12:00–16:00 · €20",
+     "h2": "Winter Solstice\nat Juntos Farm",
+     "meta": "× Triboo · wreaths · firepit · music"
     }
    ]
   },
@@ -34,13 +47,30 @@
    "items": [
     {
      "day": "Christmas Eve",
-     "h2": "Sunset dinner at\nHostal La Torre",
-     "meta": "Cap Negret"
+     "h2": "On the marina\nat CBbC",
+     "meta": "Santa Eulària · €115 with drinks"
     },
     {
-     "day": "Christmas Day",
-     "h2": "Christmas lunch at\nLa Chickeria",
-     "meta": "14:00 · gifts for the kids"
+     "day": "Sun 27 · 13:00",
+     "h2": "Paella & tardeo\nat Roto",
+     "meta": "Marina Botafoch · €35"
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "photo": "img/bank/village-market-winter.jpg",
+   "kick": "Music & traditions",
+   "items": [
+    {
+     "day": "Sat 19 · 13:00",
+     "h2": "Flamenco zambomba\nat the market",
+     "meta": "Vara de Rey · free"
+    },
+    {
+     "day": "Sat 19 · 21:00",
+     "h2": "Ones de llum\nby candlelight",
+     "meta": "Sant Antoni · free"
     }
    ]
   },
@@ -50,31 +80,14 @@
    "kick": "New Year's Eve",
    "items": [
     {
-     "day": "Free · Vara de Rey",
-     "h2": "Sa Santa Rumba\n& the twelve grapes",
-     "meta": "22:30–03:00"
+     "day": "Nassau Beach Club",
+     "h2": "New Year's Eve\non the beach",
+     "meta": "dinner €199 · party from €15"
     },
     {
-     "day": "Pacha Ibiza",
-     "h2": "Music On with\nMarco Carola",
-     "meta": "23:00–06:00"
-    }
-   ]
-  },
-  {
-   "dur": 3.0,
-   "photo": "img/bank/benirras-sup-sunset.jpg",
-   "kick": "New Year's Day",
-   "items": [
-    {
-     "day": "DC10",
-     "h2": "Circoloco",
-     "meta": "16:00–06:00"
-    },
-    {
-     "day": "Figueretes · 12:00",
-     "h2": "First swim\nof the year",
-     "meta": "free hot chocolate"
+     "day": "Lío Ibiza",
+     "h2": "Vintage\nNew Year's Eve",
+     "meta": "party from €40"
     }
    ]
   },
@@ -85,14 +98,14 @@
    "kick": "Kids & Family",
    "items": [
     {
-     "day": "Wed 23 & Thu 24",
-     "h2": "Papá Noel parades",
-     "meta": "10:00 · Ibiza Town · free"
+     "day": "Fri 18 · 16:00",
+     "h2": "Nadal Fest\nin es Pratet",
+     "meta": "Ibiza Town · free"
     },
     {
-     "day": "Tue 5 January",
-     "h2": "The Three Kings\narrive by boat",
-     "meta": "Ibiza · Santa Eulària · Sant Antoni"
+     "day": "Sat 19 · 11:00",
+     "h2": "Christmas sweets\nworkshop",
+     "meta": "Las Dalias · free"
     }
    ]
   },
