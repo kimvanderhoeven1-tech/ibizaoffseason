@@ -45,6 +45,13 @@
   .eat .v ul{list-style:none;padding:0;margin:6px 0 0}.eat .v li{font-size:14px;margin:3px 0}
   .eat .v li span{display:inline-block;min-width:54px;font-weight:600;color:#8A3B2E}.eat .v li em{font-style:normal;color:var(--ink-soft)}
   @media (max-width:900px){.eat{grid-template-columns:1fr}}
+  .feat{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;background:#5E6246;color:#EFE6CF;border-radius:24px;padding:24px 28px;margin-top:26px}
+  .feat .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+  .feat h2{font-family:var(--serif);font-weight:500;font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin:4px 0 6px;color:#EFE6CF}
+  .feat p{margin:0;font-size:15px;line-height:1.5;opacity:.95}
+  .feat .d{font-family:var(--serif);text-align:center;line-height:1}.feat .d b{display:block;font-size:54px;font-weight:500}.feat .d span{font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+  .feat a.btn{background:#EFE6CF;color:#2F3322;white-space:nowrap}
+  @media (max-width:700px){.feat{grid-template-columns:auto 1fr}.feat a.btn{grid-column:1/-1;text-align:center}}
   .kidsbox{background:#E6EFF0;border:1px solid #BFD6D9;border-radius:24px;padding:28px 28px 10px;margin-top:46px}
   .kidsbox>h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4vw,42px);line-height:1.1;color:#24474B}
   .kidsbox .day{border-bottom-color:#BFD6D9}
@@ -99,6 +106,12 @@
     </div>
   </div>
   <div class="wx" id="wx" aria-live="polite"></div>
+
+  <aside class="feat" aria-label="Featured">
+    <div class="d"><b>19</b><span>Dec · Sat</span></div>
+    <div><div class="k">Don't miss · Juntos Farm × Triboo</div><h2>Winter Solstice Christmas Celebration at Juntos Farm</h2><p>A Pago a la Tierra to open, then 12:00–16:00 wreaths, xeixa cookies, toy-making, paper stars, beeswax jewellery, Woven Voices and a firepit circle, with farm-to-table food. €20 with every activity included; under-2s and over-65s free.</p></div>
+    <a class="btn" href="https://www.sevenrooms.com/experiences/juntosfarmibiza/our-autumn-winter-season-is-coming-5744750072610816" target="_blank" rel="noopener">Book →</a>
+  </aside>
 
   <nav class="jump" aria-label="Jump to">
     <a href="#agenda" data-go="party">Parties &amp; nights out</a>
@@ -183,6 +196,7 @@
       html+=`<div class="day${day===today?' today':''}"><div class="date"><b>${dt.getDate()}</b><span>${DOW[dt.getDay()]}</span><em>${MON[dt.getMonth()]}</em></div><div class="events">${evs.map(e=>`<div class="ev"><div class="t">${esc(e.time||'')}</div><div><h3><a href="/event/${e.date}-${slug(e.title)}">${esc(e.title)}</a></h3><div class="where">${esc(e.venue)}${e.town?', '+esc(e.town):''}</div>${e.desc?`<p class="desc">${esc(e.desc)}</p>`:''}<div class="meta"><span class="tag ${esc(e.xmas)}">${LAB[e.xmas]||''}</span>${e.tbc?'<span class="tag tbc">To confirm</span>':''}${e.local?'<span class="tag loc" title="Only locals know">★ Local</span>':''}${e.price?`<span class="price">${esc(e.price)}</span>`:''}${e.url?` <a class="price" href="${esc(e.url)}" target="_blank" rel="noopener">Book / info →</a>`:''}</div></div></div>`).join('')}</div></div>`;}
     el.innerHTML=html;
   };
+  if(today>'2026-12-19'){const ft=document.querySelector('.feat');if(ft)ft.remove();}
   let all=[],f='all';
   const list=document.getElementById('month-list'),count=document.getElementById('count');
   const show=()=>{
