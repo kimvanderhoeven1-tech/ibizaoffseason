@@ -17,6 +17,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://ibizaoffseason.com';
 const OG_IMAGE = SITE + '/img/og-default.jpg';
+const OG_PAGE = { 'christmas.html': SITE + '/img/og-christmas.jpg' }; // per-page share image
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const readJson = f => JSON.parse(read(f));
 const write = (f, s) => { fs.mkdirSync(path.dirname(path.join(ROOT, f)), { recursive: true }); fs.writeFileSync(path.join(ROOT, f), s); };
@@ -316,15 +317,16 @@ for (const file of Object.keys(TITLES)) {
   html = html.replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(title)}">`);
   html = html.replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${desc}">`);
   if (!/og:type/.test(html)) html = html.replace(/<meta property="og:url"/, '<meta property="og:type" content="website">\n<meta property="og:url"');
+  const og = OG_PAGE[file] || OG_IMAGE;
   const extra = `<meta property="og:site_name" content="Ibiza Offseason">
 <meta property="og:locale" content="en_GB">
-<meta property="og:image" content="${OG_IMAGE}">
+<meta property="og:image" content="${og}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${desc}">
-<meta name="twitter:image" content="${OG_IMAGE}">
+<meta name="twitter:image" content="${og}">
 ${(H1_LD[file] || []).map(o => `<script type="application/ld+json">${json(o)}</script>`).join('\n')}
 `;
   html = html.replace(/<link rel="canonical"[^>]*>\n?/, m => m + extra);

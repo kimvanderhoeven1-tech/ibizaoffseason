@@ -1,0 +1,78 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Christmas & New Year reel (1080x1920). Time-driven: render-reel.js calls window.setT(seconds) per frame. -->
+<style>
+@font-face{font-family:Fraunces;src:url(../img/brand/fonts/fraunces.woff2);font-weight:100 900}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#5A2226;font-family:Fraunces,serif;font-variation-settings:'opsz' 144,'SOFT' 100,'WONK' 1;color:#F6F1E8}
+#scenes{position:absolute;inset:0;z-index:1}
+.scene{position:absolute;inset:0;overflow:hidden;opacity:0}
+.bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(3px) brightness(.5) saturate(1.05);transform-origin:50% 45%}
+.scene::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 25%,rgba(0,0,0,0) 55%,rgba(0,0,0,.5))}
+.flat::after{display:none}
+.c{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 80px}
+.kick{font-size:30px;font-weight:500;letter-spacing:.34em;padding-left:.34em;text-transform:uppercase;margin-bottom:46px}
+h1{font-weight:400;font-size:150px;line-height:.98}
+.item{margin-top:56px}
+.day{font-size:28px;font-weight:500;letter-spacing:.3em;padding-left:.3em;text-transform:uppercase;opacity:.88;margin-bottom:12px}
+h2{font-weight:400;font-size:84px;line-height:1.04}
+.meta{font-size:40px;margin-top:10px;opacity:.95}
+.illu{width:340px;height:340px;margin-bottom:40px}
+.illu svg{width:100%;height:100%}
+.illu path{stroke-dasharray:1;stroke-dashoffset:1}
+.big{font-size:44px;margin-top:40px;line-height:1.3;opacity:.95}
+.url{display:inline-block;margin-top:56px;font-size:34px;font-weight:500;letter-spacing:.16em;padding:22px 38px;border:2px solid currentColor;border-radius:999px}
+.brand{position:absolute;top:150px;left:0;right:0;z-index:5;display:flex;flex-direction:column;align-items:center;gap:14px;color:#F6F1E8}
+.brand svg{width:120px;height:120px;fill:currentColor}
+.brand span{font-size:30px;letter-spacing:.14em;font-weight:500}
+.foot{position:absolute;bottom:250px;left:0;right:0;z-index:5;text-align:center;font-size:27px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:#F6F1E8;opacity:.92}
+.bar{position:absolute;top:96px;left:80px;right:80px;z-index:6;display:flex;gap:10px}
+.bar i{flex:1;height:5px;border-radius:3px;background:rgba(246,241,232,.3);overflow:hidden}
+.bar i b{display:block;height:100%;width:0;background:#F6F1E8}
+.gold{color:#D9B56C}
+</style></head><body>
+<div class="bar" id="bar"></div>
+<div class="brand" id="brand"><svg viewBox="0 0 100 100"><use href="#lz"/></svg><span>IBIZA OFFSEASON</span></div>
+<div id="scenes"></div>
+<div class="foot" id="foot">ibizaoffseason.com/christmas</div>
+<svg width="0" height="0" style="position:absolute"><defs><path id="lz" d="__LIZARD__"/></defs></svg>
+<script>
+const S=__SCENES__;
+const ILLU=__ILLU__;
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\n/g,'<br>');
+const root=document.getElementById('scenes');
+let t0=0;
+S.forEach((s,i)=>{s.start=t0;t0+=s.dur;
+  const d=document.createElement('div');d.className='scene'+(s.photo?'':' flat');d.style.background=s.bgc||'#5A2226';d.style.color=s.fg||'#F6F1E8';
+  let inner='';
+  if(s.illu) inner+=`<div class="illu" data-a="0">${ILLU[s.illu]}</div>`;
+  if(s.kick) inner+=`<div class="kick a" data-a="0.1">${esc(s.kick)}</div>`;
+  if(s.h1) inner+=`<h1 class="a" data-a="0.25">${esc(s.h1)}</h1>`;
+  (s.items||[]).forEach((it,j)=>inner+=`<div class="item a" data-a="${0.35+j*0.33}"><div class="day">${esc(it.day)}</div><h2>${esc(it.h2)}</h2><div class="meta">${esc(it.meta)}</div></div>`);
+  if(s.big) inner+=`<div class="big a" data-a="0.6">${esc(s.big)}</div>`;
+  if(s.url) inner+=`<div class="url a" data-a="0.95">${esc(s.url)}</div>`;
+  d.innerHTML=(s.photo?`<div class="bg" style="background-image:url(${s.photo});background-position:${s.pos||'center'}"></div>`:'')+`<div class="c">${inner}</div>`;
+  root.appendChild(d);s.el=d;
+});
+const TOTAL=t0;
+document.getElementById('bar').innerHTML=S.map(()=>'<i><b></b></i>').join('');
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+window.TOTAL=TOTAL;
+window.setT=function(t){
+  S.forEach((s,i)=>{
+    const lt=t-s.start, X=0.35;
+    let op=0;
+    if(lt>=-X&&lt<s.dur){op=lt<0?1+lt/X:1;}
+    if(i===S.length-1&&lt>=0)op=1;
+    s.el.style.opacity=Math.max(0,Math.min(1,op));
+    s.el.style.zIndex=i;
+    const bg=s.el.querySelector('.bg');if(bg)bg.style.transform=`scale(${1.04+0.1*Math.max(0,Math.min(1,(lt+X)/(s.dur+X)))})`;
+    s.el.querySelectorAll('.a').forEach(e=>{const k=ease((lt-parseFloat(e.dataset.a))/0.45);e.style.opacity=k;e.style.transform=`translateY(${(1-k)*46}px)`;});
+    const il=s.el.querySelector('.illu');if(il){const k=ease((lt-0.0)/1.1);il.querySelectorAll('path').forEach(p=>p.style.strokeDashoffset=1-k);}
+    const b=document.querySelectorAll('#bar b')[i];b.style.width=(Math.max(0,Math.min(1,lt/s.dur))*100)+'%';
+  });
+};
+document.querySelectorAll('.illu path').forEach(p=>p.setAttribute('pathLength','1'));
+window.setT(0);
+</script>
+</body></html>

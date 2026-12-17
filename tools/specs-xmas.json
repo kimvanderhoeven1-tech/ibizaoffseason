@@ -1,0 +1,153 @@
+[
+ {
+  "name": "2026-12-xmas-01-cover",
+  "theme": "kerst",
+  "kind": "cover",
+  "illu": "star",
+  "illuSize": 300,
+  "kick": "18 Dec – 6 Jan · the holiday agenda",
+  "h1": "Christmas &\nNew Year\nin Ibiza",
+  "sub": "Parties, Christmas lunches, New Year's Eve, and a page just for the kids. Checked, dated, with links to book.",
+  "bot": "Link in bio · ibizaoffseason.com/christmas",
+  "h1size": 112,
+  "css": ".sub{font-size:38px}"
+ },
+ {
+  "name": "2026-12-xmas-02-parties",
+  "photo": "img/bank/night-pine-people.jpg",
+  "kind": "list",
+  "kick": "Parties & nights out",
+  "css": "h2{font-size:60px}.item{margin:0 0 38px}.rule{margin:0 auto 38px}.meta{font-size:31px}.kick{margin-bottom:40px}.top svg{width:110px;height:110px}",
+  "bot": "All of it · ibizaoffseason.com/christmas",
+  "items": [
+   {
+    "day": "Christmas Eve · Thu 24",
+    "h2": "Nadal Dance\non Vara de Rey",
+    "meta": "12:00–20:00 · five DJs · free"
+   },
+   {
+    "day": "Sat 19 & Sat 26",
+    "h2": "Es Paradis\nChristmas Saturdays",
+    "meta": "23:30 · free for residents"
+   },
+   {
+    "day": "Sant Esteve · Sat 26",
+    "h2": "Vermut a 45 RPM\nSanta Eulària market",
+    "meta": "12:00 · vinyl & vermouth · free"
+   }
+  ]
+ },
+ {
+  "name": "2026-12-xmas-03-table",
+  "photo": "img/bank/paella-pines.jpg",
+  "kind": "list",
+  "kick": "The Christmas table",
+  "css": "h2{font-size:60px}.item{margin:0 0 38px}.rule{margin:0 auto 38px}.meta{font-size:31px}.kick{margin-bottom:40px}.top svg{width:110px;height:110px}",
+  "bot": "All of it · ibizaoffseason.com/christmas",
+  "items": [
+   {
+    "day": "Christmas Eve · Thu 24",
+    "h2": "Sunset dinner at\nHostal La Torre",
+    "meta": "Cap Negret · DJ · kids' menu"
+   },
+   {
+    "day": "Christmas Day · Fri 25",
+    "h2": "Christmas lunch at\nLa Chickeria",
+    "meta": "14:00 · a present for every child · €85"
+   },
+   {
+    "day": "24, 25 & 26 Dec",
+    "h2": "Christmas à la carte\nat Higo",
+    "meta": "Santa Eulària · four courses €59.50"
+   }
+  ]
+ },
+ {
+  "name": "2026-12-xmas-04-nye",
+  "photo": "img/bank/eclipse-sunset.jpg",
+  "kind": "list",
+  "kick": "New Year's Eve · Thu 31",
+  "css": "h2{font-size:60px}.item{margin:0 0 38px}.rule{margin:0 auto 38px}.meta{font-size:31px}.kick{margin-bottom:40px}.top svg{width:110px;height:110px}",
+  "bot": "All of it · ibizaoffseason.com/christmas",
+  "items": [
+   {
+    "day": "Free · Vara de Rey",
+    "h2": "Sa Santa Rumba\n& the twelve grapes",
+    "meta": "22:30–03:00 · chimes at 23:50"
+   },
+   {
+    "day": "Pacha Ibiza",
+    "h2": "Music On with\nMarco Carola",
+    "meta": "23:00–06:00 · from €60"
+   },
+   {
+    "day": "Teatro Pereyra",
+    "h2": "Gala dinner\nwith Havana Timba",
+    "meta": "20:30 · €210 · party from €30"
+   }
+  ]
+ },
+ {
+  "name": "2026-12-xmas-05-nyd",
+  "photo": "img/bank/benirras-sup-sunset.jpg",
+  "kind": "list",
+  "kick": "New Year's Day · Fri 1",
+  "css": "h2{font-size:60px}.item{margin:0 0 38px}.rule{margin:0 auto 38px}.meta{font-size:31px}.kick{margin-bottom:40px}.top svg{width:110px;height:110px}",
+  "bot": "All of it · ibizaoffseason.com/christmas",
+  "items": [
+   {
+    "day": "DC10",
+    "h2": "Circoloco\nNew Year's Day",
+    "meta": "16:00–06:00 · from €98"
+   },
+   {
+    "day": "Las Dalias → Akasha",
+    "h2": "Hippy House with\nDennis Ferrer & Anna Tur",
+    "meta": "16:00 · €25"
+   },
+   {
+    "day": "Ses Figueretes · Santa Eulària",
+    "h2": "First swim\nof the year",
+    "meta": "12:00 · free hot chocolate"
+   }
+  ]
+ },
+ {
+  "name": "2026-12-xmas-06-kids",
+  "theme": "diepzee",
+  "kind": "list",
+  "kick": "Kids & Family",
+  "css": "h2{font-size:60px}.item{margin:0 0 38px}.rule{margin:0 auto 38px}.meta{font-size:31px}.kick{margin-bottom:40px}.top svg{width:110px;height:110px}",
+  "bot": "All of it · ibizaoffseason.com/christmas",
+  "items": [
+   {
+    "day": "Wed 23 & Thu 24",
+    "h2": "Papá Noel parades\nport → Vara de Rey",
+    "meta": "10:00 · free"
+   },
+   {
+    "day": "21 Dec – 3 Jan · Sant Antoni",
+    "h2": "Hifas.33 in\nthe old lighthouse",
+    "meta": "Immersive show · ages 6+ · book"
+   },
+   {
+    "day": "Tuesday 5 January",
+    "h2": "The Three Kings\narrive by boat",
+    "meta": "Ibiza Town · Santa Eulària · Sant Antoni"
+   }
+  ]
+ },
+ {
+  "name": "2026-12-xmas-07-close",
+  "theme": "kerst",
+  "kind": "cover",
+  "illu": "lantern",
+  "illuSize": 260,
+  "kick": "Save it · send it to the group",
+  "h1": "100+ things\nto do this\nChristmas",
+  "sub": "Every party, lunch, NYE dinner and kids' day, day by day, with times and booking links.",
+  "bot": "Link in bio · ibizaoffseason.com/christmas",
+  "h1size": 108,
+  "css": ".sub{font-size:38px}"
+ }
+]

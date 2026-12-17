@@ -1,0 +1,109 @@
+{
+ "template": "reel-xmas.html",
+ "coverAt": 2.2,
+ "scenes": [
+  {
+   "dur": 2.8,
+   "bgc": "#5A2226",
+   "fg": "#D9B56C",
+   "illu": "star",
+   "kick": "18 Dec – 6 Jan",
+   "h1": "Christmas &\nNew Year\nin Ibiza"
+  },
+  {
+   "dur": 3.0,
+   "photo": "img/bank/night-pine-people.jpg",
+   "kick": "Parties & nights out",
+   "items": [
+    {
+     "day": "Christmas Eve",
+     "h2": "Nadal Dance\non Vara de Rey",
+     "meta": "12:00–20:00 · free"
+    },
+    {
+     "day": "Sat 19 & 26",
+     "h2": "Es Paradis\nChristmas Saturdays",
+     "meta": "23:30 · free for residents"
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "photo": "img/bank/paella-pines.jpg",
+   "kick": "The Christmas table",
+   "items": [
+    {
+     "day": "Christmas Eve",
+     "h2": "Sunset dinner at\nHostal La Torre",
+     "meta": "Cap Negret"
+    },
+    {
+     "day": "Christmas Day",
+     "h2": "Christmas lunch at\nLa Chickeria",
+     "meta": "14:00 · gifts for the kids"
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "photo": "img/bank/eclipse-sunset.jpg",
+   "kick": "New Year's Eve",
+   "items": [
+    {
+     "day": "Free · Vara de Rey",
+     "h2": "Sa Santa Rumba\n& the twelve grapes",
+     "meta": "22:30–03:00"
+    },
+    {
+     "day": "Pacha Ibiza",
+     "h2": "Music On with\nMarco Carola",
+     "meta": "23:00–06:00"
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "photo": "img/bank/benirras-sup-sunset.jpg",
+   "kick": "New Year's Day",
+   "items": [
+    {
+     "day": "DC10",
+     "h2": "Circoloco",
+     "meta": "16:00–06:00"
+    },
+    {
+     "day": "Figueretes · 12:00",
+     "h2": "First swim\nof the year",
+     "meta": "free hot chocolate"
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bgc": "#1F3A4A",
+   "fg": "#EADFC6",
+   "kick": "Kids & Family",
+   "items": [
+    {
+     "day": "Wed 23 & Thu 24",
+     "h2": "Papá Noel parades",
+     "meta": "10:00 · Ibiza Town · free"
+    },
+    {
+     "day": "Tue 5 January",
+     "h2": "The Three Kings\narrive by boat",
+     "meta": "Ibiza · Santa Eulària · Sant Antoni"
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bgc": "#5A2226",
+   "fg": "#D9B56C",
+   "illu": "lantern",
+   "h1": "100+ things\nto do",
+   "big": "Every party, lunch, NYE dinner\nand kids' day — day by day",
+   "url": "LINK IN BIO"
+  }
+ ]
+}
