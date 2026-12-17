@@ -110,7 +110,7 @@ ${tail}
 `;
 }
 const crumbs = items => `<nav class="crumbs" aria-label="Breadcrumb">${items.map(([n, u], i) => (u ? `<a href="${u}">${esc(n)}</a>` : `<span>${esc(n)}</span>`)).join(' <span aria-hidden="true">›</span> ')}</nav>`;
-const CAT = { sport: 'Sport', culture: 'Culture', music: 'Music', workshops: 'Workshops', kids: 'Kids & Family', island: 'Island life' };
+const CAT = { sport: 'Sport', culture: 'Culture', music: 'Music', workshops: 'Workshops', kids: 'Kids & Family', island: 'Island life', food: 'Food & Drink' };
 const mapsUrl = (venue, town) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([venue, town, 'Ibiza'].filter(Boolean).join(', '));
 const external = u => u && /^https?:\/\//i.test(u);
 
@@ -244,7 +244,8 @@ const TITLES = {
   'enviar.html': 'Enviar un evento, local o retiro | Ibiza Offseason',
   'enviar-ca.html': 'Enviar un esdeveniment, local o retir | Ibiza Offseason',
   'ibiza-in-november.html': 'Ibiza in November: Weather, Things to Do & What\'s Open (2026 Guide)',
-  'ibiza-in-december.html': 'Ibiza in December: Christmas, Weather & What\'s Open (2026 Guide)'
+  'ibiza-in-december.html': 'Ibiza in December: Christmas, Weather & What\'s Open (2026 Guide)',
+  'christmas.html': 'Christmas & New Year in Ibiza 2026: Parties, Lunches, Kids & NYE'
 };
 const H1_LD = { // extra JSON-LD per page
   'agenda.html': [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'What\'s on in Ibiza this winter', url: SITE + '/agenda', numberOfItems: eventPages.filter(x => !x.past).length, itemListElement: eventPages.filter(x => !x.past).slice(0, 60).map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: x.url, name: x.e.title })) },
@@ -282,6 +283,17 @@ function prerenderMonth(month) {
     return html;
   };
 }
+// Christmas & New Year page: the grown-up list (kids have their own section, filled in by the page script).
+function prerenderXmas() {
+  const up = eventPages.filter(x => !x.past && x.e.xmas && x.e.xmas !== 'kids').sort((a, b) => a.e.date.localeCompare(b.e.date) || String(a.e.time || '').localeCompare(String(b.e.time || '')));
+  const days = new Map(); for (const x of up) { if (!days.has(x.e.date)) days.set(x.e.date, []); days.get(x.e.date).push(x); }
+  let html = '';
+  for (const [day, xs] of days) {
+    const d = new Date(day + 'T12:00:00Z');
+    html += `<div class="day"><div class="date"><b>${d.getUTCDate()}</b><span>${DOW[d.getUTCDay()].slice(0, 3)}</span><em>${MON[d.getUTCMonth()]}</em></div><div class="events">${xs.map(x => `<div class="ev"><div class="t">${esc(x.e.time || '')}</div><div><h3><a href="${x.url.replace(SITE, '')}">${esc(x.e.title)}</a></h3><div class="where">${esc(x.e.venue)}${x.e.town ? ', ' + esc(x.e.town) : ''}</div>${x.e.desc ? `<p class="desc">${esc(x.e.desc)}</p>` : ''}${x.e.price ? `<div class="meta"><span class="price">${esc(x.e.price)}</span></div>` : ''}</div></div>`).join('')}</div></div>`;
+  }
+  return html;
+}
 // Personal picks ("Handpicked") for the month guides, from data/picks.json. First names only — site rule.
 const picks = fs.existsSync(path.join(ROOT, 'data/picks.json')) ? readJson('data/picks.json').picks || [] : [];
 function renderPicks(month) {
@@ -292,7 +304,7 @@ function renderPicks(month) {
     return `<div class="hp"><div class="who"><span class="av">${esc((p.by || '?')[0])}</span><span>${esc(p.by)}'s pick</span></div><h3>${link}</h3><p>${esc(p.text)}</p></div>`;
   }).join('');
 }
-const PRERENDER = { 'agenda.html': prerenderAgenda, 'places.html': prerenderPlaces, 'ibiza-in-november.html': prerenderMonth('2026-11'), 'ibiza-in-december.html': prerenderMonth('2026-12') };
+const PRERENDER = { 'christmas.html': prerenderXmas, 'agenda.html': prerenderAgenda, 'places.html': prerenderPlaces, 'ibiza-in-november.html': prerenderMonth('2026-11'), 'ibiza-in-december.html': prerenderMonth('2026-12') };
 
 for (const file of Object.keys(TITLES)) {
   if (!fs.existsSync(path.join(ROOT, file))) continue;
@@ -323,7 +335,7 @@ ${(H1_LD[file] || []).map(o => `<script type="application/ld+json">${json(o)}</s
 }
 
 // ---------------------------------------------------------------- 5. sitemap
-const statics = [['/', 'daily', '1.0'], ['/agenda', 'daily', '0.9'], ['/places', 'weekly', '0.9'], ['/retreats', 'weekly', '0.9'], ['/trails', 'weekly', '0.8'], ['/beaches', 'weekly', '0.8'], ['/markets', 'weekly', '0.8'], ['/wellness', 'weekly', '0.8'], ['/courses', 'weekly', '0.7'], ['/helping-hands', 'weekly', '0.7'], ['/winter-table', 'weekly', '0.7'], ['/ibiza-in-november', 'weekly', '0.9'], ['/ibiza-in-december', 'weekly', '0.9'], ['/ppp', 'monthly', '0.5'], ['/ppp-plus', 'monthly', '0.3'], ['/weekly', 'monthly', '0.6'], ['/submit', 'monthly', '0.5'], ['/enviar', 'monthly', '0.4'], ['/enviar-ca', 'monthly', '0.4']];
+const statics = [['/', 'daily', '1.0'], ['/agenda', 'daily', '0.9'], ['/christmas', 'daily', '0.9'], ['/places', 'weekly', '0.9'], ['/retreats', 'weekly', '0.9'], ['/trails', 'weekly', '0.8'], ['/beaches', 'weekly', '0.8'], ['/markets', 'weekly', '0.8'], ['/wellness', 'weekly', '0.8'], ['/courses', 'weekly', '0.7'], ['/helping-hands', 'weekly', '0.7'], ['/winter-table', 'weekly', '0.7'], ['/ibiza-in-november', 'weekly', '0.9'], ['/ibiza-in-december', 'weekly', '0.9'], ['/ppp', 'monthly', '0.5'], ['/ppp-plus', 'monthly', '0.3'], ['/weekly', 'monthly', '0.6'], ['/submit', 'monthly', '0.5'], ['/enviar', 'monthly', '0.4'], ['/enviar-ca', 'monthly', '0.4']];
 const all = [...statics.map(([p, c, pr]) => ({ loc: SITE + p, changefreq: c, priority: pr })), ...sitemapUrls];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${all.map(u => `  <url><loc>${u.loc}</loc><lastmod>${TODAY}</lastmod><changefreq>${u.changefreq}</changefreq><priority>${u.priority}</priority></url>`).join('\n')}\n</urlset>\n`);
 
