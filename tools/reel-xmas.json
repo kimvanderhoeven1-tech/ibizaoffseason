@@ -3,7 +3,7 @@
  "coverAt": 2.0,
  "scenes": [
   {
-   "dur": 2.4,
+   "dur": 2.8,
    "bgc": "#5A2226",
    "fg": "#D9B56C",
    "illu": "star",
@@ -12,7 +12,7 @@
    "h1size": 130
   },
   {
-   "dur": 1.6,
+   "dur": 2.4,
    "bgc": "#20283F",
    "fg": "#E8A98A",
    "kick": "Friday · December",
@@ -23,7 +23,7 @@
    "bigAt": 0.3
   },
   {
-   "dur": 1.6,
+   "dur": 2.4,
    "bgc": "#5E6246",
    "fg": "#EFE6CF",
    "kick": "Saturday · December",
@@ -34,7 +34,7 @@
    "bigAt": 0.3
   },
   {
-   "dur": 1.6,
+   "dur": 2.4,
    "bgc": "#5A2226",
    "fg": "#D9B56C",
    "kick": "Sunday · December",
@@ -45,7 +45,7 @@
    "bigAt": 0.3
   },
   {
-   "dur": 1.6,
+   "dur": 2.4,
    "bgc": "#1F3A4A",
    "fg": "#EADFC6",
    "kick": "Monday · December",
@@ -56,7 +56,7 @@
    "bigAt": 0.3
   },
   {
-   "dur": 1.6,
+   "dur": 2.4,
    "bgc": "#A85A3C",
    "fg": "#F4EBDD",
    "kick": "Tuesday · December",
@@ -67,7 +67,7 @@
    "bigAt": 0.3
   },
   {
-   "dur": 1.6,
+   "dur": 2.4,
    "bgc": "#2F4A3E",
    "fg": "#D9B56C",
    "kick": "Wednesday · December",
@@ -78,7 +78,7 @@
    "bigAt": 0.3
   },
   {
-   "dur": 1.6,
+   "dur": 2.4,
    "bgc": "#5A2226",
    "fg": "#D9B56C",
    "kick": "Christmas Eve",
@@ -89,7 +89,7 @@
    "bigAt": 0.3
   },
   {
-   "dur": 1.6,
+   "dur": 2.4,
    "bgc": "#20283F",
    "fg": "#E8A98A",
    "kick": "Christmas night",
@@ -100,7 +100,7 @@
    "bigAt": 0.3
   },
   {
-   "dur": 1.6,
+   "dur": 2.4,
    "bgc": "#A85A3C",
    "fg": "#F4EBDD",
    "kick": "Sant Esteve",
@@ -111,7 +111,7 @@
    "bigAt": 0.3
   },
   {
-   "dur": 1.6,
+   "dur": 2.4,
    "bgc": "#1F3A4A",
    "fg": "#EADFC6",
    "kick": "Sunday · December",
@@ -122,7 +122,7 @@
    "bigAt": 0.3
   },
   {
-   "dur": 1.6,
+   "dur": 2.4,
    "bgc": "#5E6246",
    "fg": "#EFE6CF",
    "kick": "Wednesday · December",
@@ -133,7 +133,7 @@
    "bigAt": 0.3
   },
   {
-   "dur": 1.6,
+   "dur": 2.4,
    "bgc": "#20283F",
    "fg": "#E8A98A",
    "kick": "New Year's Eve",
@@ -144,7 +144,7 @@
    "bigAt": 0.3
   },
   {
-   "dur": 3.4,
+   "dur": 3.8,
    "bgc": "#5A2226",
    "fg": "#D9B56C",
    "illu": "lantern",
