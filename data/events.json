@@ -2060,14 +2060,16 @@
   },
   {
    "date": "2026-12-17",
-   "time": "19:00",
-   "title": "Pop-up: Jacint Carafí + Maria Casanovas & Vinya Lluny at Vino&Co",
+   "time": "18:00",
+   "title": "Cata & maridaje: Maria Casanovas & Vinya Lluny at Vino&Co",
    "venue": "Vino&Co, Can Bellotera (Sant Josep road km 1.6)",
    "town": "Sant Jordi",
    "cat": "food",
-   "desc": "A night of small Catalan producers in the shop — Jacint Carafí's wines alongside Bodega Maria Casanovas and Vinya Lluny. Time and price to confirm with Vino&Co.",
-   "price": "Ask Vino&Co · book ahead",
-   "url": "https://www.instagram.com/vinoycoibiza/"
+   "desc": "Tonight young winegrower Aurora Carafí visits from Catalonia: a tasting and pairing of Bodega Maria Casanovas and Vinya Lluny wines, 18:00–21:00. Book via vinoyco.com/events.",
+   "price": "Book ahead",
+   "url": "https://www.vinoyco.com/events",
+   "xmas": "food",
+   "ig": "vinoycoibiza"
   },
   {
    "date": "2026-12-17",
@@ -2232,14 +2234,14 @@
   {
    "date": "2026-12-19",
    "time": "12:00",
-   "title": "Juntos × Triboo Winter Solstice",
+   "title": "Winter Solstice Christmas Celebration — Juntos Farm × Triboo",
    "venue": "Juntos Farm",
    "town": "Santa Eulària",
    "cat": "music",
-   "desc": "The farm marks the shortest days of the year with Triboo, from midday. Tickets via the link in the Juntos bio.",
-   "price": "€20",
-   "url": "https://www.instagram.com/p/Dg7hlB-jc5W/",
-   "xmas": "party"
+   "desc": "A family Christmas day at the farm. It opens with a Pago a la Tierra, a gratitude ceremony with María Valdivia that's free and open to all; then 12:00–16:00 the ticketed programme: Christmas wreaths with Willow, cookie-making with local xeixa wheat (Smart Kids, 12–14), cardboard toy-making, paper stars, beeswax jewellery (14–16), Woven Voices music with Lex Empress, and a firepit circle. Farm-to-table food with plenty of veggie options. Under-2s and over-65s free; dogs on a leash. Few tickets at the door, book ahead.",
+   "price": "€20 incl. all activities",
+   "url": "https://www.sevenrooms.com/experiences/juntosfarmibiza/our-autumn-winter-season-is-coming-5744750072610816",
+   "xmas": "kids"
   },
   {
    "date": "2026-12-19",
