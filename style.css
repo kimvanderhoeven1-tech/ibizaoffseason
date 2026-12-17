@@ -166,7 +166,13 @@ h1,h2,h3,.pagehead h1{font-variation-settings:"opsz" 144,"SOFT" 100,"WONK" 1}
 
 /* FOOT */
 footer.site{padding-top:48px;padding-bottom:44px;margin-top:40px;border-top:1px solid var(--sand-200);display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;font-size:12px;color:#8A8172}
-footer.site .soc{display:flex;gap:18px}
+footer.site .soc{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+footer.site .soc a{display:inline-flex;align-items:center;gap:6px}
+.ico{width:18px;height:18px;flex:none}
+.follow{display:inline-flex;align-items:center;gap:10px;margin-left:14px;font-size:14px;font-weight:600;color:var(--ink-soft);white-space:nowrap}
+.follow a{display:inline-flex;width:38px;height:38px;border-radius:50%;align-items:center;justify-content:center;background:var(--sand-200);color:var(--ink);text-decoration:none}
+.follow a:hover{background:var(--terracotta);color:#fff}
+.follow .ico{width:20px;height:20px}
 footer.site a{text-decoration:none;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
 footer.site a:hover{color:var(--terracotta)}
 .empty{padding:40px 0;color:#8A8172;font-family:var(--serif);font-style:italic;font-size:22px}
