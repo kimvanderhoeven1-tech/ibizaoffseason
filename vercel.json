@@ -5,6 +5,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/christmas",
+      "destination": "/christmas-nye",
+      "permanent": false
+    },
+    {
       "source": "/concierge",
       "destination": "/ppp-plus",
       "permanent": true

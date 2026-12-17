@@ -8,7 +8,7 @@
   "kick": "18 Dec – 6 Jan · the holiday agenda",
   "h1": "Christmas &\nNew Year\nin Ibiza",
   "sub": "Parties, Christmas lunches, New Year's Eve, and a page just for the kids. Checked, dated, with links to book.",
-  "bot": "Link in bio · ibizaoffseason.com/christmas",
+  "bot": "Link in bio · ibizaoffseason.com/christmas-nye",
   "h1size": 112,
   "css": ".sub{font-size:38px}"
  },
@@ -18,7 +18,7 @@
   "kind": "list",
   "kick": "Parties & nights out",
   "css": "h2{font-size:60px}.item{margin:0 0 38px}.rule{margin:0 auto 38px}.meta{font-size:31px}.kick{margin-bottom:40px}.top svg{width:110px;height:110px}",
-  "bot": "All of it · ibizaoffseason.com/christmas",
+  "bot": "All of it · ibizaoffseason.com/christmas-nye",
   "items": [
    {
     "day": "Christmas Eve · Thu 24",
@@ -43,7 +43,7 @@
   "kind": "list",
   "kick": "The Christmas table",
   "css": "h2{font-size:60px}.item{margin:0 0 38px}.rule{margin:0 auto 38px}.meta{font-size:31px}.kick{margin-bottom:40px}.top svg{width:110px;height:110px}",
-  "bot": "All of it · ibizaoffseason.com/christmas",
+  "bot": "All of it · ibizaoffseason.com/christmas-nye",
   "items": [
    {
     "day": "Christmas Eve · Thu 24",
@@ -68,7 +68,7 @@
   "kind": "list",
   "kick": "New Year's Eve · Thu 31",
   "css": "h2{font-size:60px}.item{margin:0 0 38px}.rule{margin:0 auto 38px}.meta{font-size:31px}.kick{margin-bottom:40px}.top svg{width:110px;height:110px}",
-  "bot": "All of it · ibizaoffseason.com/christmas",
+  "bot": "All of it · ibizaoffseason.com/christmas-nye",
   "items": [
    {
     "day": "Free · Vara de Rey",
@@ -93,7 +93,7 @@
   "kind": "list",
   "kick": "New Year's Day · Fri 1",
   "css": "h2{font-size:60px}.item{margin:0 0 38px}.rule{margin:0 auto 38px}.meta{font-size:31px}.kick{margin-bottom:40px}.top svg{width:110px;height:110px}",
-  "bot": "All of it · ibizaoffseason.com/christmas",
+  "bot": "All of it · ibizaoffseason.com/christmas-nye",
   "items": [
    {
     "day": "DC10",
@@ -118,7 +118,7 @@
   "kind": "list",
   "kick": "Kids & Family",
   "css": "h2{font-size:60px}.item{margin:0 0 38px}.rule{margin:0 auto 38px}.meta{font-size:31px}.kick{margin-bottom:40px}.top svg{width:110px;height:110px}",
-  "bot": "All of it · ibizaoffseason.com/christmas",
+  "bot": "All of it · ibizaoffseason.com/christmas-nye",
   "items": [
    {
     "day": "Wed 23 & Thu 24",
@@ -146,7 +146,7 @@
   "kick": "Save it · send it to the group",
   "h1": "100+ things\nto do this\nChristmas",
   "sub": "Every party, lunch, NYE dinner and kids' day, day by day, with times and booking links.",
-  "bot": "Link in bio · ibizaoffseason.com/christmas",
+  "bot": "Link in bio · ibizaoffseason.com/christmas-nye",
   "h1size": 108,
   "css": ".sub{font-size:38px}"
  }

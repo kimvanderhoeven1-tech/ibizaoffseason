@@ -17,7 +17,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://ibizaoffseason.com';
 const OG_IMAGE = SITE + '/img/og-default.jpg';
-const OG_PAGE = { 'christmas.html': SITE + '/img/og-christmas.jpg' }; // per-page share image
+const OG_PAGE = { 'christmas-nye.html': SITE + '/img/og-christmas.jpg' }; // per-page share image
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const readJson = f => JSON.parse(read(f));
 const write = (f, s) => { fs.mkdirSync(path.dirname(path.join(ROOT, f)), { recursive: true }); fs.writeFileSync(path.join(ROOT, f), s); };
@@ -246,7 +246,7 @@ const TITLES = {
   'enviar-ca.html': 'Enviar un esdeveniment, local o retir | Ibiza Offseason',
   'ibiza-in-november.html': 'Ibiza in November: Weather, Things to Do & What\'s Open (2026 Guide)',
   'ibiza-in-december.html': 'Ibiza in December: Christmas, Weather & What\'s Open (2026 Guide)',
-  'christmas.html': 'Christmas & New Year in Ibiza 2026: Parties, Lunches, Kids & NYE'
+  'christmas-nye.html': 'Christmas & New Year in Ibiza 2026: Parties, Lunches, Kids & NYE'
 };
 const H1_LD = { // extra JSON-LD per page
   'agenda.html': [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'What\'s on in Ibiza this winter', url: SITE + '/agenda', numberOfItems: eventPages.filter(x => !x.past).length, itemListElement: eventPages.filter(x => !x.past).slice(0, 60).map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: x.url, name: x.e.title })) },
@@ -305,7 +305,7 @@ function renderPicks(month) {
     return `<div class="hp"><div class="who"><span class="av">${esc((p.by || '?')[0])}</span><span>${esc(p.by)}'s pick</span></div><h3>${link}</h3><p>${esc(p.text)}</p></div>`;
   }).join('');
 }
-const PRERENDER = { 'christmas.html': prerenderXmas, 'agenda.html': prerenderAgenda, 'places.html': prerenderPlaces, 'ibiza-in-november.html': prerenderMonth('2026-11'), 'ibiza-in-december.html': prerenderMonth('2026-12') };
+const PRERENDER = { 'christmas-nye.html': prerenderXmas, 'agenda.html': prerenderAgenda, 'places.html': prerenderPlaces, 'ibiza-in-november.html': prerenderMonth('2026-11'), 'ibiza-in-december.html': prerenderMonth('2026-12') };
 
 for (const file of Object.keys(TITLES)) {
   if (!fs.existsSync(path.join(ROOT, file))) continue;
@@ -337,7 +337,7 @@ ${(H1_LD[file] || []).map(o => `<script type="application/ld+json">${json(o)}</s
 }
 
 // ---------------------------------------------------------------- 5. sitemap
-const statics = [['/', 'daily', '1.0'], ['/agenda', 'daily', '0.9'], ['/christmas', 'daily', '0.9'], ['/places', 'weekly', '0.9'], ['/retreats', 'weekly', '0.9'], ['/trails', 'weekly', '0.8'], ['/beaches', 'weekly', '0.8'], ['/markets', 'weekly', '0.8'], ['/wellness', 'weekly', '0.8'], ['/courses', 'weekly', '0.7'], ['/helping-hands', 'weekly', '0.7'], ['/winter-table', 'weekly', '0.7'], ['/ibiza-in-november', 'weekly', '0.9'], ['/ibiza-in-december', 'weekly', '0.9'], ['/ppp', 'monthly', '0.5'], ['/ppp-plus', 'monthly', '0.3'], ['/weekly', 'monthly', '0.6'], ['/submit', 'monthly', '0.5'], ['/enviar', 'monthly', '0.4'], ['/enviar-ca', 'monthly', '0.4']];
+const statics = [['/', 'daily', '1.0'], ['/agenda', 'daily', '0.9'], ['/christmas-nye', 'daily', '0.9'], ['/places', 'weekly', '0.9'], ['/retreats', 'weekly', '0.9'], ['/trails', 'weekly', '0.8'], ['/beaches', 'weekly', '0.8'], ['/markets', 'weekly', '0.8'], ['/wellness', 'weekly', '0.8'], ['/courses', 'weekly', '0.7'], ['/helping-hands', 'weekly', '0.7'], ['/winter-table', 'weekly', '0.7'], ['/ibiza-in-november', 'weekly', '0.9'], ['/ibiza-in-december', 'weekly', '0.9'], ['/ppp', 'monthly', '0.5'], ['/ppp-plus', 'monthly', '0.3'], ['/weekly', 'monthly', '0.6'], ['/submit', 'monthly', '0.5'], ['/enviar', 'monthly', '0.4'], ['/enviar-ca', 'monthly', '0.4']];
 const all = [...statics.map(([p, c, pr]) => ({ loc: SITE + p, changefreq: c, priority: pr })), ...sitemapUrls];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${all.map(u => `  <url><loc>${u.loc}</loc><lastmod>${TODAY}</lastmod><changefreq>${u.changefreq}</changefreq><priority>${u.priority}</priority></url>`).join('\n')}\n</urlset>\n`);
 
