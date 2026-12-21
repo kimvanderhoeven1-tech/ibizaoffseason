@@ -3166,6 +3166,22 @@
    "tbc": true
   },
   {
+   "date": "2026-12-27",
+   "time": "12:30",
+   "title": "Art, Bites & Beats — Christmas Edition at Es Pins Cala Pada",
+   "venue": "Es Pins Cala Pada",
+   "town": "Santa Eulària",
+   "cat": "food",
+   "desc": "The last Art, Bites & Beats of the year, 12:30–20:00 under the pines above Cala Pada: art, a special paella menu and a DJ set by Miss Sixty from 16:00 to 20:00.",
+   "price": "Special paella menu · pay as you eat",
+   "url": "https://www.espinscalapada.com",
+   "img": "/img/listings/es-pins.jpg",
+   "credit": "Es Pins Cala Pada",
+   "local": true,
+   "xmas": "food",
+   "setting": "sea"
+  },
+  {
    "date": "2026-12-28",
    "time": "18:00",
    "title": "Els follets del Pare Noel — kids' musical",
