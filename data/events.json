@@ -2672,6 +2672,19 @@
    "xmas": "party"
   },
   {
+   "date": "2026-12-23",
+   "end": "2026-12-30",
+   "time": "",
+   "title": "Christmas workshops for kids at EvolovE",
+   "venue": "EvolovE, Calle Agapit Llobet 21",
+   "town": "Ibiza Town",
+   "cat": "kids",
+   "desc": "Three-hour Christmas workshops for children every day from Wednesday 23 to Wednesday 30 December, closed on Christmas Day. Reserve a spot by DM on Instagram.",
+   "price": "€30 per child · 3 hours",
+   "url": "https://www.instagram.com/p/DhLWyhBDo5j/",
+   "xmas": "kids"
+  },
+  {
    "date": "2026-12-24",
    "time": "",
    "title": "Christmas Eve à la carte dinner at Higo",
@@ -2829,6 +2842,19 @@
    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/arrenca-el-programa-de-caramelles-de-nadal/",
    "local": true,
    "xmas": "fest"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "",
+   "title": "Raw Culture — third edition",
+   "venue": "Vybe Department Ibiza",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "The third edition of Raw Culture on Christmas Eve. Time, tickets and line-up via their Instagram.",
+   "price": "See Instagram",
+   "url": "https://www.instagram.com/p/DhI5Fx5NJFJ/",
+   "xmas": "party",
+   "tbc": true
   },
   {
    "date": "2026-12-25",
@@ -3039,6 +3065,19 @@
    "xmas": "food"
   },
   {
+   "date": "2026-12-26",
+   "time": "12:30",
+   "title": "Kids' Christmas workshop — GEA Eivissa × Es Niu",
+   "venue": "Mercat de Forada",
+   "town": "Sant Antoni",
+   "cat": "kids",
+   "desc": "An hour-long Christmas workshop for children at the Saturday market in Forada, 12:30–13:30.",
+   "price": "See Instagram",
+   "url": "https://www.instagram.com/reel/DhF_kL6h2nK/",
+   "local": true,
+   "xmas": "kids"
+  },
+  {
    "date": "2026-12-27",
    "time": "10:00",
    "title": "Sunday walk: the Cap Nunó loop from Cala Salada",
@@ -3112,6 +3151,19 @@
    "price": "See Can Ventosa",
    "url": "https://lavozdeibiza.com/actualidad/navidad-en-ibiza-2026-programa-completo-de-actividades-fechas-y-horarios/",
    "xmas": "fest"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "16:00",
+   "title": "New Year Ritual for Women",
+   "venue": "Location shared on sign-up",
+   "town": "Ibiza",
+   "cat": "workshops",
+   "desc": "A women's circle to close the year and set intentions for the new one, from 16:00. Sign up by DM on Instagram; the exact place is shared then.",
+   "price": "Sign up by DM",
+   "url": "https://www.instagram.com/reel/DhGbGD5NOfY/",
+   "xmas": "fest",
+   "tbc": true
   },
   {
    "date": "2026-12-28",
@@ -3497,6 +3549,19 @@
    "price": "Party from €40 · tables from €1,000",
    "url": "https://sales.premiumguest.com/lio-ibiza-club/en/l-o-ibiza-club/nochevieja-club/",
    "xmas": "party"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "",
+   "title": "New Year's Eve Gratitude Circle at Soho Farmhouse",
+   "venue": "Soho Farmhouse Ibiza",
+   "town": "Santa Gertrudis",
+   "cat": "sport",
+   "desc": "Two hours of wellness on the last day of the year: meditation, breathwork, yoga and sound healing. Start time and price via their Instagram.",
+   "price": "See Instagram",
+   "url": "https://www.instagram.com/p/DhDxaN_jYhR/",
+   "xmas": "fest",
+   "tbc": true
   },
   {
    "date": "2027-01-01",
