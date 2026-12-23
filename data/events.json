@@ -2679,9 +2679,22 @@
    "venue": "EvolovE, Calle Agapit Llobet 21",
    "town": "Ibiza Town",
    "cat": "kids",
-   "desc": "Three-hour Christmas workshops for children every day from Wednesday 23 to Wednesday 30 December, closed on Christmas Day. Reserve a spot by DM on Instagram.",
-   "price": "€30 per child · 3 hours",
+   "desc": "Three-hour creative Christmas workshops for groups of friends with 5 or more children, from Wednesday 23 to Wednesday 30 December, closed on Christmas Day. Reserve by DM on Instagram (@evolove_lugarmagico).",
+   "price": "€30 per child · 3 hours · groups of 5+",
    "url": "https://www.instagram.com/p/DhLWyhBDo5j/",
+   "xmas": "kids"
+  },
+  {
+   "date": "2026-12-23",
+   "end": "2026-12-30",
+   "time": "15:00",
+   "title": "Christmas open play at EvolovE Magical Place",
+   "venue": "EvolovE, Calle Agapit Llobet 21",
+   "town": "Ibiza Town",
+   "cat": "kids",
+   "desc": "Every afternoon from 23 to 30 December (not on Christmas Day) EvolovE opens its magical play space to everyone, 15:00–18:00. Kids stay as long as they like within those hours; no booking needed.",
+   "price": "€10 per child",
+   "url": "https://www.evolovekids.com",
    "xmas": "kids"
   },
   {
