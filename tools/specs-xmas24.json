@@ -1,0 +1,97 @@
+[
+ {
+  "name": "2026-12-24-xmas-01-cover",
+  "photo": "img/posts/2026-12-24-xmas/src-sunset.jpg",
+  "blur": 0,
+  "ov": 0.75,
+  "kind": "cover",
+  "kick": "Bon Nadal from Ibiza",
+  "h1": "Merry\nChristmas",
+  "sub": "Sunsets, green valleys and long tables in the sun. This is Christmas on the island.",
+  "h1size": 150,
+  "css": ".sub{font-size:40px}",
+  "bot": "Ibiza Offseason · ibizaoffseason.com"
+ },
+ {
+  "name": "2026-12-24-xmas-02-table",
+  "photo": "img/posts/2026-12-24-xmas/src-table.jpg",
+  "pos": "center 70%",
+  "blur": 0,
+  "ov": 1,
+  "kind": "cover",
+  "kick": "",
+  "h1": "",
+  "sub": "",
+  "css": ".mid{justify-content:flex-end}.top{visibility:hidden}",
+  "bot": "Long lunches outside, in December"
+ },
+ {
+  "name": "2026-12-24-xmas-03-weekend",
+  "photo": "img/posts/2026-12-24-xmas/src-cactus.jpg",
+  "pos": "center",
+  "blur": 3,
+  "ov": 0.62,
+  "kind": "list",
+  "kick": "Sunny weekend tips",
+  "css": "h2{font-size:58px}.item{margin:0 0 34px}.rule{margin:0 auto 34px}.meta{font-size:30px}.kick{margin-bottom:36px}.top svg{width:110px;height:110px}",
+  "bot": "More on ibizaoffseason.com",
+  "items": [
+   {
+    "day": "Saturday 26 · morning",
+    "h2": "Sant Jordi\nflea market",
+    "meta": "Hipòdrom · 08:00–15:00 · drummers around midday"
+   },
+   {
+    "day": "Saturday 26 · afternoon",
+    "h2": "Live blues at\nCan Jordi Blues Station",
+    "meta": "Sant Josep road · music from about 13:00"
+   },
+   {
+    "day": "No table booked?",
+    "h2": "Picnic on the beach",
+    "meta": "Cala d'Hort and Talamanca keep the sun the longest"
+   }
+  ]
+ },
+ {
+  "name": "2026-12-24-xmas-04-spring",
+  "photo": "img/posts/2026-12-24-xmas/src-valley.jpg",
+  "pos": "30% center",
+  "blur": 0,
+  "ov": 0.75,
+  "kind": "cover",
+  "kick": "Spring in December",
+  "h1": "Green\nvalleys",
+  "sub": "The rain is back and the island turns green: spring in the middle of winter.",
+  "h1size": 120,
+  "css": ".sub{font-size:38px}",
+  "bot": "ibizaoffseason.com"
+ },
+ {
+  "name": "2026-12-24-xmas-05-jasmine",
+  "photo": "img/posts/2026-12-24-xmas/src-jasmine.jpg",
+  "pos": "35% center",
+  "blur": 0,
+  "ov": 1,
+  "kind": "cover",
+  "kick": "",
+  "h1": "",
+  "sub": "",
+  "css": ".top{visibility:hidden}",
+  "bot": "Jasmine in bloom on Christmas Eve"
+ },
+ {
+  "name": "2026-12-24-xmas-06-close",
+  "photo": "img/posts/2026-12-24-xmas/src-flowers.jpg",
+  "pos": "center 60%",
+  "blur": 0,
+  "ov": 0.72,
+  "kind": "cover",
+  "kick": "See you in 2027",
+  "h1": "Happy\nNew Year",
+  "sub": "From all of us at Ibiza Offseason: thank you for finding winter Ibiza with us.",
+  "h1size": 130,
+  "css": ".sub{font-size:38px}",
+  "bot": "Got an event? ibizaoffseason.com/submit"
+ }
+]
