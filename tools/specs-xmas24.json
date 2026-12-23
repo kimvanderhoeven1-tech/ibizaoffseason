@@ -33,18 +33,23 @@
   "ov": 0.62,
   "kind": "list",
   "kick": "Sunny weekend tips",
-  "css": "h2{font-size:58px}.item{margin:0 0 34px}.rule{margin:0 auto 34px}.meta{font-size:30px}.kick{margin-bottom:36px}.top svg{width:110px;height:110px}",
+  "css": "h2{font-size:50px}.item{margin:0 0 24px}.rule{margin:0 auto 24px}.meta{font-size:27px}.day{font-size:20px;margin-bottom:8px}.kick{margin-bottom:28px}.top svg{width:100px;height:100px}.in{padding:80px 80px 70px}",
   "bot": "More on ibizaoffseason.com",
   "items": [
    {
     "day": "Saturday 26 · morning",
-    "h2": "Sant Jordi\nflea market",
+    "h2": "Sant Jordi flea market",
     "meta": "Hipòdrom · 08:00–15:00 · drummers around midday"
    },
    {
     "day": "Saturday 26 · afternoon",
     "h2": "Live blues at\nCan Jordi Blues Station",
     "meta": "Sant Josep road · music from about 13:00"
+   },
+   {
+    "day": "Sunday 27",
+    "h2": "Hike the Santa Agnès valley",
+    "meta": "8 km loop to Ses Portes del Cel, then tortilla at Can Cosmi"
    },
    {
     "day": "No table booked?",
