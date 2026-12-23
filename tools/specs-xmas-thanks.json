@@ -1,0 +1,51 @@
+[
+ {
+  "name": "2026-12-xmas-thanks-01-cover",
+  "theme": "kerst",
+  "kind": "cover",
+  "illu": "lantern",
+  "illuSize": 190,
+  "kick": "Bon Nadal · from all of us",
+  "h1": "Thank you,\nand Merry\nChristmas",
+  "sub": "To everyone who came along this winter, shared a tip, sent in an event or passed us on to a friend: gracias.",
+  "h1size": 112,
+  "css": ".sub{font-size:38px}",
+  "bot": "Ibiza Offseason · ibizaoffseason.com"
+ },
+ {
+  "name": "2026-12-xmas-thanks-02-moments",
+  "photo": "img/bank/village-market-winter.jpg",
+  "kind": "list",
+  "kick": "Small Christmas moments",
+  "css": "h2{font-size:60px}.item{margin:0 0 38px}.rule{margin:0 auto 38px}.meta{font-size:31px}.kick{margin-bottom:40px}.top svg{width:110px;height:110px}",
+  "bot": "Day by day · ibizaoffseason.com/christmas-nye",
+  "items": [
+   {"day": "Christmas Eve · Thu 24", "h2": "The Caramelles\nat midnight mass", "meta": "Old island verses, flute, drum & castanets · free"},
+   {"day": "Christmas morning · Fri 25", "h2": "A living nativity\non the Puig de Missa", "meta": "11:00 · Santa Eulària · free"},
+   {"day": "Sant Esteve · Sat 26", "h2": "Bring your jar to the\nsalsa de Nadal contest", "meta": "17:00 · Vara de Rey tent · folk singing"}
+  ]
+ },
+ {
+  "name": "2026-12-xmas-thanks-03-moments",
+  "photo": "img/bank/big-pine.jpg",
+  "kind": "list",
+  "kick": "And a few more",
+  "css": "h2{font-size:60px}.item{margin:0 0 38px}.rule{margin:0 auto 38px}.meta{font-size:31px}.kick{margin-bottom:40px}.top svg{width:110px;height:110px}",
+  "bot": "Day by day · ibizaoffseason.com/christmas-nye",
+  "items": [
+   {"day": "Sant Esteve · Sat 26", "h2": "Ball pagès on the\nsquare in Sant Joan", "meta": "10:30 · mass, procession, folk dance · free"},
+   {"day": "Sunday 27", "h2": "Paella under the pines\nat Es Pins Cala Pada", "meta": "12:30–20:00 · art & a DJ from 16:00"},
+   {"day": "23–30 Dec · not the 25th", "h2": "Open play at\nEvolovE for the kids", "meta": "15:00–18:00 · €10 per child · Ibiza Town"}
+  ]
+ },
+ {
+  "name": "2026-12-xmas-thanks-04-close",
+  "photo": "img/bank/sunset-fields-wide.jpg",
+  "kind": "cover",
+  "kick": "See you in 2027",
+  "h1": "Happy\nNew Year",
+  "sub": "Thank you for walking, eating, dancing and finding winter Ibiza with us. More soon.",
+  "css": ".sub{font-size:40px}",
+  "bot": "Your event? ibizaoffseason.com/submit"
+ }
+]
