@@ -3673,6 +3673,19 @@
   {
    "date": "2027-01-01",
    "time": "12:00",
+   "title": "New Year's dive with Vino&Co at Ses Salines",
+   "venue": "Ses Salines beach",
+   "town": "Ses Salines",
+   "cat": "sport",
+   "desc": "The dive wine shop Vino&Co started with a small circle of friends over ten years ago. First dive at 12:00, a second at 13:00 for latecomers and a last one at 14:00. Dogs welcome; leave the plastic plates and cups at home and take your rubbish with you.",
+   "price": "Free to swim",
+   "url": "https://www.ibiza-spotlight.com/event/new-years-dive-salinas-beach",
+   "xmas": "fest",
+   "local": true
+  },
+  {
+   "date": "2027-01-01",
+   "time": "12:00",
    "title": "First swim of the year & hot chocolate",
    "venue": "Platja de ses Figueretes",
    "town": "Ibiza Town",
