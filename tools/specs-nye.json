@@ -1,0 +1,187 @@
+[
+ {
+  "name": "2026-12-31-nye-01-cover",
+  "photo": "img/bank/bonfire-two.jpg",
+  "blur": 0,
+  "ov": 0.85,
+  "pos": "center 60%",
+  "kind": "cover",
+  "kick": "31 December & 1 January · Ibiza",
+  "h1": "No plans yet\nfor New Year?",
+  "sub": "Dinners to book, parties, and the first swim of 2027.",
+  "h1size": 116,
+  "css": ".in{justify-content:flex-start}.mid{margin-top:auto;margin-bottom:56px}.sub{font-size:40px}.in::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.35) 26%,rgba(0,0,0,0) 38%)}h1,.kick,.sub{text-shadow:0 2px 20px rgba(0,0,0,.75)}",
+  "bot": "Swipe · save it · send it to the group"
+ },
+ {
+  "name": "2026-12-31-nye-02-day",
+  "photo": "img/bank/hike-field-clouds.jpg",
+  "kind": "list",
+  "kick": "Thursday 31 · by day",
+  "css": "h2{font-size:56px}.item{margin:0 0 34px}.rule{margin:0 auto 34px}.meta{font-size:31px}.day{font-size:21px;margin-bottom:10px}.kick{margin-bottom:38px}.top svg{width:105px;height:105px}",
+  "bot": "All of it · ibizaoffseason.com/christmas-nye",
+  "items": [
+   {
+    "day": "10:00 · Sant Mateu",
+    "h2": "The last walk\nof the year",
+    "meta": "Ibiza Outdoors · 10 km · €15–25 · lunch at 14:00"
+   },
+   {
+    "day": "From 13:00 · Ibiza Town",
+    "h2": "Tardeo on\nVara de Rey",
+    "meta": "DJ at the food market, Plaça del Parc from 18:00 · free"
+   },
+   {
+    "day": "Afternoon · Cala Llonga",
+    "h2": "Oliebollen & cava\nat Amigos",
+    "meta": "A free oliebol with your glass of cava"
+   }
+  ]
+ },
+ {
+  "name": "2026-12-31-nye-04-dinner",
+  "photo": "img/bank/golden-hill-love.jpg",
+  "kind": "list",
+  "kick": "Thursday 31 · book your table",
+  "css": "h2{font-size:52px}.item{margin:0 0 24px}.rule{margin:0 auto 24px}.meta{font-size:29px}.day{font-size:20px;margin-bottom:8px}.kick{margin-bottom:30px}.top svg{width:95px;height:95px}.in{padding:76px 80px 70px}",
+  "bot": "All of it · ibizaoffseason.com/christmas-nye",
+  "items": [
+   {
+    "day": "Ibiza Town",
+    "h2": "Wakame",
+    "meta": "Japanese New Year's Eve menu · €115"
+   },
+   {
+    "day": "Santa Eulària",
+    "h2": "Rauxa",
+    "meta": "Grill, drinks, grapes & cava · €140"
+   },
+   {
+    "day": "Sant Josep road",
+    "h2": "Cas Costas",
+    "meta": "Grill house · €135 · veg €95 · kids €50"
+   },
+   {
+    "day": "Platja d'en Bossa",
+    "h2": "Nassau Beach Club",
+    "meta": "20:30 · on the beach · €155 · veg €120 · kids €55"
+   }
+  ],
+  "ov": 0.5
+ },
+ {
+  "name": "2026-12-31-nye-05-party",
+  "photo": "img/bank/bonfire-two.jpg",
+  "kind": "list",
+  "kick": "Thursday 31 · after the grapes",
+  "css": "h2{font-size:56px}.item{margin:0 0 34px}.rule{margin:0 auto 34px}.meta{font-size:31px}.day{font-size:21px;margin-bottom:10px}.kick{margin-bottom:38px}.top svg{width:105px;height:105px}",
+  "bot": "All of it · ibizaoffseason.com/christmas-nye",
+  "items": [
+   {
+    "day": "Free · Vara de Rey",
+    "h2": "Sa Santa Rumba\n& the twelve grapes",
+    "meta": "22:30–03:00 · chimes at 23:50"
+   },
+   {
+    "day": "Pacha",
+    "h2": "Music On with\nMarco Carola",
+    "meta": "From 23:00 · from €60"
+   },
+   {
+    "day": "Las Dalias · Sant Antoni",
+    "h2": "Akasha\nor Es Paradis",
+    "meta": "Akasha 00:30, from €25 · Es Paradis 23:45, from €20"
+   }
+  ],
+  "ov": 0.42,
+  "blur": 8
+ },
+ {
+  "name": "2026-12-31-nye-07-swim",
+  "photo": "img/bank/cala-turquoise.jpg",
+  "kind": "list",
+  "kick": "Friday 1 · the first swim",
+  "css": "h2{font-size:56px}.item{margin:0 0 34px}.rule{margin:0 auto 34px}.meta{font-size:31px}.day{font-size:21px;margin-bottom:10px}.kick{margin-bottom:38px}.top svg{width:105px;height:105px}",
+  "bot": "All of it · ibizaoffseason.com/christmas-nye",
+  "items": [
+   {
+    "day": "Ses Salines",
+    "h2": "New Year's dive\nat La Curandera",
+    "meta": "Around midday · live cello & craft market"
+   },
+   {
+    "day": "12:00 · Ibiza Town",
+    "h2": "Platja de\nses Figueretes",
+    "meta": "Free, with hot chocolate"
+   },
+   {
+    "day": "12:00 · Santa Eulària",
+    "h2": "The town beach",
+    "meta": "Free, with hot chocolate"
+   }
+  ],
+  "ov": 0.55
+ },
+ {
+  "name": "2026-12-31-nye-08-dance",
+  "photo": "img/bank/moon-bougainvillea.jpg",
+  "kind": "list",
+  "kick": "Friday 1 · keep dancing",
+  "css": "h2{font-size:56px}.item{margin:0 0 34px}.rule{margin:0 auto 34px}.meta{font-size:31px}.day{font-size:21px;margin-bottom:10px}.kick{margin-bottom:38px}.top svg{width:105px;height:105px}",
+  "bot": "All of it · ibizaoffseason.com/christmas-nye",
+  "items": [
+   {
+    "day": "16:00–06:00 · DC10",
+    "h2": "Circoloco\nNew Year's Day",
+    "meta": "Damian Lazarus, John Talabot, Tania Vulcano · from €98"
+   },
+   {
+    "day": "16:00 · Las Dalias, then Akasha",
+    "h2": "Hippy House",
+    "meta": "Dennis Ferrer & Anna Tur · €25"
+   },
+   {
+    "day": "17:00–02:00 · Platja d'en Bossa",
+    "h2": "Day One at Zazú",
+    "meta": "Vitalik x Rawax, by the sea"
+   }
+  ],
+  "ov": 0.8
+ },
+ {
+  "name": "2026-12-31-nye-03-oliebollen",
+  "png": true,
+  "theme": "diepzee",
+  "kind": "cover",
+  "kick": "The Dutch way to end the year",
+  "h1": "Oliebollen first",
+  "sub": "",
+  "h1size": 92,
+  "css": "html,body{background:transparent!important}:root{--fg:#F6F1E8}h1,.kick,.bot{text-shadow:0 2px 22px rgba(0,0,0,.8)}.top{visibility:hidden}.in{justify-content:flex-start}.mid{margin-top:auto;margin-bottom:56px}.in::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.62) 78%,rgba(0,0,0,.75) 100%)}",
+  "bot": "And twelve grapes at midnight"
+ },
+ {
+  "name": "2026-12-31-nye-06-sparks",
+  "png": true,
+  "theme": "diepzee",
+  "kind": "cover",
+  "kick": "Dress up a little",
+  "h1": "Then sparks\nand glitter",
+  "sub": "",
+  "h1size": 92,
+  "css": "html,body{background:transparent!important}:root{--fg:#F6F1E8}h1,.kick,.bot{text-shadow:0 2px 22px rgba(0,0,0,.8)}.top{visibility:hidden}.in{justify-content:flex-start}.mid{margin-top:auto;margin-bottom:56px}.in::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.62) 78%,rgba(0,0,0,.75) 100%)}",
+  "bot": "All of it · ibizaoffseason.com/christmas-nye"
+ },
+ {
+  "name": "2026-12-31-nye-09-close",
+  "png": true,
+  "theme": "diepzee",
+  "kind": "cover",
+  "kick": "",
+  "h1": "Happy\nNew Year",
+  "sub": "",
+  "h1size": 140,
+  "css": "html,body{background:transparent!important}:root{--fg:#F6F1E8}h1,.kick,.bot{text-shadow:0 2px 22px rgba(0,0,0,.8)}.top{visibility:hidden}.in{justify-content:flex-start}.mid{margin-top:auto;margin-bottom:56px}.in::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.62) 78%,rgba(0,0,0,.75) 100%)}",
+  "bot": "See you in 2027 · ibizaoffseason.com"
+ }
+]
