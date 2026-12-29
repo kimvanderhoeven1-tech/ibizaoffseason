@@ -98,7 +98,7 @@
  },
  {
   "name": "2026-12-31-nye-07-swim",
-  "photo": "img/bank/cala-turquoise.jpg",
+  "photo": "img/bank/salinas-newyear-swim.jpg",
   "kind": "list",
   "kick": "Friday 1 · the first swim",
   "css": "h2{font-size:56px}.item{margin:0 0 34px}.rule{margin:0 auto 34px}.meta{font-size:31px}.day{font-size:21px;margin-bottom:10px}.kick{margin-bottom:38px}.top svg{width:105px;height:105px}",
@@ -120,7 +120,8 @@
     "meta": "On both town beaches · free"
    }
   ],
-  "ov": 0.55
+  "ov": 0.56,
+  "blur": 2
  },
  {
   "name": "2026-12-31-nye-08-dance",
