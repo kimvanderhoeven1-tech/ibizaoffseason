@@ -90,13 +90,13 @@
   "id": "ecstatic-dance",
   "group": "classes",
   "name": "Ecstatic Dance Ibiza",
-  "village": "Sant Josep",
+  "village": "Project Ibiza · Sant Joan road, km 12.9",
   "type": "Ecstatic dance",
   "when": "Second Saturday of the month · 18:00–21:30",
   "price": "€20 presale · €22 door",
   "desc": "Three hours of barefoot, no-talking, no-phones dancing, monthly, indoors in winter. The island's most loyal tribe.",
-  "status": "Likely all winter — dates on Instagram",
-  "url": "https://ecstaticdanceibiza.com"
+  "status": "Likely all winter — next: 9 Jan, 13 Feb, 13 Mar; check before you go",
+  "url": "https://ecstaticdance.org/dance/ecstatic-dance-ibiza-tribe/"
  },
  {
   "id": "uma",
@@ -120,11 +120,11 @@
   "name": "Can Curreu spa",
   "village": "Sant Carles",
   "type": "Thermal circuit · hammam · heated pool",
-  "when": "Daily · non-guests welcome",
-  "price": "On enquiry",
+  "when": "Winter: daily 10:00–20:00 · Fri & Sat until 21:00",
+  "price": "Thermal circuit €48.50 · with 25-min massage €81.50",
   "desc": "The agroturismo's spa stays open when the big hotel spas have shut: thermal circuit, sauna, hammam, heated indoor pool and treatments, among the olive trees of the north.",
   "status": "Open all year",
-  "url": "https://www.seeibiza.com/spas/can-curreu-spa-san-carlos-684365"
+  "url": "https://cancurreu.com/en/spa"
  },
  {
   "id": "sirenis-vital",
@@ -400,5 +400,54 @@
   "img": "/img/listings/hervisions-sunset.jpg",
   "alt": "Her Visions Ibiza: sunset in front of Es Vedrà",
   "credit": "Her Visions Ibiza"
+ },
+ {
+  "id": "the-olive",
+  "group": "body",
+  "name": "The Olive — sauna and heated hydro-pool",
+  "village": "Cala Llonga",
+  "type": "Sauna · cool dip · hydro-pool",
+  "when": "Daily 08:00–17:00 · private sessions 17:00–21:00",
+  "price": "€25 for 90 min · €99 a month unlimited",
+  "desc": "A small boutique hotel that keeps its spa open to everyone all year: a big sauna, a cool dip pool, a quiet corner to lie down and a hydro-pool that is heated in winter. No booking needed during the day. For two, there is a private hour in the evening with cava and fruit for €49 (book ahead, +34 635 621 324).",
+  "status": "Open all year",
+  "url": "https://www.theoliveibiza.com/spa"
+ },
+ {
+  "id": "oasis-casa-luis",
+  "group": "body",
+  "name": "The Oasis — massage and reflexology",
+  "village": "Santa Eulària",
+  "type": "Massage · reflexology · zone face lift",
+  "when": "By appointment",
+  "price": "On request",
+  "desc": "Four therapists under one roof on Carrer Lyon: myofascial and hot-stone massage with Emily Goodyear, reflexology and the zone face lift with Gini Scott, somatic massage with Lisandro Maseret and organic-oil massage with Georgie Clarke. Home visits possible.",
+  "status": "Open all year",
+  "url": "https://theoasisatcasaluis.com"
+ },
+ {
+  "id": "qigong-forest",
+  "group": "classes",
+  "name": "Qigong in the forest",
+  "village": "Santa Eulària",
+  "type": "Qigong · outdoors",
+  "when": "Tue & Sat 10:00–11:00 · 5–30 January",
+  "price": "€15.80 · two classes €26",
+  "desc": "An hour of slow, flowing movement among the pine trees outside Santa Eulària with Amy of Become The Change. In English, no experience needed. Book online; the exact spot is on the booking page.",
+  "status": "January dates online",
+  "url": "https://holibiza.com/event/278343-qigong-in-the-forest",
+  "book": "https://holibiza.com/event/278343-qigong-in-the-forest"
+ },
+ {
+  "id": "prestige-spa-fenicia",
+  "group": "body",
+  "name": "Prestige Spa at Insotel Fenicia",
+  "village": "Siesta, Santa Eulària",
+  "type": "Thermal circuit · sauna · steam rooms",
+  "when": "Winter: Tue–Fri 15:00–21:00 · Sat & Sun 11:00–19:00 · closed Mon",
+  "price": "On enquiry · +34 971 807 171",
+  "desc": "One of the few big hotel spas with winter hours, and outside guests are welcome: whirlpool, sauna, herbal and salt steam rooms, laconium, ice fountain and a relaxation room. Children may join from 17:00 to 19:00. Booking ahead is required.",
+  "status": "Open with winter hours",
+  "url": "https://prestige-spa-ibiza.com/"
  }
 ]

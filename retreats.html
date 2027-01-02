@@ -181,6 +181,8 @@ function render(f){
   }
 }
 fetch('/data/retreats.json').then(r=>r.json()).then(d=>{
+  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Madrid'});
+  d.retreats=d.retreats.filter(r=>r.end>=today);
   data=d;
   const types=[...new Set(d.retreats.flatMap(r=>r.types||[]))].sort();
   filters.insertAdjacentHTML('beforeend',types.map(t=>`<button class="chip" data-f="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join(''));
