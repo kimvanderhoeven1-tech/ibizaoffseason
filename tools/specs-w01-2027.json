@@ -1,0 +1,205 @@
+[
+ {
+  "name": "2027-01-reyes-01-cover",
+  "photo": "img/bank/moon-bougainvillea.jpg",
+  "blur": 0,
+  "ov": 0.35,
+  "kind": "cover",
+  "illu": "star",
+  "illuSize": 300,
+  "kick": "5 & 6 January · Ibiza",
+  "h1": "The Three Kings\nare coming",
+  "sub": "By boat, with sweets. Every parade, village by village.",
+  "h1size": 112,
+  "css": ".sub{font-size:40px}h1,.kick,.sub{text-shadow:0 2px 20px rgba(0,0,0,.7)}",
+  "bot": "Swipe · save it · send it to the parents"
+ },
+ {
+  "name": "2027-01-reyes-02-boat",
+  "photo": "img/bank/benirras-sup-sunset.jpg",
+  "blur": 3,
+  "ov": 0.6,
+  "kind": "list",
+  "kick": "Tuesday 5 · they arrive by sea",
+  "css": "h2{font-size:60px}.item{margin:0 0 34px}.rule{margin:0 auto 34px}.meta{font-size:31px}.day{font-size:23px;margin-bottom:10px}.kick{font-size:27px;opacity:1;margin-bottom:38px}.top svg{width:105px;height:105px}.kick{margin-bottom:56px!important}",
+  "bot": "Free · bring a bag for the sweets",
+  "items": [
+   {
+    "day": "18:00 · the port",
+    "h2": "Ibiza Town",
+    "meta": "Seven floats, up to Vara de Rey"
+   },
+   {
+    "day": "18:30 · the sailing school",
+    "h2": "Santa Eulària",
+    "meta": "Parade 19:00 · gifts on Plaza de España 20:00"
+   },
+   {
+    "day": "18:30 · the port",
+    "h2": "Sant Antoni",
+    "meta": "Five floats along the Passeig de la Mar"
+   }
+  ]
+ },
+ {
+  "name": "2027-01-reyes-03-villages",
+  "photo": "img/bank/night-pine-people.jpg",
+  "blur": 5,
+  "ov": 0.55,
+  "kind": "list",
+  "kick": "Tuesday 5 · in the villages",
+  "css": "h2{font-size:40px;line-height:1.3}.item{margin:0 0 24px}.rule{margin:0 auto 24px}.meta{display:none}.day{font-size:22px;margin-bottom:10px}.kick{font-size:27px;opacity:1;margin-bottom:30px}.top svg{width:95px;height:95px}.in{padding:76px 70px 70px}.kick{margin-bottom:56px!important}",
+  "bot": "All of it · ibizaoffseason.com/christmas-nye",
+  "items": [
+   {
+    "day": "Around Sant Josep",
+    "h2": "Cala de Bou 17:00 · Sant Josep 18:30\nSant Agustí 19:00 · Sant Jordi 20:00"
+   },
+   {
+    "day": "Around Sant Antoni",
+    "h2": "Santa Agnès 18:00 · Sant Mateu 19:00\nSant Rafel 20:00 · Buscastell 21:00"
+   },
+   {
+    "day": "Around Santa Eulària",
+    "h2": "Sant Carles 17:00\nSanta Gertrudis 19:30"
+   },
+   {
+    "day": "The north",
+    "h2": "Sant Miquel 18:30\nSant Vicent 20:00"
+   }
+  ]
+ },
+ {
+  "name": "2027-01-reyes-04-wed",
+  "photo": "img/bank/village-market-winter.jpg",
+  "blur": 4,
+  "ov": 0.74,
+  "kind": "list",
+  "kick": "Wednesday 6 · Three Kings' Day",
+  "css": "h2{font-size:54px}.item{margin:0 0 28px}.rule{margin:0 auto 28px}.meta{font-size:31px}.day{font-size:23px;margin-bottom:10px}.kick{font-size:27px;opacity:1;margin-bottom:34px}.top svg{width:100px;height:100px}.kick{margin-bottom:56px!important}",
+  "bot": "Public holiday · shops are mostly closed",
+  "items": [
+   {
+    "day": "10:30 & 11:00",
+    "h2": "Puig d'en Valls\n& Can Bonet",
+    "meta": "Two morning visits"
+   },
+   {
+    "day": "12:00 & 13:00",
+    "h2": "Jesús",
+    "meta": "Mass with caramelles, then the parade"
+   },
+   {
+    "day": "From 17:30",
+    "h2": "Last stops",
+    "meta": "Sant Llorenç 17:30 · Sant Joan 18:00 · Es Cubells 18:00"
+   }
+  ]
+ },
+ {
+  "name": "2027-01-reyes-05-close",
+  "theme": "kerst",
+  "illu": "star",
+  "illuSize": 300,
+  "kind": "cover",
+  "kick": "And then there is cake",
+  "h1": "Roscón\nde Reyes",
+  "sub": "Find the little king and you wear the crown. Find the bean and you pay for the cake.",
+  "h1size": 124,
+  "css": ".sub{font-size:40px}",
+  "bot": "Bon dia de Reis · ibizaoffseason.com"
+ },
+ {
+  "name": "2027-01-wellness-01-cover",
+  "photo": "img/bank/yoga-vedra-sofia.jpg",
+  "blur": 0,
+  "ov": 0.5,
+  "pos": "center 80%",
+  "kind": "cover",
+  "kick": "Wellness · January on Ibiza",
+  "h1": "The holidays are over.\nNow you.",
+  "sub": "",
+  "h1size": 92,
+  "css": ".in{justify-content:flex-start}.mid{margin-top:40px}h1,.kick{text-shadow:0 2px 20px rgba(0,0,0,.6)}.mid{margin-bottom:auto}",
+  "bot": "Photo: Sofia Gómez Fonzo · swipe & save"
+ },
+ {
+  "name": "2027-01-wellness-02-warm",
+  "photo": "img/bank/hottub-rocks.jpg",
+  "blur": 10,
+  "ov": 0.56,
+  "pos": "42% center",
+  "kind": "list",
+  "kick": "Get warm",
+  "css": "h2{font-size:66px}.item{margin:0 0 46px}.rule{margin:0 auto 46px}.meta{font-size:33px}.day{font-size:24px;margin-bottom:12px}.kick{font-size:27px;opacity:1;margin-bottom:46px}.kick{margin-bottom:56px!important}",
+  "bot": "More · ibizaoffseason.com/wellness",
+  "items": [
+   {
+    "day": "Cala Llonga · daily 08:00–17:00",
+    "h2": "The Olive",
+    "meta": "Sauna, cool dip, heated hydro-pool · €25 for 90 min"
+   },
+   {
+    "day": "Sant Carles · daily from 10:00",
+    "h2": "Can Curreu",
+    "meta": "Sauna, hammam, heated indoor pool · €48.50"
+   }
+  ]
+ },
+ {
+  "name": "2027-01-wellness-03-slow",
+  "photo": "img/bank/mist-fennel-sunrise.jpg",
+  "blur": 2,
+  "ov": 0.55,
+  "kind": "list",
+  "kick": "Slow down",
+  "css": "h2{font-size:66px}.item{margin:0 0 46px}.rule{margin:0 auto 46px}.meta{font-size:33px}.day{font-size:24px;margin-bottom:12px}.kick{font-size:27px;opacity:1;margin-bottom:46px}.kick{margin-bottom:56px!important}",
+  "bot": "More · ibizaoffseason.com/wellness",
+  "items": [
+   {
+    "day": "Thursday 7 · 17:00 · Cala de Bou",
+    "h2": "New moon\nsound bath",
+    "meta": "With cacao, small group · €39, book ahead"
+   },
+   {
+    "day": "Saturday 9 · 10:00 · Santa Eulària",
+    "h2": "Qigong in\nthe forest",
+    "meta": "An hour among the pines · €15.80"
+   }
+  ]
+ },
+ {
+  "name": "2027-01-wellness-04-cold",
+  "photo": "img/bank/cala-turquoise.jpg",
+  "blur": 1,
+  "ov": 0.5,
+  "kind": "list",
+  "kick": "Wake up",
+  "css": "h2{font-size:66px}.item{margin:0 0 46px}.rule{margin:0 auto 46px}.meta{font-size:33px}.day{font-size:24px;margin-bottom:12px}.kick{font-size:27px;opacity:1;margin-bottom:46px}.kick{margin-bottom:56px!important}",
+  "bot": "More · ibizaoffseason.com/wellness",
+  "items": [
+   {
+    "day": "At your place · until March",
+    "h2": "Ibiza Ice Baths",
+    "meta": "Delivered and set up · from €200 a day"
+   },
+   {
+    "day": "Any beach · free",
+    "h2": "A short\nwinter dip",
+    "meta": "Calm sea, never alone, warm clothes ready"
+   }
+  ]
+ },
+ {
+  "name": "2027-01-wellness-05-close",
+  "theme": "olijf",
+  "illu": "yoga",
+  "illuSize": 340,
+  "kind": "cover",
+  "kick": "Yoga · pilates · saunas · sound baths",
+  "h1": "Open in winter,\nall in one place",
+  "sub": "ibizaoffseason.com/wellness",
+  "h1size": 92,
+  "bot": "Save it · send it to the friend who needs it"
+ }
+]
