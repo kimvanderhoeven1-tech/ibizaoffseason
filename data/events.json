@@ -3930,6 +3930,90 @@
    "desc": "Gentle qigong, a guided meditation and an optional cup of cacao, then you make your own vision board for the year. 11:00–13:00, four places only, women only.",
    "price": "€20.90",
    "url": "https://holibiza.com/event/279226-vision-board-workshop"
+  },
+  {
+   "date": "2027-01-20",
+   "end": "2027-01-24",
+   "time": "",
+   "title": "Torneo Consell d'Eivissa — five days of padel at Ibiza Padel Indoor",
+   "venue": "Ibiza Padel Indoor, Ibiza Club de Campo",
+   "town": "Sant Josep",
+   "cat": "sport",
+   "desc": "An open padel tournament from Wednesday 20 to Sunday 24 January, with 14 draws: men's A to D, women's and mixed B to D, veterans (men 50+, women 45+) and two kids' groups (8–12 and 13–16). Register your pair by Friday 15 January with Sara Navarro, tel. 685 75 55 00.",
+   "price": "Free for one category · register by 15 Jan",
+   "url": "https://torneos.ibizapadelindoor.com/torneo.asp?TOR_id=1"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "10:00",
+   "title": "Nordic walking from Cala Salada with Sant Antoni council",
+   "venue": "Cala Salada car park",
+   "town": "Sant Antoni",
+   "cat": "sport",
+   "desc": "The council's monthly Nordic walk, open to everyone. Poles are lent out 30 minutes before the start. No dogs.",
+   "price": "See link",
+   "url": "https://www.ibiza-spotlight.com/event/nordic-walking-excursion-san-antonio",
+   "local": true
+  },
+  {
+   "date": "2027-01-17",
+   "time": "10:00",
+   "title": "Guided bike tour from Sant Rafel",
+   "venue": "Sant Rafel village",
+   "town": "Sant Rafel",
+   "cat": "sport",
+   "desc": "A guided Sunday ride in the winter cycle-touring series organised by the island's sports board; this month it sets off from Sant Rafel.",
+   "price": "€5",
+   "url": "https://www.ibiza-spotlight.com/event/guide-biking-tour",
+   "local": true
+  },
+  {
+   "date": "2027-02-07",
+   "time": "",
+   "title": "10K Ibiza — Platja d'en Bossa",
+   "venue": "Platja d'en Bossa",
+   "town": "Sant Josep",
+   "cat": "sport",
+   "desc": "The big winter road race: a flat, fast 10 km at sea level through the Ses Salines natural park and Platja d'en Bossa. Registration is open on the race website; the start time is still to be added here.",
+   "price": "Registration online",
+   "url": "https://10kibiza.com/la-10k-ibiza-abre-inscripciones-para-su-edicion-de-2027/",
+   "tbc": true
+  },
+  {
+   "date": "2027-03-25",
+   "end": "2027-03-28",
+   "time": "",
+   "title": "Vuelta a Ibiza MTB — three mountain-bike stages around the island",
+   "venue": "Ibiza Town, Santa Eulària, Sant Jordi and Sant Antoni",
+   "town": "Sant Antoni",
+   "cat": "sport",
+   "desc": "Around 200 km over the Easter weekend. Stage one on Friday goes from Ibiza Town to Sant Antoni, Saturday is based in Santa Eulària, and Sunday runs from Sant Jordi back to Sant Antoni. Ride as a pair or alone; 1,000 places, registration open until 21 March or until full.",
+   "price": "€210",
+   "url": "https://web.rockthesport.com/en/event/vuelta-ibiza-mtb-siroko-by-shimano-2027"
+  },
+  {
+   "date": "2027-04-03",
+   "time": "",
+   "title": "Ibiza Media Maratón — the island's half marathon",
+   "venue": "Start and finish to be confirmed",
+   "town": "",
+   "cat": "sport",
+   "desc": "The spring half marathon, 21 km, one week before the full marathon. Start time and route details follow.",
+   "price": "See link",
+   "url": "https://nexotur.com/ibiza-reune-ocho-pruebas-deportivas-de-interes-turistico-insular-en-su-calendario-de-2027/",
+   "tbc": true
+  },
+  {
+   "date": "2027-04-10",
+   "time": "",
+   "title": "Santa Eulària Ibiza Marathon — from Ibiza port to Santa Eulària",
+   "venue": "Port of Ibiza → Santa Eulària seafront",
+   "town": "Santa Eulària",
+   "cat": "sport",
+   "desc": "A Saturday marathon that starts at the port of Ibiza and finishes by the sea in Santa Eulària at sunset, with a 22K and a 12K as well. Registration is open; start times to be announced.",
+   "price": "Registration online",
+   "url": "https://ibizamarathon.es/en/marathon/",
+   "tbc": true
   }
  ],
  "recurring": [
@@ -4492,6 +4576,16 @@
    "desc": "La Torre is open all winter again: breakfast from 08:00, €26 lunch menu Mon–Fri, and Balearic DJs on the terrace every sunset 17:00–21:00. Workshops (painting, hierbas, yoga) and walks from the door.",
    "price": "Free",
    "url": "https://welcometoibiza.com/agenda-ibiza/lifestyle/hostal-la-torre-reabre-con-un-invierno-lleno-de-planes/"
+  },
+  {
+   "when": "Weekday mornings",
+   "title": "Early Birds — drop-in padel mornings",
+   "venue": "Punto d'Oro (Es Canar) · Ibiza Club de Campo (Sant Josep)",
+   "town": "",
+   "cat": "sport",
+   "desc": "Two hours of social padel against players of your own level; come with or without a partner. At Punto d'Oro in Es Canar the January sessions are mostly Mondays, Tuesdays and Thursdays at 11:00; Club de Campo runs them on weekday mornings, plus a Not So Early Birds at the weekend. Check times and sign up in the free Padel2Day app.",
+   "price": "€18–20",
+   "url": "https://www.ibizapadelacademy.com/events/"
   }
  ],
  "upcoming": [
