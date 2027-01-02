@@ -3773,10 +3773,10 @@
    "date": "2027-01-05",
    "time": "18:30",
    "title": "The Three Kings arrive by boat — Sant Antoni",
-   "venue": "Ferry terminal → Passeig de la Mar",
+   "venue": "Port → Passeig de ses Fonts",
    "town": "Sant Antoni",
    "cat": "kids",
-   "desc": "Welcomed at the port, a visit to the church, then two laps of the seafront. The villages follow: Santa Agnès 18:00, Sant Mateu 19:00, Sant Rafel 20:00, Buscastell 21:00.",
+   "desc": "Welcomed at the port by the town hall, a parade with five floats along the Passeig de la Mar, a stop at the church, then gifts on Passeig de ses Fonts. The villages the same evening: Santa Agnès 18:00, Sant Mateu 19:00, Sant Rafel 20:00, Buscastell 21:00. Can Bonet follows on the 6th from 11:00.",
    "price": "Free",
    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/los-reyes-magos-ya-tienen-la-agenda-de-visitas-a-sant-antoni",
    "local": true,
@@ -3816,7 +3816,21 @@
    "desc": "The Kings tour the municipality on the evening of the 5th: Cala de Bou 17:00, Sant Josep 18:30, Sant Agustí 19:00 and Sant Jordi 20:00, each with the adoration at the church and gifts in the village tent. Es Cubells follows on the 6th at 18:00.",
    "price": "Free",
    "url": "https://lavozdeibiza.com/event/navidad-en-sant-josep-horarios-y-recorridos-de-las-cabalgatas-de-reyes/2027-01-05/",
-   "local": true
+   "local": true,
+   "xmas": "kids"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "18:30",
+   "title": "The Three Kings in the north — Sant Miquel, Sant Vicent, Sant Joan",
+   "venue": "Village centres",
+   "town": "Sant Joan",
+   "cat": "kids",
+   "desc": "On the evening of the 5th the Kings visit Sant Miquel at 18:30 and Sant Vicent de sa Cala at 20:00. On the 6th they follow in Sant Llorenç at 17:30 and Sant Joan at 18:00.",
+   "price": "Free",
+   "url": "https://www.noudiari.es/local-ibiza/los-reyes-magos-confirman-su-visita-a-ibiza-y-avanzan-sus-cabalgatas-por-vila-santa-eularia-y-sant-joan/",
+   "local": true,
+   "xmas": "kids"
   },
   {
    "date": "2027-01-06",
@@ -3828,7 +3842,8 @@
    "desc": "Mass with the island's old sung verses, the caramelles, at 12:00, then the Kings' parade leaves the football field at 13:00. Earlier the same morning: Puig d'en Valls at 10:30.",
    "price": "Free",
    "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/cabalgatas-de-reyes-en-santa-eularia-todos-los-horarios-y-recorridos/",
-   "local": true
+   "local": true,
+   "xmas": "kids"
   },
   {
    "date": "2027-01-10",
