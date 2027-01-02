@@ -3805,6 +3805,87 @@
    "url": "https://higo.resos.com/booking",
    "local": true,
    "tbc": true
+  },
+  {
+   "date": "2027-01-05",
+   "time": "18:30",
+   "title": "The Three Kings in the Sant Josep villages",
+   "venue": "Village churches and tents",
+   "town": "Sant Josep",
+   "cat": "kids",
+   "desc": "The Kings tour the municipality on the evening of the 5th: Cala de Bou 17:00, Sant Josep 18:30, Sant Agustí 19:00 and Sant Jordi 20:00, each with the adoration at the church and gifts in the village tent. Es Cubells follows on the 6th at 18:00.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/event/navidad-en-sant-josep-horarios-y-recorridos-de-las-cabalgatas-de-reyes/2027-01-05/",
+   "local": true
+  },
+  {
+   "date": "2027-01-06",
+   "time": "12:00",
+   "title": "Three Kings' Day in Jesús — caramelles and the last cabalgata",
+   "venue": "Jesús church and football field",
+   "town": "Santa Eulària",
+   "cat": "kids",
+   "desc": "Mass with the island's old sung verses, the caramelles, at 12:00, then the Kings' parade leaves the football field at 13:00. Earlier the same morning: Puig d'en Valls at 10:30.",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/cabalgatas-de-reyes-en-santa-eularia-todos-los-horarios-y-recorridos/",
+   "local": true
+  },
+  {
+   "date": "2027-01-10",
+   "time": "09:00",
+   "title": "5K Ibiza — the first road race of the year, Platja d'en Bossa",
+   "venue": "Avinguda de ses Salines → Nassau Beach",
+   "town": "Sant Josep",
+   "cat": "sport",
+   "desc": "A flat 5 km that opens the island's running season, finishing by the sea. Register online; bibs at Centro Comercial La Sirena on Fri 8 and Sat 9 Jan (bring ID), none on race day.",
+   "price": "Registration online",
+   "url": "https://lavozdeibiza.com/event/la-5k-ibiza-abre-el-calendario-de-carreras-en-platja-den-bossa/"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "10:00",
+   "title": "Free bike ride and Sa Talaia walk with Sant Josep council",
+   "venue": "Club de Campo (bike) · Sa Talaia (walk)",
+   "town": "Sant Josep",
+   "cat": "sport",
+   "desc": "Two outings on the same morning: a 1.5–2 h medium bike loop from the Club de Campo past es Rafal Trobat and puig des Merlet at 10:00, and a walk up Sa Talaia, the island's highest point, at 12:00 (bring your own lunch).",
+   "price": "Free",
+   "url": "https://lavozdeibiza.com/event/navidad-en-sant-josep-cinco-excursiones-a-pie-y-en-bicicleta/2027-01-10/",
+   "local": true
+  },
+  {
+   "date": "2027-01-10",
+   "time": "10:30",
+   "title": "IFCC charity walk around Talamanca",
+   "venue": "Talamanca",
+   "town": "Ibiza Town",
+   "cat": "sport",
+   "desc": "A 6 km Sunday-morning walk for the island's cancer association, 10:30–12:30.",
+   "price": "Donation",
+   "url": "https://lavozdeibiza.com/event/caminata-solidaria-de-ifcc-por-talamanca/"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "19:00",
+   "title": "L'arannà present their new album «Turmarí»",
+   "venue": "Cas Serres auditorium",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "Ibizan duo Anna Sala and Lara Magrinyà mix the island's traditional instruments and songs with experimental electronic pop. Album launch, live.",
+   "price": "€8 in advance · €12 at the door",
+   "url": "https://lavozdeibiza.com/event/laranna-presenta-turmari-en-el-auditorio-de-cas-serres/",
+   "local": true
+  },
+  {
+   "date": "2027-01-10",
+   "time": "19:00",
+   "title": "Pure Gospel — Ibiza Gospel Choir",
+   "venue": "Centro de Música Creativa, Can Ventosa",
+   "town": "Ibiza Town",
+   "cat": "music",
+   "desc": "The island's gospel choir travels from spirituals to modern gospel in an hour and a half.",
+   "price": "From €12",
+   "url": "https://lavozdeibiza.com/event/pure-gospel-ibiza-gospel-choir-en-el-centro-de-musica-creativa/"
   }
  ],
  "recurring": [
@@ -3968,7 +4049,7 @@
    "venue": "Las Dalias",
    "town": "Sant Carles",
    "cat": "island",
-   "desc": "The famous market, 200+ stalls, every Saturday until 28 November, then the Christmas market in December.",
+   "desc": "The famous hippy market with 200+ stalls. It closes after the first weekend of January and is back in February.",
    "price": "Free",
    "url": "https://www.ibiza-spotlight.com/event/las-dalias-saturday-market"
   },
