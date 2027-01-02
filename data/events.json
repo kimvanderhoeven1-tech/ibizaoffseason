@@ -3744,21 +3744,6 @@
    "xmas": "party"
   },
   {
-   "date": "2027-01-02",
-   "time": "",
-   "title": "New Year's à la carte dinner at Higo",
-   "venue": "Restaurant Higo",
-   "town": "Santa Eulària",
-   "cat": "island",
-   "desc": "First night back after the holiday break: Higo reopens with a New Year's à la carte dinner.",
-   "price": "À la carte · book",
-   "url": "https://higo.resos.com/booking",
-   "local": true,
-   "tbc": true,
-   "xmas": "food",
-   "setting": "town"
-  },
-  {
    "date": "2027-01-05",
    "time": "18:00",
    "title": "The Three Kings arrive by boat — Ibiza Town",
@@ -4385,49 +4370,6 @@
   }
  ],
  "upcoming": [
-  {
-   "when": "November · date to confirm",
-   "title": "Learn to shuck oysters — with The Oyster Nomad",
-   "venue": "Location announced with the date",
-   "town": "",
-   "cat": "workshops",
-   "desc": "An afternoon with the travelling oysterman: how to open an oyster without losing a finger (or the liquor), how to tell a good one, and what to drink with it — AIX rosé from Provence, poured generously. You leave knowing how to shuck, and well fed. Small group.",
-   "price": "€75 per person",
-   "url": "mailto:hello@ibizaoffseason.com?subject=Oyster%20shucking%20workshop%20with%20The%20Oyster%20Nomad"
-  },
-  {
-   "when": "Sun 15 Nov · 07:15",
-   "title": "Dawn walk up Sa Talaia with Sant Josep council",
-   "venue": "Meet at the church square",
-   "town": "Sant Josep",
-   "cat": "sport",
-   "local": true,
-   "desc": "The council's free guided walks start the season with sunrise from the island's highest point. Arrive 30 minutes early, no dogs. Next: Ses Salines–Es Codolar 13 Dec, full-moon Es Cavallet 23 Jan, Sant Agustí 21 Feb, Es Cubells 21 Mar.",
-   "price": "Free",
-   "url": "https://lavozdeibiza.com/?p=10067043"
-  },
-  {
-   "when": "Mon 16 Nov · all day",
-   "title": "Festes de Santa Gertrudis — patron saint's day",
-   "venue": "Village square",
-   "town": "Santa Gertrudis",
-   "cat": "island",
-   "local": true,
-   "desc": "Mass and procession in the morning, ball pagès on the square, a concert in the marquee at 20:00, and the bars full. The fiestas run into early December with the world rice-with-pebrassos contest and the Cursa de sa Sobrassada on the last weekend of November.",
-   "price": "Free",
-   "url": "https://lavozdeibiza.com/event/santa-gertrudis-patron-saint-festivities-2025/2025-11-16/"
-  },
-  {
-   "when": "Sat 12 Dec (to confirm) · from 17:00",
-   "title": "Festa des Vi Pagès — the Sant Mateu wine festival",
-   "venue": "Polideportivo",
-   "town": "Sant Mateu d'Albarca",
-   "cat": "island",
-   "local": true,
-   "desc": "The village pours its new wine for free, with sobrassada and butifarra from the matances, ball pagès at 19:00 and a concert after. Always the second Saturday of December. The one day a year the whole island drives to Sant Mateu.",
-   "price": "Free",
-   "url": "https://www.ibiza-spotlight.com/event/wine-festival-san-mateo"
-  },
   {
    "when": "Fridays 20:00 · Jan–Mar",
    "title": "Divendres de Cine — free films in original version at Can Jeroni",
