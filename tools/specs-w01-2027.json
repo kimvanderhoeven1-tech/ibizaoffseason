@@ -125,13 +125,12 @@
  },
  {
   "name": "2027-01-wellness-02-warm",
-  "photo": "img/bank/hottub-rocks.jpg",
   "blur": 10,
   "ov": 0.56,
   "pos": "42% center",
   "kind": "list",
   "kick": "Get warm",
-  "css": "h2{font-size:66px}.item{margin:0 0 46px}.rule{margin:0 auto 46px}.meta{font-size:33px}.day{font-size:24px;margin-bottom:12px}.kick{font-size:27px;opacity:1;margin-bottom:46px}.kick{margin-bottom:56px!important}",
+  "css": "h2{font-size:66px}.item{margin:0 0 46px}.rule{margin:0 auto 46px}.meta{font-size:33px}.day{font-size:24px;margin-bottom:12px}.kick{font-size:27px;opacity:1;margin-bottom:46px}.kick{margin-bottom:56px!important}html,body{background:transparent!important}:root{--fg:#F6F1E8}h2,.kick,.day,.meta,.bot{text-shadow:0 2px 16px rgba(0,0,0,.7)}.in::before{content:'';position:absolute;inset:0;z-index:-1;background:rgba(0,0,0,.48)}",
   "bot": "More · ibizaoffseason.com/wellness",
   "items": [
    {
@@ -144,10 +143,12 @@
     "h2": "Can Curreu",
     "meta": "Sauna, hammam, heated indoor pool · €48.50"
    }
-  ]
+  ],
+  "png": true,
+  "theme": "diepzee"
  },
  {
-  "name": "2027-01-wellness-03-slow",
+  "name": "2027-01-wellness-04-slow",
   "photo": "img/bank/mist-fennel-sunrise.jpg",
   "blur": 2,
   "ov": 0.55,
@@ -169,29 +170,30 @@
   ]
  },
  {
-  "name": "2027-01-wellness-04-cold",
-  "photo": "img/bank/cala-turquoise.jpg",
+  "name": "2027-01-wellness-05-wake",
   "blur": 1,
   "ov": 0.5,
   "kind": "list",
   "kick": "Wake up",
-  "css": "h2{font-size:66px}.item{margin:0 0 46px}.rule{margin:0 auto 46px}.meta{font-size:33px}.day{font-size:24px;margin-bottom:12px}.kick{font-size:27px;opacity:1;margin-bottom:46px}.kick{margin-bottom:56px!important}",
+  "css": "h2{font-size:66px}.item{margin:0 0 46px}.rule{margin:0 auto 46px}.meta{font-size:33px}.day{font-size:24px;margin-bottom:12px}.kick{font-size:27px;opacity:1;margin-bottom:46px}.kick{margin-bottom:56px!important}html,body{background:transparent!important}:root{--fg:#F6F1E8}h2,.kick,.day,.meta,.bot{text-shadow:0 2px 16px rgba(0,0,0,.7)}.in::before{content:'';position:absolute;inset:0;z-index:-1;background:rgba(0,0,0,.48)}",
   "bot": "More · ibizaoffseason.com/wellness",
   "items": [
    {
-    "day": "At your place · until March",
-    "h2": "Ibiza Ice Baths",
-    "meta": "Delivered and set up · from €200 a day"
+    "day": "Santa Gertrudis · drop in",
+    "h2": "Yoga at\nNatural Presence",
+    "meta": "Open again after the holidays · €20 a class"
    },
    {
     "day": "Any beach · free",
     "h2": "A short\nwinter dip",
     "meta": "Calm sea, never alone, warm clothes ready"
    }
-  ]
+  ],
+  "png": true,
+  "theme": "diepzee"
  },
  {
-  "name": "2027-01-wellness-05-close",
+  "name": "2027-01-wellness-06-close",
   "theme": "olijf",
   "illu": "yoga",
   "illuSize": 340,
@@ -201,5 +203,29 @@
   "sub": "ibizaoffseason.com/wellness",
   "h1size": 92,
   "bot": "Save it · send it to the friend who needs it"
+ },
+ {
+  "name": "2027-01-wellness-01-fire",
+  "png": true,
+  "theme": "diepzee",
+  "kind": "cover",
+  "kick": "Wellness · January on Ibiza",
+  "h1": "The holidays are over.\nNow you.",
+  "sub": "",
+  "h1size": 92,
+  "css": "html,body{background:transparent!important}:root{--fg:#F6F1E8}h1,.kick,.bot{text-shadow:0 2px 22px rgba(0,0,0,.8)}.in{justify-content:flex-start}.mid{margin-top:70px;margin-bottom:auto}.in::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.5) 50%,rgba(0,0,0,0) 66%,rgba(0,0,0,0) 84%,rgba(0,0,0,.6) 100%)}",
+  "bot": "Swipe · save it for a slow day"
+ },
+ {
+  "name": "2027-01-wellness-03-breathe",
+  "png": true,
+  "theme": "diepzee",
+  "kind": "cover",
+  "kick": "After the sauna",
+  "h1": "Then breathe out",
+  "sub": "",
+  "h1size": 100,
+  "css": "html,body{background:transparent!important}:root{--fg:#F6F1E8}h1,.kick,.bot{text-shadow:0 2px 22px rgba(0,0,0,.8)}.in{justify-content:flex-start}.mid{margin-top:70px;margin-bottom:auto}.in::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.5) 50%,rgba(0,0,0,0) 66%,rgba(0,0,0,0) 84%,rgba(0,0,0,.6) 100%)}",
+  "bot": "Two ways to slow down · swipe"
  }
 ]
