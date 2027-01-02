@@ -188,19 +188,6 @@
   "url": "https://www.angloinfo.com/balearics/directory/health/complementary-therapies"
  },
  {
-  "id": "nyd-dive",
-  "group": "sea",
-  "name": "New Year's Day dive at Ses Salines",
-  "village": "Ses Salines",
-  "type": "Sea swim",
-  "when": "1 January · 12:00, 13:00 and 14:00",
-  "price": "Free · bring a dish",
-  "desc": "The island's hangover cure for over a decade: three waves of swimmers into the sea at Salines, then a shared lunch on the sand. Everyone is welcome; nobody stays in long.",
-  "status": "Every year",
-  "local": true,
-  "url": "https://www.ibiza-spotlight.com/magazine/2019/12/dive-sea-embrace-new-decade"
- },
- {
   "id": "playa-oberta",
   "group": "sea",
   "name": "La platja està oberta — free beach sports in town",
